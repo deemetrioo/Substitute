@@ -47,7 +47,10 @@ class Instala extends FlxState
 			while(n < lista.length && haxe.Timer.stamp() - t < .03)
 			{
 				var id = lista[n++];
-				var b = openfl.utils.Assets.getBytes(id);
+				// le direto do pacote: pelo tipo (fonte, som) o Assets nao devolve o arquivo cru
+				var onde:String = lime.utils.Assets.getPath(id);
+				if(onde == null || onde == '') continue; // ja vem dentro do programa
+				var b:haxe.io.Bytes = lime.utils.Bytes.fromFile(onde);
 				if(b == null) continue;
 				if(FileSystem.exists(id) && FileSystem.stat(id).size == b.length && !id.endsWith('.lua') && !id.endsWith('.json')) continue;
 				FileSystem.createDirectory(haxe.io.Path.directory(id));

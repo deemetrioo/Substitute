@@ -73,8 +73,8 @@ class Toque extends Sprite
 			if(p.inCutscene || p.endingSong || !(@:privateAccess p.startedCountdown)) return 'toca';
 			return SEMANA.contains(m) ? 'jogoE' : 'jogo';
 		}
-		if(FlxG.state is TitleState || FlxG.state is FlashingState) return 'toca';
-		if(FlxG.state is states.Praca || FlxG.state is states.AvisoCelular || FlxG.state is states.LoadingState) return '';
+		if(FlxG.state is TitleState) return 'toca';
+		if(FlxG.state is states.Praca || FlxG.state is states.AvisoCelular || FlxG.state is FlashingState #if mobile || FlxG.state is states.Instala #end || FlxG.state is states.LoadingState) return '';
 		return 'menu';
 	}
 	static final SEMANA:Array<String> = ['normal-match', 'reconnected', 'dont-leave', 'full-servers', 'voice-call', 'hold-on', 'delete'];
