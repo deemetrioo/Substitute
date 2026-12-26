@@ -2,7 +2,7 @@ name: testa_android
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-24.04
@@ -31,8 +31,9 @@ jobs:
           cores: 4
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: bash .github/testa.sh
-      - uses: actions/upload-artifact@v4
+      - name: Guarda as telas no ramo telas
         if: always()
-        with:
-          name: telas
-          path: telas
+        run: |
+          mkdir -p /tmp/g && cp -r telas/* /tmp/g/ && cd /tmp/g && git init -q -b telas
+          git add -A && git -c user.name=teste -c user.email=teste@users.noreply.github.com commit -qm telas
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" telas
