@@ -98,8 +98,7 @@
 
 
 	<!-- o jogo em si: musicas, imagens, videos e scripts -->
-	<assets path="dados" rename="dados" type="template" if="windows || linux" unless="SEM_DADOS"/>
-	<assets path="dados" rename="dados" if="mac || mobile" unless="SEM_DADOS"/>
+	<assets path="dados" rename="dados" embed="false" unless="SEM_DADOS"/>
 
 	<ios deployment="13.0" />
 	<android target-sdk-version="34" minimum-sdk-version="24" if="android" />
