@@ -288,6 +288,13 @@ function onCreate()
   if songName=='Tutorial' and isStoryMode then pula=true; setPropertyFromClass('states.PlayState','isStoryMode',false); makeLuaSprite('pt',nil,-50,-50); makeGraphic('pt',1400,900,'000000'); setObjectCamera('pt','other'); addLuaSprite('pt',true); return end
   on=songName=='Server Lobby'; if not on then return end
   runHaxeCode("import backend.Difficulty; Difficulty.list=['Normal','Hard']; return null;")
+  if buildTarget=='mac' then runHaxeCode([[ // no Mac o programa nao sabe o nome das fontes: abre os arquivos e registra
+    import openfl.text.Font; import openfl.utils.Assets; import sys.io.File; import sys.FileSystem; import backend.Paths; import flixel.FlxG;
+    if(FlxG.save.data!=null && Font.__registeredFonts[0].__fontPath!='sub') { var ult=null;
+      for(n in ['bungee.ttf','chat.ttf','filme.ttf','vcr.ttf','roblox.ttf']) try{ var c=Paths.font(n); if(FileSystem.exists(c)){ var f=Font.fromBytes(File.getBytes(c)); if(f!=null){ f.__fontPath=c; Font.__registeredFonts.insert(0,f); Font.__fontByName.set(f.fontName,f); Assets.cache.setFont(c,f); ult=f; } } }catch(e:Dynamic){ trace('fonte '+n+' '+e); }
+      if(ult!=null) ult.__fontPath='sub'; }
+    return null;
+  ]]) end
   runHaxeCode("import openfl.display.BitmapData; import flixel.FlxG; import backend.Paths; var b=BitmapData.fromFile(Paths.modFolders('images/subst/mouse.png')); if(b!=null) FlxG.mouse.load(b,1,0,0); return null;")
   initSaveData('substitute'); idioma()
   for i,q in ipairs(ID) do makeLuaSprite('pan_'..q,'subst/pan_'..q..'0',0,-180); setScrollFactor('pan_'..q,0,0); addLuaSprite('pan_'..q,false)

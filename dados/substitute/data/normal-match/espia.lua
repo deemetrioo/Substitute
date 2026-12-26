@@ -26,6 +26,15 @@ local function recorta(q)
     local t=q~=nil
     local vs={mac.vi,mac.o(wid,mac.s('contentView'))} -- a vista do jogo tem uma camada preta por baixo do desenho: tira enquanto ele estiver na borda
     for i=1,2 do local ca=vs[i]~=nil and mac.o(vs[i],mac.s('layer')) or nil; if ca~=nil then mac.b(ca,mac.s('setOpaque:'),t and 0 or 1); if t then mac.p(ca,mac.s('setBackgroundColor:'),nil) end end end
+    local ca=mac.o(mac.vi,mac.s('layer'))
+    if ca~=nil then
+      if not t then mac.p(ca,mac.s('setMask:'),nil) else -- recorta a janela no formato dele
+        if not mac.g then mac.g=ffi.load('/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics'); mac.f=mac.o(mac.o(u32.objc_getClass('CAShapeLayer'),mac.s('alloc')),mac.s('init')) end
+        local r=R[q]; local n=#r/4; local at=H2+S; local pa=mac.g.CGPathCreateMutable(); local ret=ffi.new('CGRect'); ret.x=0; ret.y=0; ret.w=W2; ret.h=H2; mac.g.CGPathAddRect(pa,nil,ret)
+        for i=1,n do local k=(i-1)*4; local y0=math.floor(r[k+2]*F); local y1=math.min(S,math.ceil((r[k+2]+r[k+4])*F)); ret.x=math.floor(.12*W2+r[k+1]*F); ret.w=math.ceil(r[k+3]*F)+1; ret.h=y1-y0; ret.y=at-y1; if ret.h>0 then mac.g.CGPathAddRect(pa,nil,ret) end end
+        mac.p(mac.f,mac.s('setPath:'),pa); mac.g.CGPathRelease(pa); if not mac.t then mac.p(ca,mac.s('setMask:'),mac.f) end
+      end
+    end
     if t==mac.t then return end; mac.t=t
     mac.b(wid,mac.s('setOpaque:'),t and 0 or 1); mac.b(wid,mac.s('setHasShadow:'),t and 0 or 1)
     mac.p(wid,mac.s('setBackgroundColor:'),mac.o(u32.objc_getClass('NSColor'),mac.s(t and 'clearColor' or 'blackColor')))
@@ -44,7 +53,7 @@ end
 function onCreatePost()
   sis=buildTarget; if sis~='windows' and sis~='linux' and sis~='mac' then return end
   local foi=pcall(function() ffi=require('ffi')
-      if sis=='mac' then ffi.cdef[[void* objc_getClass(const char*); void* sel_registerName(const char*); void objc_msgSend(void);]]
+      if sis=='mac' then ffi.cdef[[void* objc_getClass(const char*); void* sel_registerName(const char*); void objc_msgSend(void); typedef struct {double x,y,w,h;} CGRect; void* CGPathCreateMutable(void); void CGPathAddRect(void*,const void*,CGRect); void CGPathRelease(void*);]]
       elseif sis=='windows' then ffi.cdef[[void* GetActiveWindow(void); long GetWindowLongA(void*,int); long SetWindowLongA(void*,int,long); int SetLayeredWindowAttributes(void*,unsigned int,unsigned char,unsigned int);]]
     else ffi.cdef[[typedef struct {short x,y; unsigned short width,height;} XRectangle; void* XOpenDisplay(const char*); int XCloseDisplay(void*); int XFlush(void*); int XFree(void*); int XGetInputFocus(void*,unsigned long*,int*); int XFetchName(void*,unsigned long,char**); typedef struct {unsigned long a,b,c,d; int bit,win,back; int f0; unsigned long p1,p2; int save; int f1; long e1,e2; int ov; int f2; unsigned long cm,cu;} XAtr; int XChangeWindowAttributes(void*,unsigned long,unsigned long,XAtr*); void XShapeCombineRectangles(void*,unsigned long,int,int,int,XRectangle*,int,int,int); void XShapeCombineMask(void*,unsigned long,int,int,int,unsigned long,int);]] end end)
   if not foi then return end
