@@ -229,7 +229,7 @@ local iaT=0
 function onStartCountdown()
   if not S or not isStoryMode then return end
   initSaveData('substitute'); local vista=getDataFromSave('substitute','cena','')
-  if S=='match' and not viuIA and vista~=S then
+  if false then -- aviso de IA retirado a pedido do Rafael
     viuIA=true; iaT=8; cheio('ia','0A0A0C',1); tex('ia1',t('ai1'),140,210,44,1000,'center','F5CD30'); tex('ia2',t('ai2'),140,310,27,1000,'center'); tex('ia3',t('ai3'),140,500,20,1000,'center','9A9AA2'); for _,k in ipairs({'ia1','ia2','ia3'}) do setObjectCamera(k,'other') end
     return Function_Stop
   end

@@ -230,13 +230,16 @@ class Toque extends Sprite
 		soltar = [];
 	}
 
+	/** o flixel confunde A, S e W com outras teclas se a letra nao vier junto */
+	static inline function letra(k:Int):Int return k >= 65 && k <= 90 ? k + 32 : k == 13 || k == 27 || k == 32 ? k : 0;
+
 	function tecla(z:Zona, baixo:Bool)
 	{
 		#if TESTE_X86 trace('tecla ${z.id} $baixo ${z.tecla} ${ClientPrefs.keyBinds.get(z.nota)}'); #end
 		var k:Int = z.tecla != null ? z.tecla : cast ClientPrefs.keyBinds.get(z.nota)[0];
 		var s = artes.get(z.id);
 		if(s != null) s.alpha = baixo ? 1 : (z.id.charAt(0) == 'n' || z.id == 'espaco' ? .3 : .5);
-		stage.dispatchEvent(new KeyboardEvent(baixo ? KeyboardEvent.KEY_DOWN : KeyboardEvent.KEY_UP, true, true, 0, k));
+		stage.dispatchEvent(new KeyboardEvent(baixo ? KeyboardEvent.KEY_DOWN : KeyboardEvent.KEY_UP, true, true, letra(k), k));
 	}
 
 	var voltaT:Int = 0;

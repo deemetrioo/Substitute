@@ -172,8 +172,9 @@
 	
 	<!--Used for Izzy Engine's crash handler-->
 	<haxedef name="HXCPP_CHECK_POINTER" if="CRASH_HANDLER" />
-	<haxedef name="HXCPP_STACK_LINE" if="CRASH_HANDLER" />
-	<haxedef name="HXCPP_STACK_TRACE" if="CRASH_HANDLER" />
+	<!-- sem anotar cada linha que passa (so serve pra relatorio de erro e pesa em todo quadro); a protecao contra nulo continua -->
+	<haxedef name="HXCPP_GC_BIG_BLOCKS" />
+	<haxedef name="analyzer-optimize" />
 	
 	<!--Disable deprecated warnings-->
 	<haxedef name='no-deprecation-warnings' />

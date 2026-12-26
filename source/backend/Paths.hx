@@ -245,7 +245,7 @@ class Paths
 			var file:String = getPath(key, IMAGE, parentFolder, true);
 			#if MODS_ALLOWED
 			if (FileSystem.exists(file))
-				bitmap = BitmapData.fromFile(file);
+				{ var t0 = haxe.Timer.stamp(); bitmap = Precarga.pega(file); if(bitmap == null) bitmap = BitmapData.fromFile(file); carga(file, t0); }
 			else #end if (OpenFlAssets.exists(file, IMAGE))
 				bitmap = OpenFlAssets.getBitmapData(file);
 
@@ -421,6 +421,11 @@ class Paths
 	}
 
 	public static var currentTrackedSounds:Map<String, Sound> = [];
+	static var medir:Bool = #if sys Sys.getEnv('SUBST_MEDE') == '1' #else false #end;
+	@:access(states.PlayState.startedCountdown)
+	static function carga(f:String, t0:Float)
+		if(medir) trace('CARGA ' + (states.PlayState.instance != null && states.PlayState.instance.startedCountdown ? 'NO MEIO ' : 'antes ') + Math.round((haxe.Timer.stamp() - t0) * 1000) + 'ms ' + f + ' @' + (states.PlayState.SONG == null ? '' : formatToSongPath(states.PlayState.SONG.song)));
+
 	public static function returnSound(key:String, ?path:String, ?modsAllowed:Bool = true, ?beepOnNull:Bool = true)
 	{
 		var file:String = getPath(Language.getFileTranslation(key) + '.$SOUND_EXT', SOUND, path, modsAllowed);
@@ -430,7 +435,7 @@ class Paths
 		{
 			#if sys
 			if(FileSystem.exists(file))
-				currentTrackedSounds.set(file, Sound.fromFile(file));
+				{ var t0 = haxe.Timer.stamp(); currentTrackedSounds.set(file, Sound.fromFile(file)); carga(file, t0); }
 			#else
 			if(OpenFlAssets.exists(file, SOUND))
 				currentTrackedSounds.set(file, OpenFlAssets.getSound(file));

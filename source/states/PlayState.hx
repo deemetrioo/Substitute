@@ -277,6 +277,7 @@ class PlayState extends MusicBeatState
 			Language.reloadPhrases();
 		}
 		nextReloadAll = false;
+		if(SONG != null) backend.Precarga.carrega(Paths.formatToSongPath(SONG.song));
 
 		startCallback = startCountdown;
 		endCallback = endSong;
@@ -2495,7 +2496,7 @@ class PlayState extends MusicBeatState
 					FlxG.sound.music.stop();
 
 					canResync = false;
-					LoadingState.prepareToSong();
+					if(!Paths.fileExists('data/' + Paths.formatToSongPath(SONG.song) + '/precarga.txt', TEXT)) LoadingState.prepareToSong();
 					LoadingState.loadAndSwitchState(new PlayState(), false, false);
 				}
 			}

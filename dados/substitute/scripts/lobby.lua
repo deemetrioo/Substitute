@@ -28,7 +28,7 @@ fimS2=false -- terminou a semana 2
 TOQ=buildTarget=='android' or buildTarget=='ios' or os.getenv('SUBST_TOQUE')=='1'
 if TOQ then -- no celular as dicas viram os botoes da tela
   for k,v in pairs({en={'look around','open','back','choose','difficulty','play'},pt={'olhar em volta','abrir','voltar','escolher','dificuldade','jogar'},es={'mirar','abrir','volver','elegir','dificultad','jugar'},fr={'regarder','ouvrir','retour','choisir','difficulté','jouer'},it={'guardare','aprire','indietro','scegliere','difficoltà','gioca'},de={'umsehen','öffnen','zurück','wählen','Schwierigkeit','spielen'},ru={'смотреть','открыть','назад','выбор','сложность','играть'}}) do if T[k] then
-    T[k].sel='<  >  '..v[1]..'      A  '..v[2]..'      B  '..v[3]; T[k].vol='A  '..v[2]..'      B  '..v[3]; T[k].fph='<  >  '..v[4]..'      Q  E  '..v[5]..'      A  '..v[6]..'      B  '..v[3] end end
+    T[k].sel='<  >  '..v[1]..'      A  '..v[2]..'      B  '..v[3]; T[k].semd='<  >  '..({en='week',pt='semana',es='semana',fr='semaine',it='settimana',de='Woche',ru='неделя'})[k]..'      ^  v  '..v[5]..'      A  '..v[6]..'      B  '..v[3]; T[k].shd='<  >  '..v[4]..'      A  '..({en='buy / equip',pt='comprar / equipar',es='comprar / equipar',fr='acheter / équiper',it='compra / usa',de='kaufen / ausrüsten',ru='купить / надеть'})[k]..'      B  '..v[3]; T[k].vol='A  '..v[2]..'      B  '..v[3]; T[k].fph='<  >  '..v[4]..'      Q  E  '..v[5]..'      A  '..v[6]..'      B  '..v[3] end end
 end
 local function t(k) return (T[L] or T.en)[k] end
 local ID={'play','ach','conf','shop','songs'} -- sentido horario, 72 graus cada
@@ -97,7 +97,7 @@ local ss=1
 local WM={{'Normal Match','Reconnected',"Don't Leave",'Full Servers'},{'Voice Call','Hold On','DELETE'}}
 local function semTxt()
   for _,k in ipairs({'sg1','sg2','sg3','sg4'}) do removeLuaText(k,true) end
-  local x=ss==1 and 56 or 640; local al=ss==1 and 'left' or 'right'; local dx=ss==1 and -90 or 90; local cor=ss==1 and '6CF06C' or 'FF4A36'
+  local x=ss==1 and (TOQ and 290 or 56) or (TOQ and 410 or 640); local al=ss==1 and 'left' or 'right'; local dx=ss==1 and -90 or 90; local cor=ss==1 and '6CF06C' or 'FF4A36'
   tex('sg1',t('wk')[ss],x+dx,452,30,584,al,cor); setTextFont('sg1',L=='ru' and 'roblox.ttf' or 'bungee.ttf'); tex('sg2',t('wn')[ss],x+dx,484,58,584,al); setTextFont('sg2',L=='ru' and 'roblox.ttf' or 'bungee.ttf'); setTextBorder('sg2',4,'000000')
   tex('sg3',table.concat(WM[ss],'  -  '),x+dx,560,19,584,al,'E4E8F0'); tex('sg4','<  '..DIFS[dif]:upper()..'  >',x+dx,592,32,584,al,'FFFFFF'); setTextFont('sg4',L=='ru' and 'roblox.ttf' or 'bungee.ttf')
   for i=1,4 do startTween(nil,'sg'..i,{x=x},.32,{ease='backOut',startDelay=i*.04}) end
@@ -137,7 +137,7 @@ local function semAbre()
   makeLuaSprite('semf',nil,-60,-60); makeGraphic('semf',1400,840,'08080C'); G0={0,235}; G1={886,198}
   for _,q in ipairs({{'rgf','rasga_fundo',-38,-22},{'rgb','rasga_bicho',0,0},{'folhaL','folhaL',-38,800},{'folhaR','folhaR',570,800},{'folha','folha',-38,800},{'rg0','rasga_g0',G0[1],G0[2]},{'rg1','rasga_g1',G1[1],G1[2]}}) do makeLuaSprite(q[1],'subst/'..q[2],q[3],q[4]) end
   for _,k in ipairs(SPS) do setObjectCamera(k,'other'); addLuaSprite(k,true) end; scaleObject('rgf',1.06,1.06); int=1; for _,k in ipairs({'rgf','rgb','rg0','rg1'}) do setProperty(k..'.visible',false) end
-  playSound('subst_mundo1',0,'mu1',true); playSound('subst_mundo2',0,'mu2',true); runHaxeCode("FlxG.sound.music.fadeOut(.5,0);")
+  playSound('subst_mundo1',0,'mu1',true); playSound('subst_mundo2',0,'mu2',true); local mt=(getSoundTime('') or 0)%19200; setSoundTime('mu1',mt); setSoundTime('mu2',mt); runHaxeCode("FlxG.sound.music.fadeOut(.5,0);")
   setTextString('aj',''); tex('semh',t('semd'),0,688,16,1280,'center','E4E8F0'); semMuda(1,true); setObjectOrder('tj',9999)
 end
 local function semLimpa() sem=false; setProperty('camGame.visible',true); for _,w in ipairs({'folhaLc','folhaRc'}) do cancelTween(w) end; stopSound('mu1'); stopSound('mu2'); runHaxeCode("FlxG.sound.music.fadeIn(.8,0,1);"); for _,k in ipairs(SPS) do if luaSpriteExists(k) then removeLuaSprite(k,true) end end; for i=1,18 do if luaSpriteExists('pp'..i) then for _,q in ipairs({'x','y','a'}) do cancelTween('pp'..i..q) end; removeLuaSprite('pp'..i,true) end end; for _,k in ipairs({'sg1','sg2','sg3','sg4','semh'}) do removeLuaText(k,true) end end
@@ -255,7 +255,7 @@ local function fpAbre()
   makeLuaSprite('fdp','subst/fpu_painel',924,64); noFundo('fdp'); makeLuaSprite('fdi','subst/fp_match',942,82); noFundo('fdi'); makeLuaSprite('fdk','subst/fpu_cadeado',1066,120); noFundo('fdk'); makeLuaSprite('fdj','subst/fpu_joia',942,429); noFundo('fdj'); makeLuaSprite('fdg','subst/fpu_gente',1042,429); noFundo('fdg'); makeLuaSprite('fdd','subst/fpu_dif',942,524); noFundo('fdd'); makeLuaSprite('fdb','subst/fpu_jogar',942,586); noFundo('fdb')
   setTextString('aj',t('fph')); fpGrade()
 end
-local function fpLimpa() fpOn=false; setProperty('camGame.visible',true); fpLimpaG(); for _,k in ipairs({'ffu','fp1','fp2','fp3','fp4','fbo','fdp','fdi','fdk','fdj','fdg','fdd','fdb'}) do removeLuaSprite(k,true) end; for _,k in ipairs({'ft1','ft2','ft3','ft4','fq1','fq2','fq3','fq4','fd1','fd2','fd3','fd4','fd5','fd6','fd7'}) do removeLuaText(k,true) end end
+local function fpLimpa() fpOn=false; setProperty('camGame.visible',true); fpLimpaG(); for _,k in ipairs({'ffu','fp1','fp2','fp3','fp4','fbo','fdp','fdi','fdk','fdj','fdg','fdd','fdb'}) do removeLuaSprite(k,true) end; for _,k in ipairs({'ft1','ft2','ft3','ft4','fq1','fq2','fq3','fq4','fd1','fd2','fd3','fd4','fd5','fd6','fd7','fd8'}) do removeLuaText(k,true) end end
 local function fpAnda(e)
   if fpM and math.abs(fpM-mya)>.5 then if mya>690 then fpA=(#PRA-3)*212 elseif mya<58 then fpA=0 end end; fpM=mya
   fpO=fpO+(fpA-fpO)*math.min(1,e*11); if math.abs(fpA-fpO)<.4 then fpO=fpA end
@@ -392,5 +392,6 @@ function onTimerCompleted(n)
   end
 end
 function onPause() if on then return Function_Stop end end
+function onSongStart() if on then runHaxeCode("import flixel.FlxG; if(FlxG.sound.music!=null){ FlxG.sound.music.looped=true; FlxG.sound.music.onComplete=null; }") end end -- a musica da praca da a volta sozinha
 function onEndSong() if on and not vai then loadSong('Server Lobby',1); return Function_Stop end end
 function onGameOver() if on then return Function_Stop end end
