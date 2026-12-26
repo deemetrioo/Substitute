@@ -288,10 +288,10 @@ function onCreate()
   if songName=='Tutorial' and isStoryMode then pula=true; setPropertyFromClass('states.PlayState','isStoryMode',false); makeLuaSprite('pt',nil,-50,-50); makeGraphic('pt',1400,900,'000000'); setObjectCamera('pt','other'); addLuaSprite('pt',true); return end
   on=songName=='Server Lobby'; if not on then return end
   runHaxeCode("import backend.Difficulty; Difficulty.list=['Normal','Hard']; return null;")
-  if buildTarget=='mac' then runHaxeCode([[ // no Mac o programa nao sabe o nome das fontes: abre os arquivos e registra
-    import openfl.text.Font; import openfl.utils.Assets; import sys.io.File; import sys.FileSystem; import backend.Paths; import flixel.FlxG;
+  if buildTarget=='mac' or os.getenv('SUBST_FONTES') then runHaxeCode([[ // no Mac o programa nao sabe o nome das fontes: abre os arquivos e registra
+    import openfl.text.Font; import openfl.utils.Assets; import sys.FileSystem; import backend.Paths; import flixel.FlxG;
     if(FlxG.save.data!=null && Font.__registeredFonts[0].__fontPath!='sub') { var ult=null;
-      for(n in ['bungee.ttf','chat.ttf','filme.ttf','vcr.ttf','roblox.ttf']) try{ var c=Paths.font(n); if(FileSystem.exists(c)){ var f=Font.fromBytes(File.getBytes(c)); if(f!=null){ f.__fontPath=c; Font.__registeredFonts.insert(0,f); Font.__fontByName.set(f.fontName,f); Assets.cache.setFont(c,f); ult=f; } } }catch(e:Dynamic){ trace('fonte '+n+' '+e); }
+      for(n in ['bungee.ttf','chat.ttf','filme.ttf','vcr.ttf','roblox.ttf']) try{ var c=Paths.font(n); if(FileSystem.exists(c)){ var f=Font.fromFile(FileSystem.absolutePath(c)); if(f!=null){ f.name='sub_'+n; f.__fontPath=c; Font.__registeredFonts.insert(0,f); Font.__fontByName.set(f.fontName,f); Assets.cache.setFont(c,f); ult=f; } } }catch(e:Dynamic){ trace('fonte '+n+' '+e); }
       if(ult!=null) ult.__fontPath='sub'; }
     return null;
   ]]) end
@@ -305,7 +305,7 @@ function onStartCountdown() if pula then loadSong('Server Lobby',1); return Func
 function onCreatePost()
   if not on then return end
   runHaxeCode([[ function poe(k,x,y,a){ var c=getVar(k); if(c==null) return; c.visible=(x>-300&&x<1580&&a>0.02); c.alpha=a; var s=0.86*c.jsonScale; c.scale.set(s,s); var w=c.frameWidth; var h=c.frameHeight; c.offset.set(0,0); c.x=x-w/2; c.y=y+61-(h+h*s)/2; } ]])
-  setProperty('camHUD.visible',false); setProperty('isCameraOnForcedPos',true); setProperty('canPause',false); setProperty('allowDebugKeys',false); setProperty('dad.visible',false); setPropertyFromClass('flixel.FlxG','mouse.visible',true)
+  setProperty('camHUD.visible',false); setProperty('isCameraOnForcedPos',true); setProperty('canPause',false); setProperty('allowDebugKeys',false); setProperty('dad.visible',false); setPropertyFromClass('flixel.FlxG','mouse.visible',buildTarget~='android' and buildTarget~='ios')
   setProperty('boyfriend.visible',false); setProperty('gf.visible',false); extra('steph','stephani'); extra('kaua','kaua'); extra('raf','rafael'); for _,k in ipairs({'steph','kaua','raf'}) do setScrollFactor(k,0,0); runHaxeCode("getVar('"..k.."').scrollFactor.set(0,0);") end
   makeAnimatedLuaSprite('jog','subst/lob_jog',0,0); for _,a in ipairs({'idle','esq','dir','pula'}) do addAnimationByPrefix('jog',a,a,a=='idle' and 20 or 24,a=='idle') end; playAnim('jog','idle',true); setScrollFactor('jog',0,0); addLuaSprite('jog',true); poeJog()
   makeLuaSprite('vi','subst/vinheta',0,0); scaleObject('vi',2,2); setObjectCamera('vi','other'); setProperty('vi.alpha',.22); addLuaSprite('vi',true)
