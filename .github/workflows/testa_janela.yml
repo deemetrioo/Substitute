@@ -1,0 +1,53 @@
+name: testa_janela
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    strategy:
+      matrix:
+        include:
+          - {n: normal, song: 'Normal Match', dif: 0, espera: 45, fotos: 34}
+          - {n: player2, song: 'Player 2', dif: 1, espera: 30, fotos: 70}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - name: Baixa
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0 -p '*Windows.zip' -R ${{ github.repository }}; 7z x -y *Windows.zip > /dev/null
+          gh release download 24.2.7 -R pal1000/mesa-dist-win -p 'mesa3d-*-release-msvc.7z' && 7z x -y mesa3d-*.7z -omesa > /dev/null
+          cp mesa/x64/*.dll SUBSTITUTE/; cp .github/zz_auto.lua SUBSTITUTE/dados/substitute/scripts/
+      - name: Joga
+        shell: pwsh
+        run: |
+          Set-DisplayResolution -Width 1920 -Height 1080 -Force
+          $env:GALLIUM_DRIVER='llvmpipe'; $env:ALSOFT_DRIVERS='null'; $env:SUBST_SONG='${{ matrix.song }}'; $env:SUBST_DIF='${{ matrix.dif }}'
+          New-Item -ItemType Directory telas | Out-Null
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          Add-Type -Name K -Namespace W -MemberDefinition '[DllImport("user32.dll")] public static extern void keybd_event(byte k, byte s, uint f, IntPtr e);'
+          $n=100
+          function Foto { $script:n++; $b=[System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $m=New-Object System.Drawing.Bitmap $b.Width,$b.Height; $g=[System.Drawing.Graphics]::FromImage($m); $g.CopyFromScreen(0,0,0,0,$m.Size); $q=New-Object System.Drawing.Bitmap $m,960,540; $q.Save("$pwd\telas\$($script:n).jpg",[System.Drawing.Imaging.ImageFormat]::Jpeg); $m.Dispose(); $q.Dispose() }
+          function Enter_ { [W.K]::keybd_event(13,28,0,[IntPtr]::Zero); Start-Sleep -Milliseconds 150; [W.K]::keybd_event(13,28,2,[IntPtr]::Zero) }
+          1..60 | % { "linha $_ : este texto esta ATRAS do jogo, na tela do computador" } | Out-File fundo.txt
+          Start-Process notepad fundo.txt -WindowStyle Maximized; Start-Sleep 3
+          $p=Start-Process "$pwd\SUBSTITUTE\SUBSTITUTE.exe" -WorkingDirectory "$pwd\SUBSTITUTE" -PassThru
+          Start-Sleep 20
+          $w=New-Object -ComObject WScript.Shell; $w.AppActivate($p.Id) | Out-Null
+          foreach($s in 5,14,3){ Enter_; Start-Sleep $s }
+          Start-Sleep 14; Enter_; Foto; Start-Sleep ${{ matrix.espera }}
+          1..${{ matrix.fotos }} | % { Foto; Start-Sleep -Milliseconds 900 }
+          "saiu: $($p.HasExited) $($p.ExitCode)" | Out-File telas/fim.txt
+          Get-ChildItem SUBSTITUTE/crash -ErrorAction SilentlyContinue | Copy-Item -Destination telas
+      - name: Guarda
+        if: always()
+        shell: bash
+        run: |
+          cd telas && git init -q -b jan_${{ matrix.n }} && git add -A && git -c user.name=teste -c user.email=teste@users.noreply.github.com commit -qm telas
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" jan_${{ matrix.n }}
