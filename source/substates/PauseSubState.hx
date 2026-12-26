@@ -73,7 +73,7 @@ class PauseSubState extends MusicBeatSubstate
 		#if !mobile
 		var seta = Paths.image('subst/mouse');
 		if(seta != null) FlxG.mouse.load(seta.bitmap, 1, 0, 0);
-		FlxG.mouse.visible = true;
+		FlxG.mouse.visible = !backend.Toque.ligado;
 		#end
 
 		var bg:FlxSprite = new FlxSprite().makeGraphic(1, 1, FlxColor.BLACK);
@@ -339,7 +339,7 @@ class PauseSubState extends MusicBeatSubstate
 			var em:Bool = mx >= b.x && mx < b.x + b.w && my >= b.y && my < b.y + b.h;
 			if(aviso != null && em && (FlxG.mouse.justMoved || FlxG.mouse.justPressed)) escolheSair = i;
 			if(b.brilho != null) b.brilho.visible = aviso != null ? i == escolheSair : em;
-			if(em && FlxG.mouse.justPressed) clicou = b;
+			if(em && FlxG.mouse.justPressed && !backend.Toque.pegou) clicou = b;
 		}
 		if(trava > 0) return;
 		if(clicou != null) { clicou.faz(); return; }

@@ -32,6 +32,8 @@ class Toque extends Sprite
 	static final CORES:Array<Int> = [0xE23B3B, 0x3B8CFF, 0x3BD16F, 0xFFD23B];
 	static final NOTAS:Array<String> = ['note_left', 'note_down', 'note_up', 'note_right'];
 
+	/** o ultimo toque caiu num botao desenhado? (entao nao e clique na tela) */
+	public static var pegou:Bool = false;
 	var zonas:Array<Zona> = [];
 	var dedos:Map<Int, Zona> = [];
 	var modo:String = '';
@@ -91,7 +93,9 @@ class Toque extends Sprite
 			case 'toca':
 				zonas.push({id: 'tudo', x: 0, y: 0, w: L, h: A, cor: 0, tecla: 13, some: true});
 			case 'praca':
-				zonas.push({id: 'volta', x: 8, y: 52, w: 84, h: 64, cor: 0x232527, txt: '<', tecla: 27});
+				direcional();
+				zonas.push({id: 'q', x: 8, y: 330, w: 84, h: 64, cor: 0x232527, txt: 'Q', tecla: 81});
+				zonas.push({id: 'r', x: 1188, y: 330, w: 84, h: 64, cor: 0x232527, txt: 'E', tecla: 69});
 			case 'morte':
 				zonas.push({id: 'sai', x: 645, y: 400, w: 260, h: 120, cor: 0, tecla: 27, some: true});
 				zonas.push({id: 'volta', x: 8, y: 52, w: 84, h: 64, cor: 0x232527, txt: '<', tecla: 27});
@@ -107,14 +111,24 @@ class Toque extends Sprite
 				}
 				for(i in 0...4) zonas.push({id: 'n$i', x: i * L / 4, y: topo, w: L / 4, h: base, cor: CORES[i], nota: NOTAS[i]});
 			case 'menu':
-				zonas.push({id: 'e', x: 20, y: 500, w: 100, h: 100, cor: 0x232527, txt: '<', nota: 'ui_left'});
-				zonas.push({id: 'd', x: 220, y: 500, w: 100, h: 100, cor: 0x232527, txt: '>', nota: 'ui_right'});
-				zonas.push({id: 'c', x: 120, y: 400, w: 100, h: 100, cor: 0x232527, txt: '^', nota: 'ui_up'});
-				zonas.push({id: 'b', x: 120, y: 600, w: 100, h: 100, cor: 0x232527, txt: 'v', nota: 'ui_down'});
-				zonas.push({id: 'ok', x: 1130, y: 560, w: 130, h: 130, cor: 0x1E9A3C, txt: 'A', tecla: 13});
-				zonas.push({id: 'volta', x: 980, y: 590, w: 110, h: 110, cor: 0xC8301E, txt: 'B', tecla: 27});
+				direcional();
+			case 'livre':
+				direcional();
+				zonas.push({id: 'q', x: 8, y: 330, w: 84, h: 64, cor: 0x232527, txt: 'Q', tecla: 81});
+				zonas.push({id: 'r', x: 1188, y: 330, w: 84, h: 64, cor: 0x232527, txt: 'E', tecla: 69});
 		}
 		for(z in zonas) if(!z.some) desenha(z);
+	}
+
+	/** cruz na esquerda, A e B na direita: serve pra todos os menus */
+	function direcional()
+	{
+		zonas.push({id: 'e', x: 4, y: 512, w: 92, h: 92, cor: 0x232527, txt: '<', nota: 'ui_left'});
+		zonas.push({id: 'd', x: 180, y: 512, w: 92, h: 92, cor: 0x232527, txt: '>', nota: 'ui_right'});
+		zonas.push({id: 'c', x: 92, y: 424, w: 92, h: 92, cor: 0x232527, txt: '^', nota: 'ui_up'});
+		zonas.push({id: 'b', x: 92, y: 600, w: 92, h: 92, cor: 0x232527, txt: 'v', nota: 'ui_down'});
+		zonas.push({id: 'ok', x: 1156, y: 540, w: 116, h: 116, cor: 0x1E9A3C, txt: 'A', tecla: 13});
+		zonas.push({id: 'volta', x: 1030, y: 590, w: 104, h: 104, cor: 0xC8301E, txt: 'B', tecla: 27});
 	}
 
 	function desenha(z:Zona)
@@ -164,6 +178,8 @@ class Toque extends Sprite
 	function desce(id:Int, x:Float, y:Float)
 	{
 		var z = acha(px(x), py(y));
+		#if TESTE_X86 trace('toque $id $x $y de ${stage.stageWidth}x${stage.stageHeight} modo $modo -> ${z == null ? null : z.id}'); #end
+		pegou = z != null && !z.some;
 		if(z == null) return;
 		if(dedos.exists(id)) sobe(id);
 		dedos.set(id, z);
@@ -216,6 +232,7 @@ class Toque extends Sprite
 
 	function tecla(z:Zona, baixo:Bool)
 	{
+		#if TESTE_X86 trace('tecla ${z.id} $baixo ${z.tecla} ${ClientPrefs.keyBinds.get(z.nota)}'); #end
 		var k:Int = z.tecla != null ? z.tecla : cast ClientPrefs.keyBinds.get(z.nota)[0];
 		var s = artes.get(z.id);
 		if(s != null) s.alpha = baixo ? 1 : (z.id.charAt(0) == 'n' || z.id == 'espaco' ? .3 : .5);

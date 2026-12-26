@@ -25,8 +25,10 @@ de={c2="CONTROLLER 2",req="Beende Woche 2 zum Freischalten",v_oi2="er brachte mi
 it={c2="CONTROLLER 2",req="Finisci la settimana 2 per sbloccare",v_oi2="me le portava lui. credeva fossero regali.",xad="SCACCHIERA",v_xadrez="un uomo di pietra l'ha lasciata per pagare da bere.",v_song2="è al bar adesso. vai a sederti.",mask="MASCHERA ROTTA",deck="VECCHIO MAZZO",unl="Compra \"%s\" nel negozio",v_oi="guarda con calma. io ho tempo.",v_controle="era un suo regalo. nessuno ha più preso il secondo.",v_mascara="non ancora in vendita. lui cerca ancora quel volto.",v_baralho="cinque posti. qualcuno arriva sempre tardi.",v_ouro="brilla. a lui piaceva ciò che brilla.",v_vidro="attento. si rompe dall'interno.",v_x="non è pronto. torna più tardi.",v_song="ci ha lasciato una canzone. vai ad ascoltarla.",v_skin="ti sta bene.",v_poor="ti mancano robux. vai a giocare.",v_own="quello è già tuo."},
 ru={c2="ДЖОЙСТИК 2",req="Пройди неделю 2, чтобы открыть",v_oi2="это он приносил. думал, что это подарки.",xad="ШАХМАТЫ",v_xadrez="каменный человек оставил их вместо платы за напитки.",v_song2="он сейчас в баре. иди и садись.",mask="МАСКА",deck="СТАРАЯ КОЛОДА",unl="Купи «%s» в магазине",v_oi="не спеши. времени у меня много.",v_controle="это его подарок. второй с тех пор никто не держал.",v_mascara="пока не продаётся. он всё ещё ищет это лицо.",v_baralho="пять мест. кто-то всегда опаздывает.",v_ouro="блестит. он любил блестящее.",v_vidro="осторожно. оно бьётся изнутри.",v_x="ещё не готово. приходи позже.",v_song="он оставил внутри песню. послушай.",v_skin="тебе идёт.",v_poor="не хватает robux. иди поиграй.",v_own="это уже твоё."}}) do for a,b in pairs(v) do T[k][a]=b end end
 fimS2=false -- terminou a semana 2
-if buildTarget=='android' or buildTarget=='ios' then -- no celular as dicas de teclado viram toque
-  for k,v in pairs({en='TAP THE SIDES  look around      TAP THE MIDDLE  open',pt='TOQUE NOS LADOS  olhar em volta      TOQUE NO MEIO  abrir',es='TOCA LOS LADOS  mirar      TOCA EL CENTRO  abrir',fr='TOUCHE LES CÔTÉS  regarder      TOUCHE LE CENTRE  ouvrir',it='TOCCA I LATI  guardare      TOCCA IL CENTRO  aprire',de='SEITEN ANTIPPEN  umsehen      MITTE ANTIPPEN  öffnen',ru='КОСНИСЬ КРАЯ  смотреть      КОСНИСЬ ЦЕНТРА  открыть'}) do if T[k] then T[k].sel=v; T[k].vol=''; T[k].fph='' end end
+TOQ=buildTarget=='android' or buildTarget=='ios' or os.getenv('SUBST_TOQUE')=='1'
+if TOQ then -- no celular as dicas viram os botoes da tela
+  for k,v in pairs({en={'look around','open','back','choose','difficulty','play'},pt={'olhar em volta','abrir','voltar','escolher','dificuldade','jogar'},es={'mirar','abrir','volver','elegir','dificultad','jugar'},fr={'regarder','ouvrir','retour','choisir','difficulté','jouer'},it={'guardare','aprire','indietro','scegliere','difficoltà','gioca'},de={'umsehen','öffnen','zurück','wählen','Schwierigkeit','spielen'},ru={'смотреть','открыть','назад','выбор','сложность','играть'}}) do if T[k] then
+    T[k].sel='<  >  '..v[1]..'      A  '..v[2]..'      B  '..v[3]; T[k].vol='A  '..v[2]..'      B  '..v[3]; T[k].fph='<  >  '..v[4]..'      Q  E  '..v[5]..'      A  '..v[6]..'      B  '..v[3] end end
 end
 local function t(k) return (T[L] or T.en)[k] end
 local ID={'play','ach','conf','shop','songs'} -- sentido horario, 72 graus cada
@@ -305,7 +307,7 @@ function onStartCountdown() if pula then loadSong('Server Lobby',1); return Func
 function onCreatePost()
   if not on then return end
   runHaxeCode([[ function poe(k,x,y,a){ var c=getVar(k); if(c==null) return; c.visible=(x>-300&&x<1580&&a>0.02); c.alpha=a; var s=0.86*c.jsonScale; c.scale.set(s,s); var w=c.frameWidth; var h=c.frameHeight; c.offset.set(0,0); c.x=x-w/2; c.y=y+61-(h+h*s)/2; } ]])
-  setProperty('camHUD.visible',false); setProperty('isCameraOnForcedPos',true); setProperty('canPause',false); setProperty('allowDebugKeys',false); setProperty('dad.visible',false); setPropertyFromClass('flixel.FlxG','mouse.visible',buildTarget~='android' and buildTarget~='ios')
+  setProperty('camHUD.visible',false); setProperty('isCameraOnForcedPos',true); setProperty('canPause',false); setProperty('allowDebugKeys',false); setProperty('dad.visible',false); setPropertyFromClass('flixel.FlxG','mouse.visible',not TOQ)
   setProperty('boyfriend.visible',false); setProperty('gf.visible',false); extra('steph','stephani'); extra('kaua','kaua'); extra('raf','rafael'); for _,k in ipairs({'steph','kaua','raf'}) do setScrollFactor(k,0,0); runHaxeCode("getVar('"..k.."').scrollFactor.set(0,0);") end
   makeAnimatedLuaSprite('jog','subst/lob_jog',0,0); for _,a in ipairs({'idle','esq','dir','pula'}) do addAnimationByPrefix('jog',a,a,a=='idle' and 20 or 24,a=='idle') end; playAnim('jog','idle',true); setScrollFactor('jog',0,0); addLuaSprite('jog',true); poeJog()
   makeLuaSprite('vi','subst/vinheta',0,0); scaleObject('vi',2,2); setObjectCamera('vi','other'); setProperty('vi.alpha',.22); addLuaSprite('vi',true)
@@ -329,12 +331,12 @@ function onUpdate(e)
   tm=tm+e; anda(e); if sem then semAnda(e) elseif ljOn then ljAnda(e) elseif fpOn then fpAnda(e) end
   local rr=robux(); if entrou==1 and rbV~=rr then if rr>rbV and not rbG then rbG=true; tex('rb_g',t('got')..'  +'..(rr-rbV)..'  ROBUX',240,52,30,800,'center','FFD23A'); setTextFont('rb_g',L=='ru' and 'roblox.ttf' or 'bungee.ttf'); setTextBorder('rb_g',3,'000000'); playSound('subst_msg',.8); runTimer('rbf',2.6) end; local d=rr-rbV; rbV=rbV+(d>0 and 1 or -1)*math.min(math.abs(d),math.max(1,math.abs(d)*e*3.2)); carteira(rbV); if rbV==rr then salvaD('rbx_v',rr) end end
   if saindo or entrou==0 then return end
-  local mx,my=getMouseX('other'),getMouseY('other'); local mov=math.abs(mx-mxa)+math.abs(my-mya)>2; mxa,mya=mx,my; local clic=mouseClicked('left')
+  local mx,my=getMouseX('other'),getMouseY('other'); local mov=math.abs(mx-mxa)+math.abs(my-mya)>2; mxa,mya=mx,my; local clic=mouseClicked('left'); if TOQ then mov=false; clic=false; mxa=640 end
   if sem then
     if keyJustPressed('ui_left') then semMuda(1) elseif keyJustPressed('ui_right') then semMuda(2) end
     if keyJustPressed('ui_up') or keyJustPressed('ui_down') then dif=(dif-1+(keyJustPressed('ui_up') and 1 or -1))%2+1; playSound('scrollMenu',.6); setTextString('sg4','<  '..DIFS[dif]:upper()..'  >') end
     if clic then local lado=mx<(ss==1 and 900 or 320) and 1 or 2; if lado~=ss then semMuda(lado) elseif dentro(ss==1 and 56 or 864,586,360,48) then dif=dif%2+1; playSound('scrollMenu',.6); setTextString('sg4','<  '..DIFS[dif]:upper()..'  >') else semVai() end; return end
-    if keyJustPressed('accept') then semVai() elseif keyJustPressed('back') or mouseClicked('right') then volta() end
+    if keyJustPressed('accept') then semVai() elseif keyJustPressed('back') or (not TOQ and mouseClicked('right')) then volta() end
     return
   end
   if ljOn then
@@ -342,7 +344,7 @@ function onUpdate(e)
     local v=lj; if keyJustPressed('ui_left') then if lj==1 then ljPagina(-1); lj=6; v=0 else lj=lj-1 end elseif keyJustPressed('ui_right') then if lj==6 then ljPagina(1); v=0 else lj=lj+1 end end; if keyJustPressed('ui_up') or keyJustPressed('ui_down') then lj=(lj+2)%6+1 end
     for i,P in ipairs(LP) do if (mov or clic) and dentro(P[1]-90,P[2]-130,180,195) then lj=i; if clic then ljPinta(); ljCompra(); return end end end
     if v~=lj then playSound('scrollMenu',.5); ljPinta(); vend1=true; ljOlha() end
-    if keyJustPressed('accept') then ljCompra() elseif keyJustPressed('back') or mouseClicked('right') then volta() end
+    if keyJustPressed('accept') then ljCompra() elseif keyJustPressed('back') or (not TOQ and mouseClicked('right')) then volta() end
     return
   end
   if fpOn then
@@ -353,7 +355,7 @@ function onUpdate(e)
       for k=1,n do local x,y=fpPos(k); if dentro(x,y,142,166) then if k==fpI then fpJoga() else fpVai(k) end; return end end
       if n>0 then if dentro(942,524,296,40) then fpDif(mx<1090 and -1 or 1) elseif dentro(942,586,296,64) then fpJoga(); return end end
     end
-    if keyJustPressed('accept') then fpJoga() elseif keyJustPressed('back') or mouseClicked('right') then volta() end
+    if keyJustPressed('accept') then fpJoga() elseif keyJustPressed('back') or (not TOQ and mouseClicked('right')) then volta() end
     return
   end
   if aberta then
@@ -363,7 +365,7 @@ function onUpdate(e)
       if v~=si then playSound('scrollMenu',.5); pinta() end
       if keyJustPressed('accept') and linhas[si] then linhas[si][3](); return end
     end
-    if keyJustPressed('back') or mouseClicked('right') then volta() end
+    if keyJustPressed('back') or (not TOQ and mouseClicked('right')) then volta() end
     return
   end
   if keyJustPressed('ui_left') then escolhe((cur-2)%#ID+1,-1) end
