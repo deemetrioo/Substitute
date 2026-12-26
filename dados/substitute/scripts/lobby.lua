@@ -304,6 +304,18 @@ function onCreate()
   setProperty('skipCountdown',true); setPropertyFromClass('openfl.Lib','application.window.title','SUBSTITUTE - 4 players online')
 end
 function onStartCountdown() if pula then loadSong('Server Lobby',1); return Function_Stop end end
+-- aviso da IA: uma vez por abertura do jogo, logo depois de apertar pra comecar
+local IA={en={'MADE WITH THE HELP OF AI','This game was built with AI assistance.\nIt is not AI slop: the ideas, the characters\nand every choice were directed by GhostyRafa.',TOQ and 'TAP to continue' or 'Press ENTER'},pt={'FEITO COM AJUDA DE IA','Este jogo foi feito com o auxílio de inteligência artificial.\nNão é AI slop: as ideias, os personagens\ne cada escolha foram dirigidos por GhostyRafa.',TOQ and 'Toque para continuar' or 'Aperte ENTER'},es={'HECHO CON AYUDA DE IA','Este juego se hizo con ayuda de inteligencia artificial.\nNo es AI slop: las ideas, los personajes\ny cada decisión fueron dirigidos por GhostyRafa.',TOQ and 'Toca para continuar' or 'Pulsa ENTER'},fr={'FAIT AVEC L\'AIDE DE L\'IA','Ce jeu a été réalisé avec l\'aide de l\'IA.\nCe n\'est pas de l\'AI slop : idées, personnages\net choix ont été dirigés par GhostyRafa.',TOQ and 'Touche pour continuer' or 'Appuie sur ENTRÉE'},de={'MIT HILFE VON KI GEMACHT','Dieses Spiel entstand mit Hilfe von KI.\nEs ist kein AI slop: Ideen, Figuren und\nalle Entscheidungen stammen von GhostyRafa.',TOQ and 'Zum Fortfahren tippen' or 'ENTER drücken'},it={'FATTO CON L\'AIUTO DELL\'IA','Questo gioco è stato creato con l\'aiuto dell\'IA.\nNon è AI slop: idee, personaggi e ogni\nscelta sono stati diretti da GhostyRafa.',TOQ and 'Tocca per continuare' or 'Premi INVIO'},ru={'СДЕЛАНО С ПОМОЩЬЮ ИИ','Эта игра создана с помощью ИИ.\nЭто не AI slop: идеями, персонажами\nи каждым решением руководил GhostyRafa.',TOQ and 'Коснись, чтобы продолжить' or 'Нажми ENTER'}}
+local iaT=0
+local function iaAbre()
+  if runHaxeCode("import backend.Paths; if(Paths.dumpExclusions.contains('viu_ia')) return true; Paths.dumpExclusions.push('viu_ia'); return false;")==true then return end; setPropertyFromClass('flixel.FlxG','mouse.visible',false); iaT=8; local w=IA[L] or IA.en
+  makeLuaSprite('ia',nil,-10,-10); makeGraphic('ia',1300,740,'0A0A0C'); setObjectCamera('ia','other'); addLuaSprite('ia',true)
+  tex('ia1',w[1],140,210,44,1000,'center','F5CD30'); tex('ia2',w[2],140,310,27,1000,'center'); tex('ia3',w[3],140,500,20,1000,'center','9A9AA2')
+end
+local function iaAnda(e)
+  iaT=iaT-e; if iaT>7.2 or not (iaT<=0 or keyJustPressed('accept') or mouseClicked('left')) then return end
+  iaT=0; for _,k in ipairs({'ia1','ia2','ia3'}) do doTweenAlpha(k..'z',k,0,.35) end; doTweenAlpha('iaz','ia',0,.6); runTimer('iafim',.65)
+end
 function onCreatePost()
   if not on then return end
   runHaxeCode([[ function poe(k,x,y,a){ var c=getVar(k); if(c==null) return; c.visible=(x>-300&&x<1580&&a>0.02); c.alpha=a; var s=0.86*c.jsonScale; c.scale.set(s,s); var w=c.frameWidth; var h=c.frameHeight; c.offset.set(0,0); c.x=x-w/2; c.y=y+61-(h+h*s)/2; } ]])
@@ -314,7 +326,7 @@ function onCreatePost()
   makeLuaSprite('topo','subst/topo',0,0); setObjectCamera('topo','other'); addLuaSprite('topo',true)
   tex('t1','SUBSTITUTE',150,10,17,0,'left','FFE27A'); fimS2=(tonumber(runHaxeCode("import backend.Highscore; var q=0; for(d in 0...2) q+=Highscore.getScore('Delete',d); return q;")) or 0)>0; tex('t2',(t('full'):gsub('^4/4',fimS2 and '2/4' or '5/4')),980,11,16,284,'right','B8F0B0'); makeLuaSprite('rb_m','subst/moeda',600,2); scaleObject('rb_m',.30,.30); setObjectCamera('rb_m','other'); addLuaSprite('rb_m',true); rbV=tonumber(getDataFromSave('substitute','rbx_v',0)) or 0; tex('rb_t','0',634,8,20,0,'left','FFD23A'); carteira(rbV)
   tex('aj',t('sel'),0,690,16,1280,'center','E4E8F0')
-  runTimer('chega',1.3)
+  runTimer('chega',1.3); iaAbre()
 end
 local FG={steph={5,-15.5},kaua={2,-15.5},raf={3,-16.5}} -- cada amigo do lado de uma placa
 function poeJog() local z=JZ or .72; scaleObject('jog',z,z); end
@@ -330,6 +342,7 @@ function onUpdate(e)
   if not on then return end
   tm=tm+e; anda(e); if sem then semAnda(e) elseif ljOn then ljAnda(e) elseif fpOn then fpAnda(e) end
   local rr=robux(); if entrou==1 and rbV~=rr then if rr>rbV and not rbG then rbG=true; tex('rb_g',t('got')..'  +'..(rr-rbV)..'  ROBUX',240,52,30,800,'center','FFD23A'); setTextFont('rb_g',L=='ru' and 'roblox.ttf' or 'bungee.ttf'); setTextBorder('rb_g',3,'000000'); playSound('subst_msg',.8); runTimer('rbf',2.6) end; local d=rr-rbV; rbV=rbV+(d>0 and 1 or -1)*math.min(math.abs(d),math.max(1,math.abs(d)*e*3.2)); carteira(rbV); if rbV==rr then salvaD('rbx_v',rr) end end
+  if iaT>0 then iaAnda(e); return end
   if saindo or entrou==0 then return end
   local mx,my=getMouseX('other'),getMouseY('other'); local mov=math.abs(mx-mxa)+math.abs(my-mya)>2; mxa,mya=mx,my; local clic=mouseClicked('left'); if TOQ then mov=false; clic=false; mxa=640 end
   if sem then
@@ -377,6 +390,7 @@ end
 function onBeatHit() if on and curBeat%2==0 then for _,k in ipairs({'steph','kaua','raf'}) do if k~=AM[ID[cur]] or getProperty(k..'.animation.curAnim.finished') then setProperty(k..'.specialAnim',false); callMethod(k..'.playAnim',{'idle',true}) end end end end
 function onTimerCompleted(n)
   if not on then return end
+  if n=='iafim' then setPropertyFromClass('flixel.FlxG','mouse.visible',not TOQ); removeLuaSprite('ia',true); for i=1,3 do removeLuaText('ia'..i,true) end end
   if n=='chega' then mxa,mya=getMouseX('other'),getMouseY('other'); entrou=1 end
   if n=='monta' and aberta then monta() end
   if n=='ajv' then setTextColor('aj','E4E8F0'); setTextString('aj',t('shd')) end
