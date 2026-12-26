@@ -1,7 +1,7 @@
 mkdir -p telas
 P=com.ghostyrafa.substitute
 adb shell getprop ro.product.cpu.abilist
-adb install --no-streaming SUBSTITUTE-Android.apk || adb install SUBSTITUTE-Android.apk
+adb install --no-streaming --abi $ABI jogo.apk || adb install --abi $ABI jogo.apk
 adb logcat -c
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1
 n=0; f() { n=$((n+1)); adb exec-out screencap -p > telas/$(printf %02d $n).png; }

@@ -59,6 +59,7 @@ class FunkinLua {
 
 	public function new(scriptName:String) {
 		lua = LuaL.newstate();
+		#if TESTE_X86 trace('passo lua a '); #end
 		LuaL.openlibs(lua);
 
 		//trace('Lua version: ' + Lua.version());
@@ -66,6 +67,7 @@ class FunkinLua {
 
 		//LuaL.dostring(lua, CLENSE);
 
+		#if TESTE_X86 trace('passo lua b'); #end
 		this.scriptName = scriptName.trim();
 		var game:PlayState = PlayState.instance;
 		if(game != null) game.luaArray.push(this);
@@ -374,6 +376,7 @@ class FunkinLua {
 			#end
 		});
 
+		#if TESTE_X86 trace('passo lua c'); #end
 		Lua_helper.add_callback(lua, "loadSong", function(?name:String = null, ?difficultyNum:Int = -1) {
 			if(name == null || name.length < 1)
 				name = Song.loadedSongName;
@@ -1560,6 +1563,7 @@ class FunkinLua {
 		#if TRANSLATIONS_ALLOWED Language.addLuaCallbacks(lua); #end
 		HScript.implement(this);
 		#if flxanimate FlxAnimateFunctions.implement(this); #end
+		#if TESTE_X86 trace('passo lua d'); #end
 		ReflectionFunctions.implement(this);
 		TextFunctions.implement(this);
 		ExtraFunctions.implement(this);
@@ -1567,6 +1571,7 @@ class FunkinLua {
 		ShaderFunctions.implement(this);
 		DeprecatedFunctions.implement(this);
 
+		#if TESTE_X86 trace('passo lua e'); #end
 		for (name => func in customFunctions)
 		{
 			if(func != null)
@@ -1581,7 +1586,8 @@ class FunkinLua {
 			else
 				result = LuaL.dostring(lua, scriptName);
 
-			var resultStr:String = Lua.tostring(lua, result);
+			#if TESTE_X86 trace('passo lua f'); #end
+		var resultStr:String = Lua.tostring(lua, result);
 			if(resultStr != null && result != 0) {
 				trace(resultStr);
 				#if windows

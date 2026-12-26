@@ -5,6 +5,9 @@ on:
       alvos:
         description: 'quais compilar (windows linux mac android ios)'
         default: 'windows linux android'
+      teste:
+        description: 'Android de teste (sim/nao)'
+        default: 'nao'
 permissions:
   contents: write
 concurrency:
@@ -86,6 +89,8 @@ jobs:
           cd "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86_64/bin"
           for p in arm-linux-androideabi aarch64-linux-android; do for f in ar strip ranlib nm; do [ -e $p-$f ] || ln -s llvm-$f $p-$f; done; done
           cd -
+          # LuaJIT novo, sem gerar codigo na hora: o que vem na biblioteca e de 2015
+          bash .github/lua/faz.sh "${{ steps.ndk.outputs.ndk-path }}" "$(haxelib libpath linc_luajit)/lib/lua/lib/Android/libluajit-64.a" "-DLUAJIT_DISABLE_JIT"; rm -rf lj
           haxelib run lime config ANDROID_SDK $ANDROID_HOME
           haxelib run lime config ANDROID_NDK_ROOT ${{ steps.ndk.outputs.ndk-path }}
           haxelib run lime config JAVA_HOME $JAVA_HOME_17_X64
@@ -97,7 +102,7 @@ jobs:
           if [ "${{ matrix.alvo }}" = ios ]; then
             haxelib run lime build ios -release || echo "falta so a assinatura"
           else
-            haxelib run lime build ${{ matrix.alvo }} -release
+            haxelib run lime build ${{ matrix.alvo }} -release ${{ inputs.teste == 'sim' && '-DTESTE_X86' || '' }}
           fi
       - name: Guarda o cache
         if: always()
@@ -120,6 +125,7 @@ jobs:
             android) cp "$(find export/release/android -name '*release*.apk' | grep -v unsigned | head -1)" "$O/SUBSTITUTE-Android.apk";;
             ios) cd export/release/ios/build/Release-iphoneos && mkdir Payload && cp -r *.app Payload/ && zip -qr "$O/SUBSTITUTE-iOS.ipa" Payload;;
           esac
+          cd "$O/.."; if [ "${{ inputs.teste }}" = sim ]; then mv out/SUBSTITUTE-Android.apk out/teste.apk; find export/release/android -name 'libApplicationMain*.so' -size +20M | xargs ls -la; fi
           ls -la "$O"
       - name: Publicar
         env:

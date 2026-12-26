@@ -1,6 +1,11 @@
 name: testa_android
 on:
   workflow_dispatch:
+    inputs:
+      apk:
+        default: 'SUBSTITUTE-Android.apk'
+      abi:
+        default: 'arm64-v8a'
 permissions:
   contents: write
 jobs:
@@ -19,21 +24,21 @@ jobs:
       - name: APK
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download v1.0.0 -p '*.apk' -R ${{ github.repository }}
+        run: gh release download v1.0.0 -p '${{ inputs.apk }}' -R ${{ github.repository }}; mv '${{ inputs.apk }}' jogo.apk || true; ls -la
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 30
           target: google_apis
           arch: x86_64
           profile: pixel_4
-          disk-size: 8G
+          disk-size: 9G
           ram-size: 4096M
           cores: 4
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: bash .github/testa.sh
+          script: ABI=${{ inputs.abi }} bash .github/testa.sh
       - name: Guarda as telas no ramo telas
         if: always()
         run: |
-          mkdir -p /tmp/g && cp -r telas/* /tmp/g/ && cd /tmp/g && git init -q -b telas
+          mkdir -p /tmp/g && cp -r telas/* /tmp/g/ && cd /tmp/g && git init -q -b telas_${{ inputs.abi }}
           git add -A && git -c user.name=teste -c user.email=teste@users.noreply.github.com commit -qm telas
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" telas
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" telas_${{ inputs.abi }}
