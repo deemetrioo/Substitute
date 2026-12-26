@@ -1,0 +1,38 @@
+name: testa_windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - name: Baixa
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0 -p '*Windows.zip' -R ${{ github.repository }}; 7z x -y *Windows.zip > /dev/null
+          gh release download 24.2.7 -R pal1000/mesa-dist-win -p 'mesa3d-*-release-msvc.7z' && 7z x -y mesa3d-*.7z -omesa > /dev/null
+          cp mesa/x64/*.dll SUBSTITUTE/; ls SUBSTITUTE
+      - name: Joga
+        shell: pwsh
+        run: |
+          $env:GALLIUM_DRIVER='llvmpipe'; $env:ALSOFT_DRIVERS='null'
+          New-Item -ItemType Directory telas | Out-Null
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $n=0
+          function Foto { $script:n++; $b=[System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $m=New-Object System.Drawing.Bitmap $b.Width,$b.Height; $g=[System.Drawing.Graphics]::FromImage($m); $g.CopyFromScreen(0,0,0,0,$m.Size); $m.Save("$pwd\telas\w$($script:n).png") }
+          $p=Start-Process "$pwd\SUBSTITUTE\SUBSTITUTE.exe" -WorkingDirectory "$pwd\SUBSTITUTE" -PassThru
+          Start-Sleep 25; Foto
+          $w=New-Object -ComObject WScript.Shell; $w.AppActivate($p.Id) | Out-Null
+          foreach($s in 4,14,5,8,10,14,8){ $w.SendKeys('{ENTER}'); Start-Sleep $s; Foto }
+          "saiu: $($p.HasExited) $($p.ExitCode)" | Out-File telas/fim.txt
+          Get-ChildItem SUBSTITUTE/crash -ErrorAction SilentlyContinue | Copy-Item -Destination telas
+      - name: Guarda
+        if: always()
+        shell: bash
+        run: |
+          cd telas && git init -q -b telas_win && git add -A && git -c user.name=teste -c user.email=teste@users.noreply.github.com commit -qm telas
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" telas_win
