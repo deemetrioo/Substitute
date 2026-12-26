@@ -42,7 +42,7 @@ jobs:
           Start-Sleep 20
           $w=New-Object -ComObject WScript.Shell; $w.AppActivate($p.Id) | Out-Null
           foreach($s in 5,14,3){ Enter_; Start-Sleep $s }
-          Start-Sleep 14; Enter_; Foto; Start-Sleep ${{ matrix.espera }}
+          Start-Sleep 14; Foto; Start-Sleep ${{ matrix.espera }}
           1..${{ matrix.fotos }} | % { Foto; Start-Sleep -Milliseconds 900 }
           "saiu: $($p.HasExited) $($p.ExitCode)" | Out-File telas/fim.txt
           Get-ChildItem SUBSTITUTE/crash -ErrorAction SilentlyContinue | Copy-Item -Destination telas
