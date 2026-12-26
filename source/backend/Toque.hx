@@ -167,7 +167,12 @@ class Toque extends Sprite
 		if(z == null) return;
 		if(dedos.exists(id)) sobe(id);
 		dedos.set(id, z);
-		if(conta(z) == 1) tecla(z, true);
+		if(conta(z) == 1)
+		{
+			if(soltar.remove(z)) tecla(z, false);
+			quando.set(z.id, nq);
+			tecla(z, true);
+		}
 	}
 
 	function anda(id:Int, x:Float, y:Float)
@@ -185,8 +190,15 @@ class Toque extends Sprite
 		var z = dedos.get(id);
 		if(z == null) return;
 		dedos.remove(id);
-		if(conta(z) == 0) tecla(z, false);
+		if(conta(z) == 0)
+		{
+			if(nq - (quando.exists(z.id) ? quando.get(z.id) : 0) < 3) soltar.push(z); // toque rapido demais: solta daqui a pouco
+			else tecla(z, false);
+		}
 	}
+	var nq:Int = 0;
+	var quando:Map<String, Int> = [];
+	var soltar:Array<Zona> = [];
 
 	function conta(z:Zona):Int
 	{
@@ -195,7 +207,12 @@ class Toque extends Sprite
 		return n;
 	}
 
-	function solta() for(k in [for(k in dedos.keys()) k]) sobe(k);
+	function solta()
+	{
+		for(k in [for(k in dedos.keys()) k]) sobe(k);
+		for(z in soltar) tecla(z, false);
+		soltar = [];
+	}
 
 	function tecla(z:Zona, baixo:Bool)
 	{
@@ -209,6 +226,8 @@ class Toque extends Sprite
 	function quadro()
 	{
 		if(stage == null || FlxG.game == null) return;
+		nq++;
+		for(z in soltar.copy()) if(nq - quando.get(z.id) >= 3) { soltar.remove(z); if(conta(z) == 0) tecla(z, false); }
 		scaleX = stage.stageWidth / L;
 		scaleY = stage.stageHeight / A;
 		var m:String = qual();

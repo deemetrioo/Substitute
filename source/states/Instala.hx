@@ -72,8 +72,30 @@ class Instala extends FlxState
 		}
 	}
 
+	/** no Android a fonte nao abre pelo caminho: carrega os bytes e registra */
+	static function fontes()
+	{
+		var pasta:String = 'dados/' + Mods.JOGO + '/fonts/';
+		if(!FileSystem.exists(pasta)) return;
+		for(f in FileSystem.readDirectory(pasta))
+		{
+			if(!f.toLowerCase().endsWith('.ttf') && !f.toLowerCase().endsWith('.otf')) continue;
+			try
+			{
+				var fonte = openfl.text.Font.fromBytes(File.getBytes(pasta + f));
+				if(fonte == null) continue;
+				@:privateAccess fonte.__fontPath = pasta + f;
+				@:privateAccess openfl.text.Font.__registeredFonts.push(fonte);
+				@:privateAccess openfl.text.Font.__fontByName.set(fonte.fontName, fonte);
+				openfl.utils.Assets.cache.setFont(pasta + f, fonte);
+			}
+			catch(e:Dynamic) trace('fonte $f: $e');
+		}
+	}
+
 	public static function pronto()
 	{
+		fontes();
 		Mods.pushGlobalMods();
 		Mods.loadTopMod();
 		#if ACHIEVEMENTS_ALLOWED Achievements.reloadList(); #end
