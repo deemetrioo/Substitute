@@ -66,7 +66,7 @@ class FlashingState extends MusicBeatState
 			updateItems();
 		}
 		var clicou:Bool = false;
-		if (FlxG.mouse.justPressed && FlxG.mouse.y > 400 && FlxG.mouse.y < 520 && texts.alpha >= 1) {
+		if ((FlxG.mouse.justPressed || FlxG.mouse.justReleased) && FlxG.mouse.y > 400 && FlxG.mouse.y < 520 && texts.alpha >= 1) {
 			isYes = FlxG.mouse.x < FlxG.width / 2;
 			updateItems();
 			clicou = true;

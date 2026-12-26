@@ -45,7 +45,7 @@ class AvisoCelular extends FlxState
 		super.update(e);
 		t += e;
 		toca.alpha = t < 1 ? 0 : .55 + .45 * Math.sin(t * 4);
-		if(t > 1 && (FlxG.mouse.justPressed || FlxG.keys.justPressed.ENTER))
+		if(t > 1 && (FlxG.mouse.justPressed || FlxG.mouse.justReleased || FlxG.keys.justPressed.ENTER))
 		{
 			FlxG.save.data.avisoCelular = true;
 			FlxG.save.flush();
