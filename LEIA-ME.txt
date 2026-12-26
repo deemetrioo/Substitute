@@ -1,0 +1,11 @@
+SUBSTITUTE 1.0.0
+
+WINDOWS: extraia o zip e abra SUBSTITUTE.exe. Se o Windows avisar que nao conhece o programa: Mais informacoes > Executar assim mesmo.
+LINUX: extraia, abra um terminal na pasta e rode ./SUBSTITUTE   (os videos precisam do VLC: sudo apt install vlc)
+MAC: extraia, clique com o botao direito no app e escolha Abrir.
+
+Quem ja jogava pela pasta mods do Psych Engine continua com o mesmo save no Windows e no Linux.
+Extraia numa pasta nova. Nao coloque dentro da pasta mods.
+
+Robux da loja sao pontos de mentira deste jogo. Nao sao reais e nao podem ser comprados.
+Feito com ajuda de IA, em cima do Psych Engine 1.0.4 (Apache 2.0). Sem ligacao com a Roblox ou o Funkin' Crew.

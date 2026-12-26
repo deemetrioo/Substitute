@@ -114,8 +114,8 @@ jobs:
         run: |
           O="$(pwd)/out"; find export/release -maxdepth 4 -type d | head -40
           case ${{ matrix.alvo }} in
-            windows) cd export/release/windows && mv bin SUBSTITUTE && 7z a -tzip -mx=5 "$O/SUBSTITUTE-Windows.zip" SUBSTITUTE > /dev/null;;
-            linux) cd export/release/linux && mv bin SUBSTITUTE && tar czf "$O/SUBSTITUTE-Linux.tar.gz" SUBSTITUTE;;
+            windows) cp LEIA-ME.txt LICENSE export/release/windows/bin/; cd export/release/windows && mv bin SUBSTITUTE && 7z a -tzip -mx=5 "$O/SUBSTITUTE-Windows.zip" SUBSTITUTE > /dev/null;;
+            linux) cp LEIA-ME.txt LICENSE export/release/linux/bin/; cd export/release/linux && mv bin SUBSTITUTE && tar czf "$O/SUBSTITUTE-Linux.tar.gz" SUBSTITUTE;;
             mac) cd export/release/macos/bin && codesign --force --deep -s - SUBSTITUTE.app; ditto -c -k --keepParent SUBSTITUTE.app "$O/SUBSTITUTE-Mac.zip";;
             android) cp "$(find export/release/android -name '*release*.apk' | grep -v unsigned | head -1)" "$O/SUBSTITUTE-Android.apk";;
             ios) cd export/release/ios/build/Release-iphoneos && mkdir Payload && cp -r *.app Payload/ && zip -qr "$O/SUBSTITUTE-iOS.ipa" Payload;;
