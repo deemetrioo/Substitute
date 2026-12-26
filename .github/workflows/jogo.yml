@@ -98,11 +98,11 @@ jobs:
       - name: Chave que assina o Android
         if: matrix.alvo == 'android'
         env:
-          CHAVE: ${{ secrets.CHAVE }}
+          CHAVE: ${{ secrets.KEY }}
         run: |
-          # a chave fica no repositorio so trancada (chave.enc); a senha existe apenas no segredo CHAVE
-          if [ -z "$CHAVE" ]; then [ -f chave.keystore ] && { echo "sem segredo: usa a chave antiga"; exit 0; }; echo "falta o segredo CHAVE"; exit 1; fi
-          [ ${#CHAVE} -ge 20 ] || { echo "o segredo CHAVE precisa de 20 letras ou mais"; exit 1; }
+          # a chave fica no repositorio so trancada (chave.enc); a senha existe apenas no segredo KEY
+          if [ -z "$CHAVE" ]; then echo "falta o segredo KEY"; exit 1; fi
+          [ ${#CHAVE} -ge 20 ] || { echo "o segredo KEY precisa de 20 letras ou mais"; exit 1; }
           export P="$(printf 'assina:%s' "$CHAVE" | sha256sum | cut -c1-40)"; echo "::add-mask::$P"; rm -f chave.keystore
           if [ -f chave.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -iter 2000000 -in chave.enc -out chave.keystore -pass env:CHAVE
           else
