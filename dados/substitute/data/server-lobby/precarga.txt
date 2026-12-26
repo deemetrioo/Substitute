@@ -97,3 +97,4 @@ dados/substitute/images/subst/fpu_joia.png
 dados/substitute/images/subst/topo.png
 dados/substitute/images/subst/fpu_gente.png
 assets/shared/images/timeBar.png
+dados/substitute/images/subst/fpu_cadeadoG.png
