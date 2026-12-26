@@ -1,0 +1,32 @@
+name: testa_lua
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - uses: nttld/setup-ndk@v1
+        id: ndk
+        with:
+          ndk-version: r25c
+          add-to-path: false
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          N="${{ steps.ndk.outputs.ndk-path }}"; CC="$N/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"
+          git clone -q https://github.com/superpowers04/linc_luajit ll; git -C ll checkout -q 1906c4a96f6bb6df66562b3f24c62f4c5bba14a7; I=ll/lib/lua/src
+          bash .github/lua/faz.sh "$N" "$PWD/semjit.a" "-DLUAJIT_DISABLE_JIT"; bash .github/lua/faz.sh "$N" "$PWD/comjit.a" ""
+          $CC .github/lua/t.c -I$I ll/lib/lua/lib/Android/libluajit-64.a -lm -ldl -o t_velho || true
+          $CC .github/lua/t.c -I$I semjit.a -lm -ldl -o t_semjit; $CC .github/lua/t.c -I$I comjit.a -lm -ldl -o t_comjit; ls -la t_*
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          profile: pixel_4
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .github/lua/roda.sh
