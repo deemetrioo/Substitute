@@ -4,7 +4,7 @@ ent() { osascript -e 'tell application "System Events"' -e 'key down return' -e 
 system_profiler SPDisplaysDataType | head -30 > "$T/tela.txt"
 for i in $(seq 60); do echo "linha $i : este texto esta ATRAS do jogo, na tela do computador"; done > fundo.txt; open -a TextEdit fundo.txt; sleep 4; foto
 SUBST_FOTOS="$T" ./teste/SUBSTITUTE.app/Contents/MacOS/SUBSTITUTE > "$T/jogo.txt" 2>&1 & P=$!
-sleep 12; foto; for s in 6 16 14; do ent; sleep $s; foto; done
+sleep 12; for i in $(seq 20); do [ -e "$T/praca" ] && break; ent; sleep 6; done; foto
 for i in $(seq 36); do [ -e "$T/fim" ] && break; [ $((i%6)) = 0 ] && foto; sleep 5; done
 kill -0 $P && echo vivo >> "$T/fim.txt" || echo fechou >> "$T/fim.txt"; kill -9 $P; sleep 1
 for q in "$T"/*.png; do sips -s format jpeg -Z 960 "$q" --out "${q%.png}.jpg" >/dev/null 2>&1; rm -f "$q"; done

@@ -2,7 +2,7 @@
 local D=os.getenv('SUBST_FOTOS'); local n,foi,t=0,false,0
 local function foto(x) os.execute('screencapture -x "'..D..'/'..x..'.png" &') end
 local function vai(m,d,ms) runHaxeCode("import states.PlayState; PlayState.isStoryMode=false; import backend.Difficulty; Difficulty.list=['Normal','Hard']; PlayState.startOnTime="..ms.."; return null;"); setPropertyFromClass('states.PlayState','storyDifficulty',d); loadSong(m,d) end
-function onUpdate(e) if songName=='Server Lobby' and not foi then foi=true; runTimer('zv',4) end end
+function onUpdate(e) if songName=='Server Lobby' and not foi then foi=true; os.execute('touch "'..D..'/praca"'); runTimer('zv',4) end end
 function onTimerCompleted(x) if x=='zv' then vai('Normal Match',0,36375) end end
 function onSongStart() if songName~='Server Lobby' then setProperty('cpuControlled',true); foto(songName..'_000') end end
 function onBeatHit()
