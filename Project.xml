@@ -104,7 +104,7 @@
 	<android target-sdk-version="34" minimum-sdk-version="24" if="android" />
 	<config:android permission="android.permission.VIBRATE" />
 	<architecture exclude="armv7" if="android" />
-	<architecture name="x86_64" if="android TESTE_X86" />
+	<architecture name="x64" if="android TESTE_X86" />
 	<haxedef name="HXCPP_DEBUG_LINK" if="android TESTE_X86" />
 	<certificate path="chave.keystore" password="substitute2010" alias="substitute" alias-password="substitute2010" if="android" unless="debug" />
 

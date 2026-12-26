@@ -13,7 +13,7 @@ local function pegaJanela(titulo)
   if sis=='mac' then -- a janela que esta desenhando agora e a do proprio jogo
     u32=ffi.load('/usr/lib/libobjc.A.dylib'); local m=u32.objc_msgSend; mac={o=ffi.cast('void*(*)(void*,void*)',m),b=ffi.cast('void(*)(void*,void*,signed char)',m),p=ffi.cast('void(*)(void*,void*,void*)',m),v=ffi.cast('void(*)(void*,void*,const int*,long)',m),s=u32.sel_registerName}
     mac.c=mac.o(u32.objc_getClass('NSOpenGLContext'),mac.s('currentContext')); if mac.c==nil then return false end
-    local vi=mac.o(mac.c,mac.s('view')); if vi==nil then return false end; wid=mac.o(vi,mac.s('window')); mac.t=false; return wid~=nil
+    mac.vi=mac.o(mac.c,mac.s('view')); if mac.vi==nil then return false end; wid=mac.o(mac.vi,mac.s('window')); mac.t=false; return wid~=nil
   end
   if sis=='windows' then u32=ffi.load('user32'); wid=u32.GetActiveWindow(); return wid~=nil end
   xl=ffi.load('X11.so.6'); xe=ffi.load('Xext.so.6'); dpy=dpy or xl.XOpenDisplay(nil); if dpy==nil then return false end
@@ -23,7 +23,10 @@ local function pegaJanela(titulo)
 end
 local function recorta(q)
   if sis=='mac' then
-    local t=q~=nil; if t==mac.t then return end; mac.t=t
+    local t=q~=nil
+    local vs={mac.vi,mac.o(wid,mac.s('contentView'))} -- a vista do jogo tem uma camada preta por baixo do desenho: tira enquanto ele estiver na borda
+    for i=1,2 do local ca=vs[i]~=nil and mac.o(vs[i],mac.s('layer')) or nil; if ca~=nil then mac.b(ca,mac.s('setOpaque:'),t and 0 or 1); if t then mac.p(ca,mac.s('setBackgroundColor:'),nil) end end end
+    if t==mac.t then return end; mac.t=t
     mac.b(wid,mac.s('setOpaque:'),t and 0 or 1); mac.b(wid,mac.s('setHasShadow:'),t and 0 or 1)
     mac.p(wid,mac.s('setBackgroundColor:'),mac.o(u32.objc_getClass('NSColor'),mac.s(t and 'clearColor' or 'blackColor')))
     mac.v(mac.c,mac.s('setValues:forParameter:'),ffi.new('int[1]',t and 0 or 1),236); return
