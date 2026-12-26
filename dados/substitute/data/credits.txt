@@ -1,28 +1,28 @@
 SUBSTITUTE
-GhostyRafa::ghostyrafa::Creator and director\nStory, ideas and characters::https://www.roblox.com/users/profile?username=GhostyRafa::C8452E
-Claude::claude::Code, 3D, music and animation, made with GhostyRafa (AI by Anthropic)::https://claude.ai::D97757
-Tetxxs, KCMGCM, Estefv666::amigos::The other three players::nolink::0D69AC
+GhostyRafanullCreator and director\nStory, ideas and characters::https://www.roblox.com/users/profile?username=GhostyRafa::C8452E
+ClaudenullCode, 3D, music and animation, made with GhostyRafa (AI by Anthropic)::https://claude.ai::D97757
+Tetxxs, KCMGCM, Estefv666nullThe other three playersnull0D69AC
 
 Inspirations
-vibingleaf::vibingleaf::Creator of The Whistle Occurrence (Flowers)::https://www.youtube.com/@vibingleaf::3F8F3C
-Rochas313::rochas::Creator of the Rochas313 series::https://www.youtube.com/@Rochas313::7A7F8C
-DeivyDoesTutorials33::deivy::Creator of the DeivyDoesTutorials33 series::https://www.youtube.com/@DeivyDoesTutorials33::B3322E
+vibingleafnullCreator of The Whistle Occurrence (Flowers)::https://www.youtube.com/@vibingleaf::3F8F3C
+Rochas313nullCreator of the Rochas313 series::https://www.youtube.com/@Rochas313::7A7F8C
+DeivyDoesTutorials33nullCreator of the DeivyDoesTutorials33 series::https://www.youtube.com/@DeivyDoesTutorials33::B3322E
 
 Catalog items (Checkmate)
-Akusesa UGC::blocos::Moai head with the golden tooth::https://www.roblox.com/catalog/14914991800::9A9486
-Yams.::blocos::Samurai helmet and armor::https://www.roblox.com/catalog/100182557455142::8A3440
+Akusesa UGCnullMoai head with the golden tooth::https://www.roblox.com/catalog/14914991800::9A9486
+Yams.nullSamurai helmet and armor::https://www.roblox.com/catalog/100182557455142::8A3440
 
 Sounds of the end of Restart
-kyles::blocos::blood1 (CC0)::https://freesound.org/people/kyles/sounds/453769/::A33A3A
-EminYILDIRIM::blocos::blood2 (CC-BY 4.0)::https://freesound.org/people/EminYILDIRIM/sounds/554284/::A33A3A
-4Cairnz::blocos::devour_suck (CC0)::https://freesound.org/people/4Cairnz/sounds/689640/::A33A3A
-Space Station 14, tgstation, CM-SS13, Citadel, CEV-Eris::blocos::bite, gibs, flesh hits, snap (CC-BY-SA 3.0). Pitched and mixed, shared under the same license::https://github.com/space-wizards/space-station-14::A33A3A
+kylesnullblood1 (CC0)::https://freesound.org/people/kyles/sounds/453769/::A33A3A
+EminYILDIRIMnullblood2 (CC-BY 4.0)::https://freesound.org/people/EminYILDIRIM/sounds/554284/::A33A3A
+4Cairnznulldevour_suck (CC0)::https://freesound.org/people/4Cairnz/sounds/689640/::A33A3A
+Space Station 14, tgstation, CM-SS13, Citadel, CEV-Erisnullbite, gibs, flesh hits, snap (CC-BY-SA 3.0). Pitched and mixed, shared under the same license::https://github.com/space-wizards/space-station-14::A33A3A
 
 Não Choras
-Roosevan::blocos::The voice and the heart of the meme::nolink::FF5A6A
-Kawai Sprite::blocos::Boyfriend's voice, taken from the base game songs::nolink::6FD6FF
-Taileons::blocos::FAAAH::nolink::FFE14A
+RoosevannullThe voice and the heart of the memenullFF5A6A
+Kawai SpritenullBoyfriend's voice, taken from the base game songsnull6FD6FF
+TaileonsnullFAAAHnullFFE14A
 
 Fonts
-David Jonathan Ross::bungee::Creator of the Bungee font::https://github.com/djrrb/Bungee::7A48C8
-Roblox::blocos::Avatars and classic textures belong to Roblox and their creators::nolink::4B974B
+David Jonathan RossnullCreator of the Bungee font::https://github.com/djrrb/Bungee::7A48C8
+RobloxnullAvatars and classic textures belong to Roblox and their creatorsnull4B974B

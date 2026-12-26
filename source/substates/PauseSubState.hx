@@ -17,29 +17,30 @@ class PauseSubState extends MusicBeatSubstate
 	public static var songName:String = null;
 
 	static var TXT:Map<String, Array<String>> = [
-		'English' => ['Players','Settings','Help','Restart','Leave','Resume','Volume','Difficulty','More settings','Add Friend','Are you sure you want to leave the game?','Leave','Stay','Hit the arrows','Dodge / hold your breath','Fullscreen','Pause','Connection lost','Friends since 2010','Volume keys'],
-		'Português' => ['Jogadores','Ajustes','Ajuda','Reiniciar','Sair','Voltar','Volume','Dificuldade','Mais ajustes','Adicionar','Tem certeza que quer sair do jogo?','Sair','Ficar','Acertar as setas','Desviar / prender a respiração','Tela cheia','Pausar','Conexão perdida','Amigos desde 2010','Teclas de volume'],
-		'Español' => ['Jugadores','Ajustes','Ayuda','Reiniciar','Salir','Volver','Volumen','Dificultad','Más ajustes','Agregar','¿Seguro que quieres salir del juego?','Salir','Quedarse','Acertar las flechas','Esquivar / aguantar la respiración','Pantalla completa','Pausa','Conexión perdida','Amigos desde 2010','Teclas de volumen'],
-		'Français' => ['Joueurs','Réglages','Aide','Recommencer','Quitter','Reprendre','Volume','Difficulté','Plus de réglages','Ajouter','Voulez-vous vraiment quitter le jeu ?','Quitter','Rester','Toucher les flèches','Esquiver / retenir son souffle','Plein écran','Pause','Connexion perdue','Amis depuis 2010','Touches de volume'],
-		'Deutsch' => ['Spieler','Optionen','Hilfe','Neustart','Verlassen','Weiter','Lautstärke','Schwierigkeit','Mehr Optionen','Hinzufügen','Willst du das Spiel wirklich verlassen?','Verlassen','Bleiben','Pfeile treffen','Ausweichen / Luft anhalten','Vollbild','Pause','Verbindung verloren','Freunde seit 2010','Lautstärketasten'],
-		'Italiano' => ['Giocatori','Opzioni','Aiuto','Ricomincia','Esci','Riprendi','Volume','Difficoltà','Altre opzioni','Aggiungi','Vuoi davvero uscire dal gioco?','Esci','Resta','Colpire le frecce','Schivare / trattenere il respiro','Schermo intero','Pausa','Connessione persa','Amici dal 2010','Tasti volume'],
-		'Русский' => ['Игроки','Настройки','Помощь','Заново','Выйти','Вернуться','Громкость','Сложность','Ещё настройки','Добавить','Точно выйти из игры?','Выйти','Остаться','Попадать по стрелкам','Уклониться / задержать дыхание','Полный экран','Пауза','Связь потеряна','Друзья с 2010','Клавиши громкости']
+		'English' => ['Players','Settings','Help','Restart','Leave','Resume','Volume','Difficulty','More settings','Add Friend','Are you sure you want to leave the game?','Leave','Stay','Hit the arrows','Dodge / hold your breath','Fullscreen','Pause','Friends','Offline','Volume keys'],
+		'Português' => ['Jogadores','Ajustes','Ajuda','Reiniciar','Sair','Voltar','Volume','Dificuldade','Mais ajustes','Adicionar','Tem certeza que quer sair do jogo?','Sair','Ficar','Acertar as setas','Desviar / prender a respiração','Tela cheia','Pausar','Amigos','Offline','Teclas de volume'],
+		'Español' => ['Jugadores','Ajustes','Ayuda','Reiniciar','Salir','Volver','Volumen','Dificultad','Más ajustes','Agregar','¿Seguro que quieres salir del juego?','Salir','Quedarse','Acertar las flechas','Esquivar / aguantar la respiración','Pantalla completa','Pausa','Amigos','Desconectado','Teclas de volumen'],
+		'Français' => ['Joueurs','Réglages','Aide','Recommencer','Quitter','Reprendre','Volume','Difficulté','Plus de réglages','Ajouter','Voulez-vous vraiment quitter le jeu ?','Quitter','Rester','Toucher les flèches','Esquiver / retenir son souffle','Plein écran','Pause','Amis','Hors ligne','Touches de volume'],
+		'Deutsch' => ['Spieler','Optionen','Hilfe','Neustart','Verlassen','Weiter','Lautstärke','Schwierigkeit','Mehr Optionen','Hinzufügen','Willst du das Spiel wirklich verlassen?','Verlassen','Bleiben','Pfeile treffen','Ausweichen / Luft anhalten','Vollbild','Pause','Freunde','Offline','Lautstärketasten'],
+		'Italiano' => ['Giocatori','Opzioni','Aiuto','Ricomincia','Esci','Riprendi','Volume','Difficoltà','Altre opzioni','Aggiungi','Vuoi davvero uscire dal gioco?','Esci','Resta','Colpire le frecce','Schivare / trattenere il respiro','Schermo intero','Pausa','Amici','Offline','Tasti volume'],
+		'Русский' => ['Игроки','Настройки','Помощь','Заново','Выйти','Вернуться','Громкость','Сложность','Ещё настройки','Добавить','Точно выйти из игры?','Выйти','Остаться','Попадать по стрелкам','Уклониться / задержать дыхание','Полный экран','Пауза','Друзья','Не в сети','Клавиши громкости']
 	];
-	// quem esta no servidor em cada musica: nome, icone
+	// quem aparece em cada musica: nome, foto, situacao (eu, amigo, fora, nada). o monstro nao e jogador
+	static var EST:Array<String> = ['Estefv666', 'icon-estevao', 'eu'];
 	static var GENTE:Map<String, Array<Array<String>>> = [
-		'normal-match' => [['Estefv666','estevao'],['GhostyRafa','rafael'],['Tetxxs','stephani'],['KCMGCM','kaua']],
-		'reconnected' => [['Estefv666','estevao'],['GhostyRafa','falso'],['Tetxxs','stephani'],['KCMGCM','kaua']],
-		'dont-leave' => [['Estefv666','estevao'],['Tetxxs','stephani'],['KCMGCM','kaua'],['???','sub']],
-		'full-servers' => [['Estefv666','estevao'],['Tetxxs','stephani'],['KCMGCM','kaua'],['???','sub']],
-		'voice-call' => [['Estefv666','estevao'],['KCMGCM','kaua'],['???','sub']],
-		'hold-on' => [['Estefv666','estevao'],['KCMGCM','kaua'],['???','sub']],
-		'delete' => [['Estefv666','estevao'],['???','sub']],
-		'player-2' => [['ghost3268901','FF5AB4'],['jpfmcarneid','FFC21A']],
-		'replay' => [['ghost3268901','FF5AB4'],['player1 (copy)','8A8A96']],
-		'restart' => [['vascao456','E08A3C'],['???','sub']],
-		'am-i-him' => [['Estefv666','estevao'],['ghost3268901','FF5AB4'],['???','sub']],
-		'good-game' => [['Estefv666','estevao']],
-		'nao-choras' => [['Boyfriend','3AA8FF'],['NaoChoras','E8202A'],['Tree','3A9A3C'],['Tree (2)','3A9A3C']]
+		'normal-match' => [EST, ['GhostyRafa','icon-rafael','amigo'], ['Tetxxs','icon-stephani','amigo'], ['KCMGCM','icon-kaua','amigo']],
+		'reconnected' => [EST, ['GhostyRafa','icon-falso','amigo'], ['Tetxxs','icon-stephani','amigo'], ['KCMGCM','icon-kaua','amigo']],
+		'dont-leave' => [EST, ['Tetxxs','icon-stephani','amigo'], ['KCMGCM','icon-kaua','amigo']],
+		'full-servers' => [EST, ['Tetxxs','icon-stephani','amigo'], ['KCMGCM','icon-kaua','amigo']],
+		'voice-call' => [EST, ['KCMGCM','icon-kaua','amigo']],
+		'hold-on' => [EST, ['KCMGCM','icon-kaua','amigo']],
+		'delete' => [EST],
+		'player-2' => [['ghost3268901','pf-ela','eu'], ['jpfmcarneid','pf-ele','amigo']],
+		'replay' => [['ghost3268901','pf-ela','eu'], ['jpfmcarneid','pf-ele','fora']],
+		'restart' => [['vascao456','pf-vasc','eu']],
+		'am-i-him' => [EST, ['ghost3268901','pf-ela','nada']],
+		'good-game' => [EST],
+		'nao-choras' => [['Boyfriend','pf-bf','eu'], ['NaoChoras','pf-chora','nada'], ['Tree','pf-arv','nada'], ['Tree (2)','pf-arv','amigo']]
 	];
 
 	var T:Array<String>;
@@ -183,30 +184,34 @@ class PauseSubState extends MusicBeatSubstate
 		for(i => g in l)
 		{
 			var y:Float = 128 + i * 82;
-			var bicho:Bool = g[0] == '???';
-			corpo.add(caixa(180, y, 920, 72, bicho ? 0xCC3A1518 : 0xCC393B3D, 8));
+			var fora:Bool = g[2] == 'fora';
+			corpo.add(caixa(180, y, 920, 72, fora ? 0x99303234 : 0xCC393B3D, 8));
 			corpo.add(caixa(192, y + 8, 56, 56, 0xFF1B1C1E, 28));
-			if(g[1].length == 6 && ~/^[0-9A-F]{6}$/.match(g[1]))
+			var foto:FlxSprite = null;
+			if(g[1].contains('-'))
 			{
-				corpo.add(caixa(196, y + 12, 48, 48, FlxColor.fromString('#' + g[1]), 24));
-				corpo.add(texto(g[0].charAt(0).toUpperCase(), 196, y + 21, 48, 24, CENTER));
+				var icone:Bool = g[1].startsWith('icon-');
+				foto = new FlxSprite(195, y + 11).loadGraphic(Paths.image('icons/' + g[1]), icone, icone ? 150 : 0, icone ? 150 : 0);
+				foto.setGraphicSize(50, 50);
+				foto.updateHitbox();
+				foto.scrollFactor.set();
+				foto.antialiasing = ClientPrefs.data.antialiasing;
 			}
-			else
+			else foto = caixa(196, y + 12, 48, 48, FlxColor.fromString('#' + g[1]), 24);
+			if(fora) { foto.color = 0xFF707070; foto.alpha = .7; }
+			corpo.add(foto);
+			if(!g[1].contains('-')) corpo.add(texto(g[0].charAt(0).toUpperCase(), 196, y + 21, 48, 24, CENTER));
+			corpo.add(texto(g[0], 268, y + 22, 420, 24, LEFT, fora ? 0xFF85888E : 0xFFFFFFFF));
+			switch(g[2])
 			{
-				var ic:FlxSprite = new FlxSprite(195, y + 11).loadGraphic(Paths.image('icons/icon-' + g[1]), true, 150, 150);
-				ic.animation.add('i', [0], 0, false);
-				ic.animation.play('i');
-				ic.setGraphicSize(50, 50);
-				ic.updateHitbox();
-				ic.scrollFactor.set();
-				ic.antialiasing = ClientPrefs.data.antialiasing;
-				corpo.add(ic);
-			}
-			corpo.add(texto(g[0], 268, y + 22, 420, 24, LEFT));
-			if(i > 0)
-			{
-				corpo.add(caixa(858, y + 16, 226, 40, bicho ? 0x00000000 : 0xFF00A2FF, 8, bicho ? 0xFF8A3A3A : 0xFF00A2FF));
-				corpo.add(texto(bicho ? T[18] : T[9], 858, y + 26, 226, 17, CENTER, bicho ? 0xFFFF8A80 : FlxColor.WHITE));
+				case 'nada':
+					corpo.add(caixa(858, y + 16, 226, 40, 0xFF00A2FF, 8));
+					corpo.add(texto(T[9], 858, y + 26, 226, 17, CENTER));
+				case 'amigo':
+					corpo.add(caixa(858, y + 16, 226, 40, 0x00000000, 8, 0xFF8E9096));
+					corpo.add(texto(T[17], 858, y + 26, 226, 17, CENTER));
+				case 'fora':
+					corpo.add(texto(T[18], 858, y + 26, 226, 17, CENTER, 0xFF85888E));
 			}
 		}
 	}

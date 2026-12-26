@@ -32,10 +32,21 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v4
-      - name: Neko no Mac
+      - name: Haxe no Mac
         if: runner.os == 'macOS'
-        run: brew install neko || true; ls /usr/local/lib | grep neko
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sL https://github.com/HaxeFoundation/neko/releases/download/v2-3-0/neko-2.3.0-osx64.tar.gz | tar xz
+          curl -sL https://github.com/HaxeFoundation/haxe/releases/download/4.3.6/haxe-4.3.6-osx.tar.gz | tar xz
+          sudo mkdir -p /usr/local/lib/neko /usr/local/bin
+          sudo cp neko-2.3.0-osx64/libneko* /usr/local/lib/; sudo cp neko-2.3.0-osx64/*.ndll /usr/local/lib/neko/
+          sudo cp neko-2.3.0-osx64/neko /usr/local/bin/
+          mv haxe_* haxe; sudo cp haxe/haxe haxe/haxelib /usr/local/bin/
+          echo "HAXE_STD_PATH=$RUNNER_TEMP/haxe/std" >> "$GITHUB_ENV"
+          echo "NEKOPATH=/usr/local/lib/neko" >> "$GITHUB_ENV"
+          HAXE_STD_PATH="$RUNNER_TEMP/haxe/std" haxe --version; haxelib version
       - uses: krdlab/setup-haxe@v1
+        if: runner.os != 'macOS'
         with:
           haxe-version: 4.3.6
       - name: Bibliotecas
@@ -48,7 +59,7 @@ jobs:
           haxelib git linc_luajit https://github.com/superpowers04/linc_luajit 1906c4a96f6bb6df66562b3f24c62f4c5bba14a7 --always
           haxelib list
       - name: Cache do C++
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: hxcache
           key: hx-${{ matrix.alvo }}-${{ github.run_id }}
@@ -69,6 +80,9 @@ jobs:
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0" > /dev/null || true
           # o hxcpp procura a pasta linux-x86, mas o NDK chama de linux-x86_64
           ln -s linux-x86_64 "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86"
+          cd "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          for p in arm-linux-androideabi aarch64-linux-android; do for f in ar strip ranlib nm; do [ -e $p-$f ] || ln -s llvm-$f $p-$f; done; done
+          cd -
           haxelib run lime config ANDROID_SDK $ANDROID_HOME
           haxelib run lime config ANDROID_NDK_ROOT ${{ steps.ndk.outputs.ndk-path }}
           haxelib run lime config JAVA_HOME $JAVA_HOME_17_X64
@@ -82,6 +96,12 @@ jobs:
           else
             haxelib run lime build ${{ matrix.alvo }} -release
           fi
+      - name: Guarda o cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: hxcache
+          key: hx-${{ matrix.alvo }}-${{ github.run_id }}
       - name: iOS sem assinatura
         if: matrix.alvo == 'ios'
         run: |
