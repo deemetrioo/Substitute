@@ -1,0 +1,300 @@
+12-26 19:48:27.822  4160  4160 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:48:28.244  4160  4160 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-26 19:48:28.256  4160  4160 W Monkey  : args: [-p, com.ghostyrafa.substitute, -c, android.intent.category.LAUNCHER, 1]
+12-26 19:48:28.256  4160  4160 W Monkey  :  arg: "com.ghostyrafa.substitute"
+12-26 19:48:28.256  4160  4160 W Monkey  : data="com.ghostyrafa.substitute"
+12-26 19:48:28.331   751   751 D AvrcpMediaPlayerList: Name of package changed: com.ghostyrafa.substitute
+12-26 19:48:28.473   522  1830 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.ghostyrafa.substitute/.MainActivity} from uid 2000
+12-26 19:48:28.624   522   568 I ActivityManager: Start proc 4243:com.ghostyrafa.substitute/u0a167 for pre-top-activity {com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity}
+12-26 19:48:28.904  4160  4160 I AndroidRuntime: VM exiting with result code 0.
+12-26 19:48:29.868  4243  4243 V SDL     : Device: generic_x86_64_arm64
+12-26 19:48:29.868  4243  4243 V SDL     : Model: sdk_gphone_x86_64
+12-26 19:48:29.868  4243  4243 V SDL     : onCreate()
+12-26 19:48:30.618  4243  4243 W SDL     : Request to get environment variables before JNI is ready
+12-26 19:48:31.126  4243  4243 V SDL     : nativeSetupJNI()
+12-26 19:48:31.127  4243  4243 V SDL     : AUDIO nativeSetupJNI()
+12-26 19:48:31.132  4243  4243 V SDL     : CONTROLLER nativeSetupJNI()
+12-26 19:48:31.584  4243  4243 V SDL     : onStart()
+12-26 19:48:31.584  4243  4243 V SDL     : onResume()
+12-26 19:48:31.689  4243  4243 V SDL     : surfaceCreated()
+12-26 19:48:31.689  4243  4243 V SDL     : surfaceChanged()
+12-26 19:48:31.689  4243  4243 V SDL     : pixel format RGB_565
+12-26 19:48:31.689  4243  4243 V SDL     : Window size: 2148x997
+12-26 19:48:31.689  4243  4243 V SDL     : Device size: 2280x1080
+12-26 19:48:31.711  4243  4296 V SDL     : Running main function hxcpp_main from library libApplicationMain.so
+12-26 19:48:31.747  4243  4296 V SDL     : nativeRunMain()
+12-26 19:48:33.137  4243  4243 V SDL     : onWindowFocusChanged(): true
+12-26 19:48:33.197  4293  4293 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --classpath-dir=/apex/com.android.os.statsd/javalib --class-loader-context=PCL[];PCL[/system/framework/com.android.location.provider.jar:/system/framework/services.jar:/system/framework/ethernet-service.jar:/apex/com.android.permission/javalib/service-permission.jar:/apex/com.android.wifi/javalib/service-wifi.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-26 19:48:33.828   439   439 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-26 19:48:34.724  4243  4296 I haxe plugin: Got Load Proc 0x71ef8d3a8b44
+12-26 19:48:34.783  1259  3332 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-26 19:48:34.810  1259  4109 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-26 19:48:34.872   448  4239 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.ghostyrafa.substitute/1/com.ghostyrafa.substitute.MainActivity/raw_traces/1798314514871684433.perfetto_trace.pb
+12-26 19:48:34.939  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:34.939  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:35.068  1478  4321 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-26 19:48:35.104  1259  4342 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.ghostyrafa.substitute flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 19:48:35.192  1478  4321 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://65HWa2Zsfnux45CN-SbNADOobYbMCIjqFlNRIk9Ch34ehBwN6jAcW5Vu9cO-GxGM34iW1KTil_PJnvEz8qSegw==@com.ghostyrafa.substitute/ was not found. Marking affiliation data as stale...
+12-26 19:48:35.841   522   566 W system_server: Failed to determine oat file name for dex location /data/app/~~4N1nW7ISZ7A30HeHh8epLQ==/com.ghostyrafa.substitute-pFnn6WbP4X2_pyrzaDMN0A==/base.apk: Dalvik cache directory does not exist
+12-26 19:48:35.842   522   566 D ArtManagerInternalImpl: /data/misc/iorapd/com.ghostyrafa.substitute/1/com.ghostyrafa.substitute.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-26 19:48:35.872   522   566 I ActivityTaskManager: Displayed com.ghostyrafa.substitute/.MainActivity: +4s632ms
+12-26 19:48:35.889  4243  4296 D openal  : AL lib: alc_initconfig: Supported backends: opensl, sdl2, null, wave
+12-26 19:48:36.600  4243  4296 V SDL     : setOrientation() requestedOrientation=6 width=2280 height=1080 resizable=false hint=LandscapeLeft LandscapeRight
+12-26 19:48:36.671  4243  4243 V SDL     : surfaceDestroyed()
+12-26 19:48:36.671  4243  4243 V SDL     : nativePause()
+12-26 19:48:36.952  4164  4331 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-26 19:48:36.952  4164  4331 I FA      : To enable faster debug mode event logging run:
+12-26 19:48:36.952  4164  4331 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+12-26 19:48:37.145  3267  3320 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:37.146  3267  3320 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:37.931  4243  4243 V SDL     : surfaceCreated()
+12-26 19:48:37.931  4243  4243 V SDL     : surfaceChanged()
+12-26 19:48:37.931  4243  4243 V SDL     : pixel format RGBA_8888
+12-26 19:48:37.931  4243  4243 V SDL     : Window size: 2148x997
+12-26 19:48:37.931  4243  4243 V SDL     : Device size: 2280x1080
+12-26 19:48:37.946  4243  4243 V SDL     : nativeResume()
+12-26 19:48:38.061  4243  4243 V SDL     : surfaceChanged()
+12-26 19:48:38.061  4243  4243 V SDL     : pixel format RGBA_8888
+12-26 19:48:38.061  4243  4243 V SDL     : Window size: 2280x1080
+12-26 19:48:38.061  4243  4243 V SDL     : Device size: 2280x1080
+12-26 19:48:38.950  3267  4315 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:38.950  3267  4315 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:39.188  4243  4243 V SDL     : surfaceChanged()
+12-26 19:48:39.188  4243  4243 V SDL     : pixel format RGBA_8888
+12-26 19:48:39.188  4243  4243 V SDL     : Window size: 2148x997
+12-26 19:48:39.188  4243  4243 V SDL     : Device size: 2280x1080
+12-26 19:48:39.461  4243  4243 V SDL     : surfaceChanged()
+12-26 19:48:39.461  4243  4243 V SDL     : pixel format RGBA_8888
+12-26 19:48:39.461  4243  4243 V SDL     : Window size: 2280x1080
+12-26 19:48:39.461  4243  4243 V SDL     : Device size: 2280x1080
+12-26 19:48:39.819   387   387 E SurfaceFlinger: [SurfaceView - com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity#1] rejecting buffer: bufWidth=2148, bufHeight=997, front.active_legacy.{w=2280, h=1080}
+12-26 19:48:40.955  3267  3320 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:40.956  3267  3320 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:44.009  4561  4561 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:44.010  4561  4561 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:45.239  4561  4622 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-26 19:48:46.253  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:46.253  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:48.660  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:48.660  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:49.382  3267  3756 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:49.382  3267  3756 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:50.197  4815  4846 I GAv4    : Google Analytics 18.5.89 is starting up. To enable debug logging on a device run:
+12-26 19:48:50.197  4815  4846 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-26 19:48:50.606  4561  4616 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-26 19:48:50.606  4561  4616 I FA      : To enable faster debug mode event logging run:
+12-26 19:48:50.606  4561  4616 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-26 19:48:51.017  4868  4868 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:51.028  4868  4868 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:51.077  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:51.077  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:52.526  4915  4915 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:52.526  4915  4915 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:53.993  4992  4992 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:54.007  4992  4992 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:54.313  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:54.313  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:54.747  2963  4966 I BugleRcsEngine: [148] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-26 19:48:55.621  2963  3241 I BugleRcsEngine: [110] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-26 19:48:56.797  2067  5151 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:56.829  2067  5151 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:48:57.512  3267  4979 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:48:57.512  3267  4979 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:48:59.025  5177  5177 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-26 19:48:59.025  5177  5177 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-26 19:49:00.788  2067  5242 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:01.010  2067  5242 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:01.213  5254  5254 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:01.223  5254  5254 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:06.188  3267  5379 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:49:06.188  3267  5379 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:49:08.114  1478  5143 I PeopleInitIntentOp: Not initializing debuggability
+12-26 19:49:09.399  5499  5499 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:09.400  5499  5499 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:11.071  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:49:11.088  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:49:11.316  5499  5541 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-26 19:49:13.608  2067  5625 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:13.723  2067  5625 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:18.422  5499  5610 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-26 19:49:18.422  5499  5610 I FA      : To enable faster debug mode event logging run:
+12-26 19:49:18.422  5499  5610 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-26 19:49:23.631  2067  5810 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:23.684   522  1825 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-26 19:49:23.695   522   567 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-26 19:49:23.695   522   567 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-26 19:49:23.696   522   567 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 19:49:23.696   522   567 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-26 19:49:23.696   522   567 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ghostyrafa.substitute flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-26 19:49:23.643  2067  5810 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:24.221  1259  5531 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.ghostyrafa.substitute flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 19:49:24.891  3267  4979 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:49:24.891  3267  4979 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:49:25.127  3267  3320 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:49:25.127  3267  3320 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:49:29.446  5834  5893 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-26 19:49:29.446  5834  5893 I FA      : To enable faster debug mode event logging run:
+12-26 19:49:29.446  5834  5893 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+12-26 19:49:31.666  6014  6014 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:31.667  6014  6014 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:32.042  6014  6055 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-26 19:49:37.695  6014  6058 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-26 19:49:37.695  6014  6058 I FA      : To enable faster debug mode event logging run:
+12-26 19:49:37.695  6014  6058 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-26 19:49:42.922  2683  4147 I CarrierServices: [96] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:43.356  2683  2710 I CarrierServices: [42] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:43.505  2683  4147 I CarrierServices: [96] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:46.562  6267  6267 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-26 19:49:46.562  6267  6267 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-26 19:49:47.177  6301  6301 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:47.177  6301  6301 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-26 19:49:48.000  6301  6363 I GAv4    : Google Analytics 202.3.00 is starting up. To enable debug logging on a device run:
+12-26 19:49:48.000  6301  6363 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-26 19:49:49.476  3267  3320 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:49:49.476  3267  3320 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:49:53.462  1259  3640 I ChmraDebugLogger: [53] +vision.ocr:-1
+12-26 19:49:57.791  2683  6567 I CarrierServices: [101] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:57.794  2683  3211 I CarrierServices: [80] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:58.021  2683  4147 I CarrierServices: [96] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-26 19:49:59.485  1259  6565 I PTCommittedOperation: Receive new configuration for com.google.android.gms.chimera_debug
+12-26 19:50:36.130  1478  6536 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-26 19:50:36.160  1478  6536 I ChmraDebugLogger: [52] null
+12-26 19:50:46.506  6697  6697 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:50:46.571  6697  6697 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:50:46.572  6697  6697 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:50:46.572  6697  6697 I AndroidRuntime: Using default boot image
+12-26 19:50:46.572  6697  6697 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:50:46.572  6697  6697 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:50:46.572  6697  6697 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:50:47.642  6697  6697 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:50:48.007  6697  6697 D AndroidRuntime: Shutting down VM
+12-26 19:50:48.209  4243  4296 I trace   : source/objects/Alphabet.hx:322: Reloaded letters successfully (dados/substitute/images/alphabet.json)!
+12-26 19:50:53.200  3267  3295 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:50:53.204  3267  3295 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:50:53.858  1478  4349 I ChmraDebugLogger: [52] null
+12-26 19:50:57.728  6723  6723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:50:57.736  6723  6723 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:50:57.736  6723  6723 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:50:57.736  6723  6723 I AndroidRuntime: Using default boot image
+12-26 19:50:57.736  6723  6723 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:50:57.736  6723  6723 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:50:57.736  6723  6723 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:50:58.351  6723  6723 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:50:58.743  6723  6723 D AndroidRuntime: Shutting down VM
+12-26 19:51:08.818  6746  6746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:51:08.828  6746  6746 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:51:08.828  6746  6746 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:51:08.828  6746  6746 I AndroidRuntime: Using default boot image
+12-26 19:51:08.828  6746  6746 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:51:08.828  6746  6746 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:51:08.828  6746  6746 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:51:09.808  6746  6746 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:51:10.120  6746  6746 D AndroidRuntime: Shutting down VM
+12-26 19:51:22.488  6767  6767 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:51:22.499  6767  6767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:51:22.501  6767  6767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:51:22.501  6767  6767 I AndroidRuntime: Using default boot image
+12-26 19:51:22.501  6767  6767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:51:22.501  6767  6767 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:51:22.501  6767  6767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:51:23.104  6767  6767 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:51:23.512  6767  6767 D AndroidRuntime: Shutting down VM
+12-26 19:51:35.397  6790  6790 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:51:35.403  6790  6790 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:51:35.403  6790  6790 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:51:35.403  6790  6790 I AndroidRuntime: Using default boot image
+12-26 19:51:35.403  6790  6790 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:51:35.403  6790  6790 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:51:35.403  6790  6790 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:51:36.015  6790  6790 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:51:36.327  6790  6790 D AndroidRuntime: Shutting down VM
+12-26 19:51:38.704  4243  4296 I trace   : source/objects/Alphabet.hx:322: Reloaded letters successfully (dados/substitute/images/alphabet.json)!
+12-26 19:51:53.939  6811  6811 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:51:53.948  6811  6811 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:51:53.948  6811  6811 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:51:53.948  6811  6811 I AndroidRuntime: Using default boot image
+12-26 19:51:53.948  6811  6811 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:51:53.948  6811  6811 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:51:53.948  6811  6811 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:51:54.650  6811  6811 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:51:55.428  6811  6811 D AndroidRuntime: Shutting down VM
+12-26 19:52:14.897  6834  6834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:52:14.904  6834  6834 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:52:14.904  6834  6834 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:52:14.904  6834  6834 I AndroidRuntime: Using default boot image
+12-26 19:52:14.904  6834  6834 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:52:14.904  6834  6834 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:52:14.904  6834  6834 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:52:15.315  6834  6834 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:52:15.640  6834  6834 D AndroidRuntime: Shutting down VM
+12-26 19:52:24.908  3267  4979 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 19:52:24.908  3267  4979 E libc    : Access denied finding property "service.adb.tls.port"
+12-26 19:52:26.232  6863  6863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:52:26.245  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:52:26.245  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:52:26.245  6863  6863 I AndroidRuntime: Using default boot image
+12-26 19:52:26.245  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:52:26.245  6863  6863 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:52:26.245  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:52:26.906  6863  6863 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:52:27.404  6863  6863 D AndroidRuntime: Shutting down VM
+12-26 19:52:48.506  6889  6889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:52:48.516  6889  6889 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:52:48.516  6889  6889 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:52:48.516  6889  6889 I AndroidRuntime: Using default boot image
+12-26 19:52:48.516  6889  6889 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:52:48.516  6889  6889 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:52:48.516  6889  6889 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:52:49.252  6889  6889 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:52:50.156  6889  6889 D AndroidRuntime: Shutting down VM
+12-26 19:52:57.589  6910  6910 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:52:57.594  6910  6910 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:52:57.594  6910  6910 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:52:57.594  6910  6910 I AndroidRuntime: Using default boot image
+12-26 19:52:57.594  6910  6910 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:52:57.594  6910  6910 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:52:57.594  6910  6910 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:52:58.162  6910  6910 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:52:58.545  6910  6910 D AndroidRuntime: Shutting down VM
+12-26 19:53:03.409  4243  4296 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x900000010 in tid 4296 (SDLThread), pid 4243 (SDLActivity)
+12-26 19:53:03.523  6930  6930 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstone
+12-26 19:53:03.549  6930  6930 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-26 19:53:03.550  6930  6930 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-26 19:53:03.550  6930  6930 F DEBUG   : Revision: '0'
+12-26 19:53:03.550  6930  6930 F DEBUG   : ABI: 'x86_64'
+12-26 19:53:03.550  6930  6930 F DEBUG   : Timestamp: 2026-12-26 19:53:03+0000
+12-26 19:53:03.550  6930  6930 F DEBUG   : pid: 4243, tid: 4296, name: SDLThread  >>> com.ghostyrafa.substitute <<<
+12-26 19:53:03.550  6930  6930 F DEBUG   : uid: 10167
+12-26 19:53:03.550  6930  6930 F DEBUG   : signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x900000010
+12-26 19:53:03.550  6930  6930 F DEBUG   :     rax 000071ef8d458584  rbx 0000000000000002  rcx 000000000071ef8d  rdx 000071f4dc8b7290
+12-26 19:53:03.550  6930  6930 F DEBUG   :     r8  0000000900000000  r9  000071ef8bdfec60  r10 000000020000000a  r11 000071f4dc8b97f0
+12-26 19:53:03.550  6930  6930 F DEBUG   :     r12 000071f3e44fd468  r13 000000000071ef8d  r14 000000005c271626  r15 0000000000000010
+12-26 19:53:03.550  6930  6930 F DEBUG   :     rdi 000000005c271626  rsi 0000000000000002
+12-26 19:53:03.550  6930  6930 F DEBUG   :     rbp 000071f3d5a9b050  rsp 000071ef910c6680  rip 000071ef7b1774c0
+12-26 19:53:03.699  6930  6930 F DEBUG   : backtrace:
+12-26 19:53:03.699  6930  6930 F DEBUG   :       #00 pc 00000000001934c0  <anonymous:71ef7afe4000>
+12-26 19:53:04.076   522  6938 W ActivityTaskManager:   Force finishing activity com.ghostyrafa.substitute/.MainActivity
+12-26 19:53:04.138   522   631 W InputDispatcher: channel '269d77d com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-26 19:53:04.139   522   631 E InputDispatcher: channel '269d77d com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-26 19:53:04.250   522  1281 I WindowManager: WIN DEATH: Window{269d77d u0 com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity}
+12-26 19:53:04.266   522  1281 W InputDispatcher: Attempted to unregister already unregistered input channel '269d77d com.ghostyrafa.substitute/com.ghostyrafa.substitute.MainActivity (server)'
+12-26 19:53:04.337   522  1907 I ActivityManager: Process com.ghostyrafa.substitute (pid 4243) has died: prcp TOP 
+12-26 19:53:04.609   522   561 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{7ebab12 u0 com.ghostyrafa.substitute/.MainActivity t-1 f}}
+12-26 19:53:20.155  6968  6968 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:53:20.158  6968  6968 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:53:20.158  6968  6968 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:53:20.158  6968  6968 I AndroidRuntime: Using default boot image
+12-26 19:53:20.158  6968  6968 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:53:20.158  6968  6968 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:53:20.158  6968  6968 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:53:20.321  6968  6968 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:53:20.626  6968  6968 D AndroidRuntime: Shutting down VM
+12-26 19:53:22.600  6987  6987 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 19:53:22.604  6987  6987 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-26 19:53:22.607  6987  6987 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-26 19:53:22.607  6987  6987 I AndroidRuntime: Using default boot image
+12-26 19:53:22.607  6987  6987 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-26 19:53:22.607  6987  6987 I AndroidRuntime: Leaving lock profiling enabled
+12-26 19:53:22.607  6987  6987 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-26 19:53:22.765  6987  6987 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-26 19:53:23.071  6987  6987 D AndroidRuntime: Shutting down VM
