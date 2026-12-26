@@ -97,7 +97,7 @@ class Toque extends Sprite
 				zonas.push({id: 'volta', x: 8, y: 52, w: 84, h: 64, cor: 0x232527, txt: '<', tecla: 27});
 				zonas.push({id: 'tudo', x: 0, y: 0, w: L, h: A, cor: 0, tecla: 13, some: true});
 			case 'jogo' | 'jogoE':
-				zonas.push({id: 'pausa', x: L / 2 - 38, y: 4, w: 76, h: 60, cor: 0x232527, txt: 'II', tecla: 27});
+				zonas.push({id: 'pausa', x: 1198, y: 6, w: 76, h: 60, cor: 0x232527, txt: 'II', tecla: 27});
 				var topo:Float = 0;
 				var base:Float = A;
 				if(m == 'jogoE')
@@ -144,7 +144,7 @@ class Toque extends Sprite
 			t.text = z.txt;
 			t.selectable = false;
 			s.addChild(t);
-			s.alpha = .5;
+			s.alpha = z.id == 'espaco' ? .3 : .5;
 		}
 		s.x = z.x;
 		s.y = z.y;
@@ -201,7 +201,7 @@ class Toque extends Sprite
 	{
 		var k:Int = z.tecla != null ? z.tecla : cast ClientPrefs.keyBinds.get(z.nota)[0];
 		var s = artes.get(z.id);
-		if(s != null) s.alpha = baixo ? 1 : (z.id.charAt(0) == 'n' ? .3 : .5);
+		if(s != null) s.alpha = baixo ? 1 : (z.id.charAt(0) == 'n' || z.id == 'espaco' ? .3 : .5);
 		stage.dispatchEvent(new KeyboardEvent(baixo ? KeyboardEvent.KEY_DOWN : KeyboardEvent.KEY_UP, true, true, 0, k));
 	}
 

@@ -1,33 +1,40 @@
 name: jogo
 on:
-  push:
-    branches: [main]
-    paths-ignore: ['README.md']
   workflow_dispatch:
+    inputs:
+      alvos:
+        description: 'quais compilar (windows linux mac android ios)'
+        default: 'windows linux android'
 permissions:
   contents: write
 concurrency:
-  group: jogo-${{ github.sha }}
-  cancel-in-progress: true
+  group: jogo-${{ github.run_id }}
 jobs:
+  escolhe:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.m.outputs.m }}
+    steps:
+      - id: m
+        run: |
+          T='[{"nome":"Windows","os":"windows-2022","alvo":"windows"},{"nome":"Linux","os":"ubuntu-22.04","alvo":"linux"},{"nome":"Mac","os":"macos-15-intel","alvo":"mac"},{"nome":"Android","os":"ubuntu-24.04","alvo":"android"},{"nome":"iOS","os":"macos-15-intel","alvo":"ios"}]'
+          echo "m=$(echo "$T" | jq -c --arg a " ${{ inputs.alvos }} " '{include: [.[] | select(.alvo as $x | $a | contains(" "+$x+" "))]}')" >> $GITHUB_OUTPUT
   compila:
+    needs: escolhe
     name: ${{ matrix.nome }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 150
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - {nome: Windows, os: windows-2022, alvo: windows}
-          - {nome: Linux, os: ubuntu-22.04, alvo: linux}
-          - {nome: Mac, os: macos-15-intel, alvo: mac}
-          - {nome: Android, os: ubuntu-24.04, alvo: android}
-          - {nome: iOS, os: macos-15-intel, alvo: ios}
+      matrix: ${{ fromJSON(needs.escolhe.outputs.m) }}
     defaults:
       run:
         shell: bash
     steps:
       - uses: actions/checkout@v4
+      - name: Neko no Mac
+        if: runner.os == 'macOS'
+        run: brew install neko || true; ls /usr/local/lib | grep neko
       - uses: krdlab/setup-haxe@v1
         with:
           haxe-version: 4.3.6
