@@ -30,7 +30,7 @@ end
 function onCreatePost()
   sis=buildTarget; if sis~='windows' and sis~='linux' then return end
   local foi=pcall(function() ffi=require('ffi')
-    if sis=='windows' then ffi.cdef[[void* GetActiveWindow(void); long GetWindowLongA(void*,int); long SetWindowLongA(void*,int,long); int SetLayeredWindowAttributes(void*,unsigned int,unsigned char,unsigned int);]]
+      if sis=='windows' then ffi.cdef[[void* GetActiveWindow(void); long GetWindowLongA(void*,int); long SetWindowLongA(void*,int,long); int SetLayeredWindowAttributes(void*,unsigned int,unsigned char,unsigned int);]]
     else ffi.cdef[[typedef struct {short x,y; unsigned short width,height;} XRectangle; void* XOpenDisplay(const char*); int XCloseDisplay(void*); int XFlush(void*); int XFree(void*); int XGetInputFocus(void*,unsigned long*,int*); int XFetchName(void*,unsigned long,char**); typedef struct {unsigned long a,b,c,d; int bit,win,back; int f0; unsigned long p1,p2; int save; int f1; long e1,e2; int ov; int f2; unsigned long cm,cu;} XAtr; int XChangeWindowAttributes(void*,unsigned long,unsigned long,XAtr*); void XShapeCombineRectangles(void*,unsigned long,int,int,int,XRectangle*,int,int,int); void XShapeCombineMask(void*,unsigned long,int,int,int,unsigned long,int);]] end end)
   if not foi then return end
   runHaxeCode([==[

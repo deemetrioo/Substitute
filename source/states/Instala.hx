@@ -74,7 +74,7 @@ class Instala extends FlxState
 		Mods.pushGlobalMods();
 		Mods.loadTopMod();
 		#if ACHIEVEMENTS_ALLOWED Achievements.reloadList(); #end
-		FlxG.switchState(new TitleState());
+		FlxG.switchState(AvisoCelular.falta() ? new AvisoCelular() : new TitleState());
 	}
 }
 #end

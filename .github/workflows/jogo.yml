@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: jogo
+  group: jogo-${{ github.sha }}
   cancel-in-progress: true
 jobs:
   compila:
@@ -20,9 +20,9 @@ jobs:
         include:
           - {nome: Windows, os: windows-2022, alvo: windows}
           - {nome: Linux, os: ubuntu-22.04, alvo: linux}
-          - {nome: Mac, os: macos-15, alvo: mac}
+          - {nome: Mac, os: macos-15-intel, alvo: mac}
           - {nome: Android, os: ubuntu-24.04, alvo: android}
-          - {nome: iOS, os: macos-15, alvo: ios}
+          - {nome: iOS, os: macos-15-intel, alvo: ios}
     defaults:
       run:
         shell: bash
@@ -60,6 +60,8 @@ jobs:
         if: matrix.alvo == 'android'
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0" > /dev/null || true
+          # o hxcpp procura a pasta linux-x86, mas o NDK chama de linux-x86_64
+          ln -s linux-x86_64 "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86"
           haxelib run lime config ANDROID_SDK $ANDROID_HOME
           haxelib run lime config ANDROID_NDK_ROOT ${{ steps.ndk.outputs.ndk-path }}
           haxelib run lime config JAVA_HOME $JAVA_HOME_17_X64
