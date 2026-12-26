@@ -20,7 +20,7 @@ jobs:
           gh release download v1.0.0 -p '*Mac.zip'; ditto -x -k SUBSTITUTE-Mac.zip . ; rm SUBSTITUTE-Mac.zip
           D=$(find SUBSTITUTE.app -type d -path '*dados/substitute' | head -1); echo "dados: $D"; rm -rf "$D"; cp -R dados/substitute "$D"
           codesign --force --deep -s - SUBSTITUTE.app
-          mkdir -p teste telas; cp -R SUBSTITUTE.app teste/; cp .github/zz_auto.lua "teste/$D/scripts/"; codesign --force --deep -s - teste/SUBSTITUTE.app
+          mkdir -p teste telas; cp -R SUBSTITUTE.app teste/; cp .github/zz_mac.lua "teste/$D/scripts/"; codesign --force --deep -s - teste/SUBSTITUTE.app
       - name: Joga
         run: bash .github/testa_mac.sh
       - name: Guarda
