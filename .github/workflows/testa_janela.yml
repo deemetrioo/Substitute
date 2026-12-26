@@ -8,6 +8,7 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 25
     strategy:
+      fail-fast: false
       matrix:
         include:
           - {n: normal, song: 'Normal Match', dif: 0, espera: 45, fotos: 34}
