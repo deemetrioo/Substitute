@@ -95,6 +95,23 @@ jobs:
           haxelib run lime config ANDROID_NDK_ROOT ${{ steps.ndk.outputs.ndk-path }}
           haxelib run lime config JAVA_HOME $JAVA_HOME_17_X64
           haxelib run lime config ANDROID_SETUP true
+      - name: Chave que assina o Android
+        if: matrix.alvo == 'android'
+        env:
+          CHAVE: ${{ secrets.CHAVE }}
+        run: |
+          # a chave fica no repositorio so trancada (chave.enc); a senha existe apenas no segredo CHAVE
+          if [ -z "$CHAVE" ]; then [ -f chave.keystore ] && { echo "sem segredo: usa a chave antiga"; exit 0; }; echo "falta o segredo CHAVE"; exit 1; fi
+          [ ${#CHAVE} -ge 20 ] || { echo "o segredo CHAVE precisa de 20 letras ou mais"; exit 1; }
+          export P="$(printf 'assina:%s' "$CHAVE" | sha256sum | cut -c1-40)"; echo "::add-mask::$P"; rm -f chave.keystore
+          if [ -f chave.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -iter 2000000 -in chave.enc -out chave.keystore -pass env:CHAVE
+          else
+            keytool -genkeypair -keystore chave.keystore -storetype PKCS12 -alias substitute -keyalg RSA -keysize 2048 -validity 20000 -dname "CN=SUBSTITUTE" -storepass:env P -keypass:env P
+            openssl enc -aes-256-cbc -pbkdf2 -iter 2000000 -salt -in chave.keystore -out chave.enc -pass env:CHAVE
+            cp chave.keystore "$RUNNER_TEMP/k"; git rm -q --cached chave.keystore 2>/dev/null || true; git add chave.enc
+            git -c user.name="Rafael Demetrio" -c user.email="deemetrioo@users.noreply.github.com" commit -qm "Chave nova, trancada"; git pull -q --rebase origin main; git push -q origin HEAD:main; mv "$RUNNER_TEMP/k" chave.keystore
+          fi
+          sed -i -E '/<certificate /s/password="[^"]*"/password="'"$P"'"/g' Project.xml
       - name: Compilar
         run: |
           export HXCPP_COMPILE_CACHE="$(pwd -W 2>/dev/null || pwd)/hxcache"
