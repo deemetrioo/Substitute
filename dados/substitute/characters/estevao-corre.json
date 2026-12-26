@@ -1,0 +1,145 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "corre",
+   "fps": 28,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "olha",
+   "name": "olha",
+   "fps": 28,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "tropeca",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "tropeca",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "tropeca",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "tropeca",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -478,
+    -426
+   ]
+  },
+  {
+   "anim": "desvia",
+   "name": "desvia",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -623,
+    -583
+   ]
+  }
+ ],
+ "image": "characters/estevao-corre,characters/estevao-corre-t",
+ "scale": 2.4475652017191836,
+ "sing_duration": 4.0,
+ "healthicon": "estevao",
+ "position": [
+  769,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  215,
+  25,
+  35
+ ],
+ "vocals_file": ""
+}

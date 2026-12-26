@@ -1,0 +1,145 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "susto",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "susto",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "susto",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "susto",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "segura",
+   "name": "segura",
+   "fps": 8,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  },
+  {
+   "anim": "puxa",
+   "name": "puxa",
+   "fps": 15,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -251,
+    -222
+   ]
+  }
+ ],
+ "image": "characters/estevao-esc,characters/estevao-esc-2",
+ "scale": 1.6989626660480213,
+ "sing_duration": 4.0,
+ "healthicon": "estevao",
+ "position": [
+  923,
+  357
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  215,
+  25,
+  35
+ ],
+ "vocals_file": ""
+}

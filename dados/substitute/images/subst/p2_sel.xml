@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="p2_sel.png">
+<SubTexture name="s01_0000" x="0" y="0" width="393" height="216"/>
+<SubTexture name="s02_0000" x="395" y="0" width="283" height="185"/>
+<SubTexture name="s03_0000" x="680" y="0" width="581" height="411"/>
+<SubTexture name="s04_0000" x="1263" y="0" width="577" height="325"/>
+<SubTexture name="s05_0000" x="0" y="413" width="433" height="312"/>
+<SubTexture name="s06_0000" x="435" y="413" width="584" height="467"/>
+<SubTexture name="s07_0000" x="1021" y="413" width="587" height="510"/>
+<SubTexture name="s08_0000" x="0" y="925" width="567" height="500"/>
+<SubTexture name="s09_0000" x="569" y="925" width="587" height="510"/>
+<SubTexture name="s10_0000" x="1158" y="925" width="389" height="494"/>
+<SubTexture name="s11_0000" x="0" y="1437" width="533" height="447"/>
+<SubTexture name="s12_0000" x="535" y="1437" width="238" height="159"/>
+<SubTexture name="s13_0000" x="775" y="1437" width="532" height="380"/>
+<SubTexture name="s14_0000" x="1309" y="1437" width="538" height="452"/>
+<SubTexture name="s15_0000" x="0" y="1891" width="509" height="467"/>
+<SubTexture name="s16_0000" x="511" y="1891" width="490" height="350"/>
+<SubTexture name="s17_0000" x="1003" y="1891" width="398" height="474"/>
+<SubTexture name="s18_0000" x="1403" y="1891" width="526" height="475"/>
+<SubTexture name="s19_0000" x="0" y="2368" width="469" height="484"/>
+<SubTexture name="s20_0000" x="471" y="2368" width="329" height="375"/>
+<SubTexture name="s21_0000" x="802" y="2368" width="328" height="360"/>
+<SubTexture name="s22_0000" x="1132" y="2368" width="560" height="248"/>
+<SubTexture name="s23_0000" x="0" y="2854" width="502" height="300"/>
+<SubTexture name="s24_0000" x="504" y="2854" width="816" height="262"/>
+<SubTexture name="s25_0000" x="1322" y="2854" width="456" height="273"/>
+<SubTexture name="s26_0000" x="0" y="3156" width="457" height="349"/>
+<SubTexture name="s27_0000" x="459" y="3156" width="453" height="341"/>
+<SubTexture name="s28_0000" x="914" y="3156" width="230" height="187"/>
+</TextureAtlas>

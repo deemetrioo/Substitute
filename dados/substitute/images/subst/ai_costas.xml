@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ai_costas.png">
+<SubTexture name="est_0000" x="0" y="0" width="480" height="540"/>
+<SubTexture name="est_0001" x="480" y="0" width="480" height="540"/>
+<SubTexture name="est_0002" x="960" y="0" width="480" height="540"/>
+<SubTexture name="est_0003" x="1440" y="0" width="480" height="540"/>
+<SubTexture name="est_0004" x="1920" y="0" width="480" height="540"/>
+<SubTexture name="est_0005" x="2400" y="0" width="480" height="540"/>
+<SubTexture name="ela_0000" x="0" y="540" width="480" height="540"/>
+<SubTexture name="ela_0001" x="480" y="540" width="480" height="540"/>
+<SubTexture name="ela_0002" x="960" y="540" width="480" height="540"/>
+<SubTexture name="ela_0003" x="1440" y="540" width="480" height="540"/>
+<SubTexture name="ela_0004" x="1920" y="540" width="480" height="540"/>
+<SubTexture name="ela_0005" x="2400" y="540" width="480" height="540"/>
+</TextureAtlas>

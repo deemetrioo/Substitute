@@ -1,0 +1,79 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 16,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -229,
+    -358
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -229,
+    -358
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -229,
+    -358
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -229,
+    -358
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -229,
+    -358
+   ]
+  }
+ ],
+ "image": "characters/rafael-fio",
+ "scale": 2.4761862687407024,
+ "sing_duration": 4.0,
+ "healthicon": "rafael",
+ "position": [
+  0,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  235,
+  150,
+  40
+ ],
+ "vocals_file": ""
+}

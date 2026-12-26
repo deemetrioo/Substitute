@@ -1,0 +1,79 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -72,
+    -72
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -72,
+    -72
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -72,
+    -72
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -72,
+    -72
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -72,
+    -72
+   ]
+  }
+ ],
+ "image": "characters/kaua-arena",
+ "scale": 1.25,
+ "sing_duration": 4.0,
+ "healthicon": "kaua",
+ "position": [
+  1836,
+  480
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  0,
+  130,
+  120
+ ],
+ "vocals_file": ""
+}

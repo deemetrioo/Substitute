@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cem_raf.png">
+<SubTexture name="idle_0000" x="1883" y="679" width="396" height="334" frameX="-36" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0001" x="0" y="1016" width="393" height="334" frameX="-39" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0002" x="395" y="1016" width="384" height="334" frameX="-45" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0003" x="781" y="1016" width="375" height="334" frameX="-50" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0004" x="1158" y="1016" width="372" height="334" frameX="-50" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0005" x="1532" y="1016" width="375" height="334" frameX="-46" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0006" x="0" y="1352" width="384" height="334" frameX="-41" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="idle_0007" x="386" y="1352" width="392" height="334" frameX="-37" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cL_0000" x="390" y="0" width="401" height="337" frameX="0" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cL_0001" x="0" y="0" width="388" height="338" frameX="0" frameY="-28" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cL_0002" x="793" y="0" width="394" height="337" frameX="0" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cL_0003" x="1189" y="0" width="396" height="337" frameX="0" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cL_0004" x="1587" y="0" width="395" height="337" frameX="0" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cD_0000" x="1192" y="1688" width="371" height="321" frameX="-49" frameY="-45" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cD_0001" x="742" y="2024" width="367" height="311" frameX="-51" frameY="-55" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cD_0002" x="0" y="2024" width="369" height="316" frameX="-50" frameY="-50" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cD_0003" x="1565" y="1688" width="370" height="317" frameX="-49" frameY="-49" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cD_0004" x="371" y="2024" width="369" height="316" frameX="-50" frameY="-50" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cU_0000" x="0" y="340" width="431" height="337" frameX="-16" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cU_0001" x="1742" y="340" width="437" height="336" frameX="-16" frameY="-30" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cU_0002" x="433" y="340" width="434" height="337" frameX="-16" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cU_0003" x="869" y="340" width="435" height="337" frameX="-15" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cU_0004" x="1306" y="340" width="434" height="337" frameX="-16" frameY="-29" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cR_0000" x="0" y="679" width="383" height="335" frameX="-77" frameY="-31" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cR_0001" x="385" y="679" width="366" height="335" frameX="-94" frameY="-31" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cR_0002" x="753" y="679" width="373" height="335" frameX="-87" frameY="-31" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cR_0003" x="1128" y="679" width="376" height="335" frameX="-84" frameY="-31" frameWidth="460" frameHeight="400"/>
+<SubTexture name="cR_0004" x="1506" y="679" width="375" height="335" frameX="-85" frameY="-31" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0000" x="780" y="1352" width="389" height="334" frameX="-43" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0001" x="1171" y="1352" width="401" height="334" frameX="-42" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0002" x="1574" y="1352" width="392" height="334" frameX="-43" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0003" x="0" y="1688" width="386" height="334" frameX="-43" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0004" x="388" y="1688" width="399" height="334" frameX="-43" frameY="-32" frameWidth="460" frameHeight="400"/>
+<SubTexture name="gg_0005" x="789" y="1688" width="401" height="334" frameX="-43" frameY="-32" frameWidth="460" frameHeight="400"/>
+</TextureAtlas>

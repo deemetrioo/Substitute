@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Menu_BF.png">
+<SubTexture name="M idle0000" x="0" y="0" width="289" height="350"/>
+<SubTexture name="M idle0001" x="292" y="0" width="289" height="350"/>
+<SubTexture name="M idle0002" x="584" y="0" width="289" height="350"/>
+<SubTexture name="M idle0003" x="876" y="0" width="289" height="350"/>
+<SubTexture name="M idle0004" x="1168" y="0" width="289" height="350"/>
+<SubTexture name="M idle0005" x="1460" y="0" width="289" height="350"/>
+<SubTexture name="M hey0000" x="0" y="353" width="272" height="350"/>
+<SubTexture name="M hey0001" x="275" y="353" width="272" height="350"/>
+<SubTexture name="M hey0002" x="550" y="353" width="272" height="350"/>
+<SubTexture name="M hey0003" x="825" y="353" width="272" height="350"/>
+<SubTexture name="M hey0004" x="1100" y="353" width="272" height="350"/>
+<SubTexture name="M hey0005" x="1375" y="353" width="272" height="350"/>
+</TextureAtlas>

@@ -1,0 +1,145 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "missLEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "missDOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "missUP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "missRIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "dano",
+   "name": "dano",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -119,
+    -85
+   ]
+  },
+  {
+   "anim": "desvia",
+   "name": "desvia",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -176,
+    -24
+   ]
+  }
+ ],
+ "image": "characters/estevao-medo,characters/estevao-medo-t",
+ "scale": 1.3283996774785065,
+ "sing_duration": 4.0,
+ "healthicon": "estevao",
+ "position": [
+  1392,
+  510
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  215,
+  25,
+  35
+ ],
+ "vocals_file": ""
+}

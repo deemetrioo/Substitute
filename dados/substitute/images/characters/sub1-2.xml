@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sub1-2.png">
+<SubTexture name="DOWN0001" x="1501" y="0" width="689" height="404" frameX="-238" frameY="-163" frameWidth="998" frameHeight="567"/>
+<SubTexture name="DOWN0002" x="620" y="835" width="664" height="374" frameX="-252" frameY="-193" frameWidth="998" frameHeight="567"/>
+<SubTexture name="DOWN0003" x="3028" y="435" width="667" height="384" frameX="-251" frameY="-182" frameWidth="998" frameHeight="567"/>
+<SubTexture name="DOWN0004" x="2192" y="0" width="683" height="401" frameX="-242" frameY="-166" frameWidth="998" frameHeight="567"/>
+<SubTexture name="DOWN0005" x="2877" y="0" width="680" height="398" frameX="-243" frameY="-168" frameWidth="998" frameHeight="567"/>
+<SubTexture name="RIGHT0002" x="0" y="0" width="825" height="433" frameX="-173" frameY="-126" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0001" x="827" y="0" width="672" height="430" frameX="-213" frameY="-137" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0002" x="0" y="435" width="639" height="398" frameX="-214" frameY="-169" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0003" x="0" y="835" width="618" height="384" frameX="-217" frameY="-183" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0004" x="1188" y="435" width="612" height="389" frameX="-218" frameY="-178" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0005" x="1802" y="435" width="611" height="389" frameX="-218" frameY="-177" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0006" x="2415" y="435" width="611" height="389" frameX="-218" frameY="-177" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0011" x="1286" y="835" width="463" height="355" frameX="-535" frameY="-212" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0012" x="1751" y="835" width="452" height="344" frameX="-546" frameY="-222" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0013" x="2205" y="835" width="460" height="344" frameX="-538" frameY="-222" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0014" x="2667" y="835" width="470" height="344" frameX="-527" frameY="-222" frameWidth="998" frameHeight="567"/>
+<SubTexture name="ataca0015" x="641" y="435" width="545" height="392" frameX="-453" frameY="-175" frameWidth="998" frameHeight="567"/>
+</TextureAtlas>

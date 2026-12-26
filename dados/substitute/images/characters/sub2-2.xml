@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sub2-2.png">
+<SubTexture name="DOWN0000" x="1809" y="0" width="596" height="389" frameX="-133" frameY="-106" frameWidth="896" frameHeight="576"/>
+<SubTexture name="DOWN0001" x="2994" y="0" width="595" height="381" frameX="-138" frameY="-133" frameWidth="896" frameHeight="576"/>
+<SubTexture name="DOWN0002" x="2407" y="0" width="585" height="387" frameX="-133" frameY="-159" frameWidth="896" frameHeight="576"/>
+<SubTexture name="DOWN0003" x="596" y="0" width="592" height="391" frameX="-121" frameY="-176" frameWidth="896" frameHeight="576"/>
+<SubTexture name="DOWN0004" x="0" y="0" width="594" height="394" frameX="-118" frameY="-180" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0000" x="1190" y="0" width="617" height="389" frameX="-122" frameY="-92" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0001" x="0" y="396" width="647" height="364" frameX="-115" frameY="-106" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0002" x="720" y="762" width="696" height="349" frameX="-114" frameY="-115" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0003" x="2885" y="762" width="725" height="343" frameX="-114" frameY="-121" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0004" x="0" y="1114" width="736" height="341" frameX="-115" frameY="-123" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0005" x="2148" y="762" width="735" height="343" frameX="-115" frameY="-121" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0006" x="1418" y="762" width="728" height="347" frameX="-114" frameY="-117" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0007" x="0" y="762" width="718" height="350" frameX="-114" frameY="-114" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0008" x="2060" y="396" width="709" height="352" frameX="-115" frameY="-112" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0009" x="649" y="396" width="704" height="353" frameX="-114" frameY="-111" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0010" x="1355" y="396" width="703" height="353" frameX="-114" frameY="-111" frameWidth="896" frameHeight="576"/>
+<SubTexture name="RIGHT0011" x="2771" y="396" width="704" height="352" frameX="-114" frameY="-112" frameWidth="896" frameHeight="576"/>
+</TextureAtlas>

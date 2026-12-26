@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cem_costas_est.png">
+<SubTexture name="m_0000" x="546" y="704" width="274" height="346" frameX="-33" frameY="-30" frameWidth="340" frameHeight="376"/>
+<SubTexture name="m_0001" x="0" y="354" width="274" height="348" frameX="-33" frameY="-28" frameWidth="340" frameHeight="376"/>
+<SubTexture name="m_0002" x="1091" y="0" width="272" height="349" frameX="-34" frameY="-27" frameWidth="340" frameHeight="376"/>
+<SubTexture name="m_0003" x="276" y="354" width="273" height="348" frameX="-33" frameY="-28" frameWidth="340" frameHeight="376"/>
+<SubTexture name="m_0004" x="1097" y="354" width="272" height="347" frameX="-34" frameY="-29" frameWidth="340" frameHeight="376"/>
+<SubTexture name="m_0005" x="822" y="704" width="274" height="346" frameX="-33" frameY="-30" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0000" x="0" y="1053" width="272" height="345" frameX="-30" frameY="-31" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0001" x="0" y="704" width="271" height="347" frameX="-30" frameY="-29" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0002" x="551" y="354" width="271" height="348" frameX="-30" frameY="-28" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0003" x="1098" y="704" width="270" height="346" frameX="-30" frameY="-30" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0004" x="274" y="1053" width="271" height="344" frameX="-30" frameY="-32" frameWidth="340" frameHeight="376"/>
+<SubTexture name="l_0005" x="547" y="1053" width="271" height="344" frameX="-30" frameY="-32" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0000" x="824" y="354" width="271" height="348" frameX="-39" frameY="-28" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0001" x="545" y="0" width="271" height="350" frameX="-39" frameY="-26" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0002" x="0" y="0" width="271" height="352" frameX="-39" frameY="-24" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0003" x="273" y="0" width="270" height="352" frameX="-40" frameY="-24" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0004" x="818" y="0" width="271" height="350" frameX="-39" frameY="-26" frameWidth="340" frameHeight="376"/>
+<SubTexture name="r_0005" x="273" y="704" width="271" height="347" frameX="-39" frameY="-29" frameWidth="340" frameHeight="376"/>
+</TextureAtlas>

@@ -1,0 +1,145 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle0",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "idle-ruim",
+   "name": "idleR",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singLEFT-ruim",
+   "name": "LEFTR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singDOWN-ruim",
+   "name": "DOWNR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singUP-ruim",
+   "name": "UPR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "singRIGHT-ruim",
+   "name": "RIGHTR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  },
+  {
+   "anim": "quebra",
+   "name": "quebra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -227,
+    -252
+   ]
+  }
+ ],
+ "image": "characters/estevao-virou",
+ "scale": 1.724780118836408,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  207,
+  90
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

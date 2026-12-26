@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ai_masc.png">
+<SubTexture name="masc_0000" x="0" y="0" width="768" height="432"/>
+<SubTexture name="masc_0001" x="768" y="0" width="768" height="432"/>
+<SubTexture name="masc_0002" x="1536" y="0" width="768" height="432"/>
+<SubTexture name="masc_0003" x="2304" y="0" width="768" height="432"/>
+<SubTexture name="masc_0004" x="3072" y="0" width="768" height="432"/>
+<SubTexture name="masc_0005" x="0" y="432" width="768" height="432"/>
+<SubTexture name="masc_0006" x="768" y="432" width="768" height="432"/>
+<SubTexture name="masc_0007" x="1536" y="432" width="768" height="432"/>
+<SubTexture name="masc_0008" x="2304" y="432" width="768" height="432"/>
+<SubTexture name="masc_0009" x="3072" y="432" width="768" height="432"/>
+<SubTexture name="masc_0010" x="0" y="864" width="768" height="432"/>
+<SubTexture name="masc_0011" x="768" y="864" width="768" height="432"/>
+<SubTexture name="masc_0012" x="1536" y="864" width="768" height="432"/>
+<SubTexture name="masc_0013" x="2304" y="864" width="768" height="432"/>
+<SubTexture name="masc_0014" x="3072" y="864" width="768" height="432"/>
+<SubTexture name="masc_0015" x="0" y="1296" width="768" height="432"/>
+<SubTexture name="masc_0016" x="768" y="1296" width="768" height="432"/>
+<SubTexture name="masc_0017" x="1536" y="1296" width="768" height="432"/>
+</TextureAtlas>

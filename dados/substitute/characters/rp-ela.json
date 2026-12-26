@@ -1,0 +1,145 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle_",
+   "fps": 10,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "cL_",
+   "fps": 18,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "cD_",
+   "fps": 18,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "cU_",
+   "fps": 18,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "cR_",
+   "fps": 18,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "erra_",
+   "fps": 14,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "erra_",
+   "fps": 14,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "erra_",
+   "fps": 14,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "erra_",
+   "fps": 14,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "aperta",
+   "name": "aperta_",
+   "fps": 12,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  },
+  {
+   "anim": "medo",
+   "name": "medo_",
+   "fps": 8,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    0,
+    0
+   ]
+  }
+ ],
+ "image": "characters/rp_ela",
+ "scale": 1.1111111111111112,
+ "sing_duration": 5.5,
+ "healthicon": "estevao",
+ "position": [
+  0,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  230,
+  60,
+  150
+ ],
+ "vocals_file": ""
+}

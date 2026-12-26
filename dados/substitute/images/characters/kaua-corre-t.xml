@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="kaua-corre-t.png">
+<SubTexture name="desvia0000" x="356" y="0" width="348" height="269" frameX="-303" frameY="-127" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0001" x="1056" y="0" width="336" height="267" frameX="-316" frameY="-172" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0002" x="0" y="0" width="354" height="275" frameX="-297" frameY="-146" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0003" x="2543" y="0" width="444" height="234" frameX="-169" frameY="-141" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0004" x="2054" y="277" width="495" height="214" frameX="-157" frameY="-145" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0005" x="2961" y="277" width="513" height="189" frameX="-139" frameY="-187" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0006" x="2551" y="277" width="408" height="200" frameX="-206" frameY="-215" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0007" x="0" y="501" width="282" height="166" frameX="-234" frameY="-251" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0008" x="3476" y="277" width="361" height="180" frameX="-213" frameY="-253" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0009" x="2148" y="0" width="393" height="251" frameX="-166" frameY="-207" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0010" x="3390" y="0" width="385" height="223" frameX="-162" frameY="-201" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0011" x="0" y="277" width="408" height="222" frameX="-155" frameY="-197" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0012" x="410" y="277" width="409" height="222" frameX="-154" frameY="-197" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0013" x="821" y="277" width="409" height="222" frameX="-154" frameY="-197" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0014" x="1232" y="277" width="409" height="221" frameX="-154" frameY="-198" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0015" x="1643" y="277" width="409" height="220" frameX="-154" frameY="-199" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0016" x="2989" y="0" width="399" height="233" frameX="-179" frameY="-191" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0017" x="1394" y="0" width="380" height="266" frameX="-245" frameY="-167" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0018" x="1776" y="0" width="370" height="263" frameX="-282" frameY="-140" frameWidth="651" frameHeight="469"/>
+<SubTexture name="desvia0019" x="706" y="0" width="348" height="269" frameX="-303" frameY="-127" frameWidth="651" frameHeight="469"/>
+</TextureAtlas>

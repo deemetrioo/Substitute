@@ -1,0 +1,134 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "missLEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "missDOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "missUP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "missRIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  },
+  {
+   "anim": "dano",
+   "name": "dano",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -164,
+    -158
+   ]
+  }
+ ],
+ "image": "characters/estevao-raiva",
+ "scale": 1.4261008315440986,
+ "sing_duration": 4.0,
+ "healthicon": "estevao",
+ "position": [
+  1460,
+  340
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  215,
+  25,
+  35
+ ],
+ "vocals_file": ""
+}

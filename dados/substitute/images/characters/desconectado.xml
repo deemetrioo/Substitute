@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="desconectado.png">
+<SubTexture name="cai0000" x="0" y="0" width="560" height="250"/>
+<SubTexture name="cai0001" x="563" y="0" width="560" height="250"/>
+<SubTexture name="cai0002" x="0" y="253" width="560" height="250"/>
+<SubTexture name="cai0003" x="563" y="253" width="560" height="250"/>
+<SubTexture name="cai0004" x="0" y="506" width="560" height="250"/>
+<SubTexture name="cai0005" x="563" y="506" width="560" height="250"/>
+<SubTexture name="fica0000" x="0" y="759" width="560" height="250"/>
+<SubTexture name="volta0000" x="563" y="759" width="560" height="250"/>
+</TextureAtlas>

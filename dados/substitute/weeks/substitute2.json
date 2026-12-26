@@ -1,0 +1,54 @@
+{
+ "songs": [
+  [
+   "Server Lobby",
+   "estevao",
+   [
+    60,
+    120,
+    60
+   ]
+  ],
+  [
+   "Voice Call",
+   "sub",
+   [
+    200,
+    0,
+    0
+   ]
+  ],
+  [
+   "Hold On",
+   "sub",
+   [
+    200,
+    0,
+    0
+   ]
+  ],
+  [
+   "Delete",
+   "sub",
+   [
+    200,
+    0,
+    0
+   ]
+  ]
+ ],
+ "weekCharacters": [
+  "",
+  "",
+  ""
+ ],
+ "weekBackground": "subst",
+ "weekBefore": "",
+ "storyName": "SUBSTITUTE",
+ "weekName": "Delete",
+ "startUnlocked": true,
+ "hiddenUntilUnlocked": false,
+ "hideStoryMode": true,
+ "hideFreeplay": false,
+ "difficulties": "Normal, Hard"
+}

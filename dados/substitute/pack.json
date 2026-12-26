@@ -1,0 +1,11 @@
+{
+ "name": "SUBSTITUTE",
+ "description": "2010. Four friends. One server that hates being empty.\nStory mode - Week 1",
+ "restart": false,
+ "runsGlobally": true,
+ "color": [
+  196,
+  20,
+  16
+ ]
+}

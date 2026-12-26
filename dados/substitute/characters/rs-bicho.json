@@ -1,0 +1,101 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "transforma",
+   "name": "transforma",
+   "fps": 19,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -531,
+    -302
+   ]
+  },
+  {
+   "anim": "ataca",
+   "name": "gr_ataca",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -491,
+    -262
+   ]
+  }
+ ],
+ "image": "characters/sub1,characters/sub1-2,characters/sub1-t,characters/sub1-a",
+ "scale": 2.064598693742613,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  40,
+  40
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

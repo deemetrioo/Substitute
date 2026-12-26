@@ -1,0 +1,123 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singLEFT-kaua",
+   "name": "KLEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singDOWN-kaua",
+   "name": "KDOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singUP-kaua",
+   "name": "KUP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  },
+  {
+   "anim": "singRIGHT-kaua",
+   "name": "KRIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -725,
+    -466
+   ]
+  }
+ ],
+ "image": "characters/sub2-preso,characters/sub2-preso-2",
+ "scale": 2.8389471608578516,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  0,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

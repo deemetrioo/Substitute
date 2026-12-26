@@ -1,0 +1,90 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "corre",
+   "fps": 24,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 24,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 24,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 24,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 24,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  },
+  {
+   "anim": "joga",
+   "name": "joga",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -883,
+    -496
+   ]
+  }
+ ],
+ "image": "characters/sub2-corre",
+ "scale": 3.2213942461957488,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  0,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

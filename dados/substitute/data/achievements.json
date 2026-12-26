@@ -1,0 +1,37 @@
+[
+ {
+  "save": "sub_met",
+  "name": "You Met: The Substitute",
+  "description": "Finish \"Reconnected\".",
+  "hidden": false,
+  "antialiasing": true
+ },
+ {
+  "save": "sub_breath",
+  "name": "Don't Breathe",
+  "description": "Finish \"Dont Leave\" without breathing once while it looks.",
+  "hidden": false,
+  "antialiasing": true
+ },
+ {
+  "save": "sub_week1",
+  "name": "Still Connected",
+  "description": "Finish Week 1's chase.",
+  "hidden": false,
+  "antialiasing": true
+ },
+ {
+  "save": "sub_admin",
+  "name": "ADMIN",
+  "description": "Finish any song with no misses.",
+  "hidden": false,
+  "antialiasing": true
+ },
+ {
+  "save": "sub_oof",
+  "name": "OOF",
+  "description": "Get disconnected.",
+  "hidden": false,
+  "antialiasing": true
+ }
+]

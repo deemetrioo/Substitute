@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="film_sujo.png">
+<SubTexture name="s0000" x="0" y="0" width="640" height="360"/>
+<SubTexture name="s0001" x="640" y="0" width="640" height="360"/>
+<SubTexture name="s0002" x="1280" y="0" width="640" height="360"/>
+<SubTexture name="s0003" x="0" y="360" width="640" height="360"/>
+<SubTexture name="s0004" x="640" y="360" width="640" height="360"/>
+<SubTexture name="s0005" x="1280" y="360" width="640" height="360"/>
+<SubTexture name="s0006" x="0" y="720" width="640" height="360"/>
+<SubTexture name="s0007" x="640" y="720" width="640" height="360"/>
+<SubTexture name="s0008" x="1280" y="720" width="640" height="360"/>
+</TextureAtlas>

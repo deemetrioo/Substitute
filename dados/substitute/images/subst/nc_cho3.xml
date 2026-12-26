@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="nc_cho3.png">
+<SubTexture name="cD_0011" x="0" y="0" width="480" height="356" frameX="-115" frameY="-376" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0000" x="482" y="0" width="480" height="356" frameX="-115" frameY="-376" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0002" x="964" y="0" width="479" height="356" frameX="-117" frameY="-376" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0003" x="2409" y="0" width="486" height="353" frameX="-113" frameY="-379" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0004" x="1445" y="0" width="480" height="356" frameX="-115" frameY="-376" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0006" x="1927" y="0" width="480" height="356" frameX="-112" frameY="-376" frameWidth="720" frameHeight="768"/>
+<SubTexture name="sD_0007" x="2897" y="0" width="486" height="353" frameX="-110" frameY="-379" frameWidth="720" frameHeight="768"/>
+</TextureAtlas>

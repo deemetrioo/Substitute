@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="film_grao.png">
+<SubTexture name="g0000" x="0" y="0" width="640" height="360"/>
+<SubTexture name="g0001" x="640" y="0" width="640" height="360"/>
+<SubTexture name="g0002" x="0" y="360" width="640" height="360"/>
+<SubTexture name="g0003" x="640" y="360" width="640" height="360"/>
+</TextureAtlas>

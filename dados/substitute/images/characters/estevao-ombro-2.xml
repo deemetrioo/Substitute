@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="estevao-ombro-2.png">
+<SubTexture name="idle0000" x="1010" y="711" width="618" height="231" frameX="-371" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0001" x="3096" y="240" width="618" height="232" frameX="-371" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0002" x="396" y="240" width="618" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0003" x="0" y="0" width="618" height="238" frameX="-371" frameY="-391" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0008" x="1652" y="0" width="616" height="236" frameX="-371" frameY="-394" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0009" x="0" y="477" width="618" height="232" frameX="-371" frameY="-397" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0010" x="1630" y="711" width="618" height="231" frameX="-371" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0011" x="620" y="477" width="617" height="232" frameX="-372" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0012" x="3298" y="0" width="616" height="235" frameX="-372" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0013" x="620" y="0" width="615" height="238" frameX="-373" frameY="-391" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0018" x="2270" y="0" width="614" height="236" frameX="-372" frameY="-394" frameWidth="988" frameHeight="630"/>
+<SubTexture name="idle0019" x="1239" y="477" width="617" height="232" frameX="-372" frameY="-397" frameWidth="988" frameHeight="630"/>
+<SubTexture name="LEFT0000" x="2250" y="711" width="617" height="231" frameX="-372" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="LEFT0001" x="1858" y="477" width="617" height="232" frameX="-372" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="DOWN0010" x="777" y="1177" width="348" height="200" frameX="-365" frameY="-430" frameWidth="988" frameHeight="630"/>
+<SubTexture name="DOWN0011" x="1127" y="1177" width="348" height="200" frameX="-365" frameY="-430" frameWidth="988" frameHeight="630"/>
+<SubTexture name="UP0000" x="393" y="1177" width="382" height="214" frameX="-369" frameY="-415" frameWidth="988" frameHeight="630"/>
+<SubTexture name="UP0001" x="3541" y="945" width="384" height="215" frameX="-369" frameY="-414" frameWidth="988" frameHeight="630"/>
+<SubTexture name="RIGHT0000" x="2378" y="945" width="380" height="217" frameX="-367" frameY="-413" frameWidth="988" frameHeight="630"/>
+<SubTexture name="RIGHT0001" x="2760" y="945" width="379" height="217" frameX="-368" frameY="-413" frameWidth="988" frameHeight="630"/>
+<SubTexture name="RIGHT0002" x="2869" y="711" width="660" height="231" frameX="-97" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missLEFT0000" x="2477" y="477" width="617" height="232" frameX="-372" frameY="-397" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missLEFT0001" x="3096" y="477" width="617" height="232" frameX="-372" frameY="-397" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missLEFT0002" x="0" y="711" width="388" height="232" frameX="-372" frameY="-397" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missLEFT0003" x="0" y="240" width="394" height="235" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missDOWN0007" x="3531" y="711" width="456" height="230" frameX="-316" frameY="-400" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missUP0000" x="1985" y="945" width="391" height="220" frameX="-369" frameY="-410" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missUP0001" x="0" y="1177" width="391" height="215" frameX="-369" frameY="-414" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missUP0002" x="3141" y="945" width="398" height="216" frameX="-369" frameY="-414" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missUP0003" x="1576" y="945" width="407" height="222" frameX="-369" frameY="-407" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missUP0004" x="1237" y="0" width="413" height="238" frameX="-371" frameY="-391" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missRIGHT0000" x="400" y="945" width="393" height="228" frameX="-367" frameY="-402" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missRIGHT0001" x="795" y="945" width="387" height="228" frameX="-371" frameY="-402" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missRIGHT0002" x="1184" y="945" width="390" height="228" frameX="-371" frameY="-402" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missRIGHT0003" x="0" y="945" width="398" height="230" frameX="-371" frameY="-400" frameWidth="988" frameHeight="630"/>
+<SubTexture name="missRIGHT0004" x="2886" y="0" width="410" height="236" frameX="-371" frameY="-394" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0000" x="390" y="711" width="618" height="232" frameX="-371" frameY="-398" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0001" x="1016" y="240" width="422" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0002" x="1440" y="240" width="403" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0003" x="1845" y="240" width="402" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0004" x="2249" y="240" width="420" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+<SubTexture name="dano0005" x="2671" y="240" width="423" height="234" frameX="-371" frameY="-395" frameWidth="988" frameHeight="630"/>
+</TextureAtlas>

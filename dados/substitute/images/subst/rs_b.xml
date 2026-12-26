@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rs_b.png">
+<SubTexture name="ecD_0000" x="0" y="956" width="798" height="476" frameX="-183" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecD_0001" x="800" y="956" width="792" height="476" frameX="-187" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecD_0002" x="1594" y="956" width="794" height="476" frameX="-186" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecD_0003" x="2390" y="956" width="795" height="476" frameX="-185" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecL_0000" x="1616" y="1910" width="822" height="474" frameX="-160" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecL_0001" x="834" y="2386" width="835" height="472" frameX="-145" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecL_0002" x="0" y="2386" width="832" height="473" frameX="-149" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecL_0003" x="2440" y="1910" width="830" height="474" frameX="-151" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecR_0000" x="1671" y="2386" width="823" height="472" frameX="-182" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecR_0001" x="1670" y="2861" width="836" height="468" frameX="-185" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecR_0002" x="835" y="2861" width="833" height="469" frameX="-184" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ecR_0003" x="2496" y="2386" width="831" height="470" frameX="-184" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0000" x="3158" y="0" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0001" x="0" y="478" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0002" x="808" y="478" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0003" x="1616" y="478" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0004" x="2424" y="478" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ei_0005" x="3232" y="478" width="806" height="476" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcD_0000" x="0" y="0" width="794" height="476" frameX="-186" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcD_0001" x="796" y="0" width="783" height="476" frameX="-193" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcD_0002" x="1581" y="0" width="786" height="476" frameX="-191" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcD_0003" x="2369" y="0" width="787" height="476" frameX="-190" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcL_0000" x="0" y="2861" width="833" height="469" frameX="-148" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcL_0001" x="850" y="3332" width="853" height="464" frameX="-123" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcL_0002" x="0" y="3332" width="848" height="465" frameX="-129" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcL_0003" x="2508" y="2861" width="845" height="466" frameX="-133" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcR_0000" x="1705" y="3332" width="834" height="464" frameX="-184" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="tcR_0003" x="2541" y="3332" width="847" height="460" frameX="-188" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0000" x="3187" y="956" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0001" x="0" y="1434" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0002" x="808" y="1434" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0003" x="1616" y="1434" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0004" x="2424" y="1434" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0005" x="3232" y="1434" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0006" x="0" y="1910" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="ti_0007" x="808" y="1910" width="806" height="474" frameX="-178" frameY="0" frameWidth="1088" frameHeight="612"/>
+</TextureAtlas>

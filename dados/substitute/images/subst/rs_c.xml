@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rs_c.png">
+<SubTexture name="fcD_0000" x="0" y="2456" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcD_0001" x="1090" y="2456" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcD_0002" x="2180" y="2456" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcD_0003" x="0" y="3070" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcL_0000" x="2180" y="1228" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcL_0001" x="0" y="1842" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcL_0002" x="1090" y="1842" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcL_0003" x="2180" y="1842" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcU_0000" x="1090" y="3070" width="1056" height="612" frameX="-32" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fcU_0001" x="2148" y="3070" width="1079" height="612" frameX="-9" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0000" x="0" y="0" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0001" x="1090" y="0" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0002" x="2180" y="0" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0003" x="0" y="614" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0004" x="1090" y="614" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0005" x="2180" y="614" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0006" x="0" y="1228" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+<SubTexture name="fi_0007" x="1090" y="1228" width="1088" height="612" frameX="0" frameY="0" frameWidth="1088" frameHeight="612"/>
+</TextureAtlas>

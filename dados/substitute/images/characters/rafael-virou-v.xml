@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rafael-virou-v.png">
+<SubTexture name="gr_vira0000" x="0" y="0" width="794" height="512" frameX="-103" frameY="-88" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0001" x="796" y="0" width="782" height="502" frameX="-108" frameY="-96" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0002" x="1580" y="0" width="750" height="475" frameX="-122" frameY="-120" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0003" x="2332" y="0" width="669" height="441" frameX="-178" frameY="-153" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0004" x="3003" y="0" width="606" height="401" frameX="-209" frameY="-181" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0005" x="0" y="514" width="572" height="364" frameX="-222" frameY="-210" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0006" x="574" y="514" width="538" height="327" frameX="-232" frameY="-242" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0007" x="1114" y="514" width="464" height="265" frameX="-241" frameY="-299" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0008" x="1580" y="514" width="423" height="237" frameX="-256" frameY="-324" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0009" x="2005" y="514" width="395" height="218" frameX="-259" frameY="-340" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0010" x="2402" y="514" width="384" height="213" frameX="-269" frameY="-345" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0011" x="3561" y="514" width="328" height="189" frameX="-276" frameY="-372" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0012" x="2788" y="514" width="385" height="212" frameX="-265" frameY="-345" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0013" x="0" y="880" width="328" height="189" frameX="-276" frameY="-372" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0014" x="3175" y="514" width="384" height="212" frameX="-263" frameY="-345" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0015" x="330" y="880" width="328" height="189" frameX="-276" frameY="-372" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0016" x="660" y="880" width="328" height="189" frameX="-276" frameY="-372" frameWidth="1086" frameHeight="698"/>
+<SubTexture name="gr_vira0017" x="990" y="880" width="328" height="189" frameX="-276" frameY="-372" frameWidth="1086" frameHeight="698"/>
+</TextureAtlas>

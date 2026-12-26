@@ -1,0 +1,18 @@
+[
+ {
+  "save": "language",
+  "name": "Language",
+  "description": "Language of the mod (menus stay in the engine language).",
+  "type": "string",
+  "options": [
+   "English",
+   "Português",
+   "Español",
+   "Français",
+   "Deutsch",
+   "Italiano",
+   "Русский"
+  ],
+  "value": "English"
+ }
+]

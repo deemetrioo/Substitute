@@ -1,0 +1,63 @@
+{
+ "songs": [
+  [
+   "Server Lobby",
+   "estevao",
+   [
+    60,
+    120,
+    60
+   ]
+  ],
+  [
+   "Normal Match",
+   "rafael",
+   [
+    196,
+    40,
+    28
+   ]
+  ],
+  [
+   "Reconnected",
+   "falso",
+   [
+    120,
+    20,
+    20
+   ]
+  ],
+  [
+   "Dont Leave",
+   "sub",
+   [
+    60,
+    60,
+    90
+   ]
+  ],
+  [
+   "Full Servers",
+   "sub",
+   [
+    200,
+    0,
+    0
+   ]
+  ]
+ ],
+ "weekCharacters": [
+  "",
+  "",
+  ""
+ ],
+ "weekBackground": "subst",
+ "weekBefore": "",
+ "storyName": "FRIENDLY SERVER",
+ "weekName": "Reconnected",
+ "startUnlocked": true,
+ "hiddenUntilUnlocked": false,
+ "hideStoryMode": true,
+ "hideFreeplay": false,
+ "difficulties": "Normal, Hard"
+}

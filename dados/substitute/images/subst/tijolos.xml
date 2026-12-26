@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<TextureAtlas imagePath="tijolos.png">
+<SubTexture name="entra0000" x="0" y="0" width="640" height="360"/>
+<SubTexture name="entra0001" x="640" y="0" width="640" height="360"/>
+<SubTexture name="entra0002" x="1280" y="0" width="640" height="360"/>
+<SubTexture name="entra0003" x="1920" y="0" width="640" height="360"/>
+<SubTexture name="entra0004" x="2560" y="0" width="640" height="360"/>
+<SubTexture name="entra0005" x="3200" y="0" width="640" height="360"/>
+<SubTexture name="entra0006" x="0" y="360" width="640" height="360"/>
+<SubTexture name="entra0007" x="640" y="360" width="640" height="360"/>
+<SubTexture name="entra0008" x="1280" y="360" width="640" height="360"/>
+<SubTexture name="entra0009" x="1920" y="360" width="640" height="360"/>
+<SubTexture name="entra0010" x="2560" y="360" width="640" height="360"/>
+<SubTexture name="entra0011" x="3200" y="360" width="640" height="360"/>
+<SubTexture name="entra0012" x="0" y="720" width="640" height="360"/>
+<SubTexture name="entra0013" x="640" y="720" width="640" height="360"/>
+<SubTexture name="entra0014" x="1280" y="720" width="640" height="360"/>
+<SubTexture name="entra0015" x="1920" y="720" width="640" height="360"/>
+<SubTexture name="entra0016" x="2560" y="720" width="640" height="360"/>
+<SubTexture name="entra0017" x="3200" y="720" width="640" height="360"/>
+<SubTexture name="entra0018" x="0" y="1080" width="640" height="360"/>
+<SubTexture name="entra0019" x="640" y="1080" width="640" height="360"/>
+<SubTexture name="entra0020" x="1280" y="1080" width="640" height="360"/>
+<SubTexture name="entra0021" x="1920" y="1080" width="640" height="360"/>
+<SubTexture name="sai0000" x="2560" y="1080" width="640" height="360"/>
+<SubTexture name="sai0001" x="3200" y="1080" width="640" height="360"/>
+<SubTexture name="sai0002" x="0" y="1440" width="640" height="360"/>
+<SubTexture name="sai0003" x="640" y="1440" width="640" height="360"/>
+<SubTexture name="sai0004" x="1280" y="1440" width="640" height="360"/>
+<SubTexture name="sai0005" x="1920" y="1440" width="640" height="360"/>
+<SubTexture name="sai0006" x="2560" y="1440" width="640" height="360"/>
+<SubTexture name="sai0007" x="3200" y="1440" width="640" height="360"/>
+<SubTexture name="sai0008" x="0" y="1800" width="640" height="360"/>
+<SubTexture name="sai0009" x="640" y="1800" width="640" height="360"/>
+<SubTexture name="sai0010" x="1280" y="1800" width="640" height="360"/>
+<SubTexture name="sai0011" x="1920" y="1800" width="640" height="360"/>
+<SubTexture name="sai0012" x="2560" y="1800" width="640" height="360"/>
+<SubTexture name="sai0013" x="3200" y="1800" width="640" height="360"/>
+<SubTexture name="sai0014" x="0" y="2160" width="640" height="360"/>
+<SubTexture name="sai0015" x="640" y="2160" width="640" height="360"/>
+<SubTexture name="sai0016" x="1280" y="2160" width="640" height="360"/>
+<SubTexture name="sai0017" x="1920" y="2160" width="640" height="360"/>
+<SubTexture name="sai0018" x="2560" y="2160" width="640" height="360"/>
+<SubTexture name="sai0019" x="3200" y="2160" width="640" height="360"/>
+</TextureAtlas>

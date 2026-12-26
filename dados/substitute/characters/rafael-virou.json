@@ -1,0 +1,156 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle0",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT0",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "idle-ruim",
+   "name": "idleR",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singLEFT-ruim",
+   "name": "LEFTR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singDOWN-ruim",
+   "name": "DOWNR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singUP-ruim",
+   "name": "UPR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "singRIGHT-ruim",
+   "name": "RIGHTR",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "quebra",
+   "name": "quebra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -278,
+    -309
+   ]
+  },
+  {
+   "anim": "vira",
+   "name": "gr_vira",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -370,
+    -281
+   ]
+  }
+ ],
+ "image": "characters/rafael-virou,characters/rafael-virou-v",
+ "scale": 2.0622939290993414,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  207,
+  90
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

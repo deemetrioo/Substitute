@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="chiado.png">
+<SubTexture name="chia0000" x="0" y="0" width="320" height="180"/>
+<SubTexture name="chia0001" x="323" y="0" width="320" height="180"/>
+<SubTexture name="chia0002" x="0" y="183" width="320" height="180"/>
+<SubTexture name="chia0003" x="323" y="183" width="320" height="180"/>
+</TextureAtlas>

@@ -1,0 +1,90 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  },
+  {
+   "anim": "cala",
+   "name": "cala",
+   "fps": 15,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -213,
+    -182
+   ]
+  }
+ ],
+ "image": "characters/kaua-esc",
+ "scale": 1.4926203513930987,
+ "sing_duration": 4.0,
+ "healthicon": "kaua",
+ "position": [
+  366,
+  337
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  0,
+  130,
+  120
+ ],
+ "vocals_file": ""
+}

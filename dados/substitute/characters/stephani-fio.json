@@ -1,0 +1,79 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 16,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -277,
+    -345
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -277,
+    -345
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -277,
+    -345
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -277,
+    -345
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -277,
+    -345
+   ]
+  }
+ ],
+ "image": "characters/stephani-fio",
+ "scale": 2.360213730611418,
+ "sing_duration": 4.0,
+ "healthicon": "stephani",
+ "position": [
+  1007,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  70,
+  150,
+  215
+ ],
+ "vocals_file": ""
+}

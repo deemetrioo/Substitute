@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<TextureAtlas imagePath="rua_castelo.png">
+<SubTexture name="rua0000" x="0" y="0" width="1280" height="720"/>
+<SubTexture name="rua0001" x="1280" y="0" width="1280" height="720"/>
+<SubTexture name="rua0002" x="2560" y="0" width="1280" height="720"/>
+<SubTexture name="rua0003" x="0" y="720" width="1280" height="720"/>
+<SubTexture name="rua0004" x="1280" y="720" width="1280" height="720"/>
+<SubTexture name="rua0005" x="2560" y="720" width="1280" height="720"/>
+<SubTexture name="rua0006" x="0" y="1440" width="1280" height="720"/>
+<SubTexture name="rua0007" x="1280" y="1440" width="1280" height="720"/>
+<SubTexture name="rua0008" x="2560" y="1440" width="1280" height="720"/>
+<SubTexture name="rua0009" x="0" y="2160" width="1280" height="720"/>
+<SubTexture name="rua0010" x="1280" y="2160" width="1280" height="720"/>
+<SubTexture name="rua0011" x="2560" y="2160" width="1280" height="720"/>
+</TextureAtlas>

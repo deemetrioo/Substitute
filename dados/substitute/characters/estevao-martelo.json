@@ -1,0 +1,156 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "missLEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "missDOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "missUP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "missRIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "dano",
+   "name": "dano",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -237,
+    -224
+   ]
+  },
+  {
+   "anim": "desvia",
+   "name": "desvia",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -215,
+    -162
+   ]
+  },
+  {
+   "anim": "martelo",
+   "name": "gr_martelo",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -66,
+    35
+   ]
+  }
+ ],
+ "image": "characters/estevao-martelo,characters/estevao-martelo-t,characters/estevao-martelo-m",
+ "scale": 1.733800242602936,
+ "sing_duration": 4.0,
+ "healthicon": "estevao",
+ "position": [
+  838,
+  340
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": true,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  215,
+  25,
+  35
+ ],
+ "vocals_file": ""
+}

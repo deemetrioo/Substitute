@@ -1,0 +1,101 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 20,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "hey",
+   "name": "hey",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  },
+  {
+   "anim": "constroi",
+   "name": "constroi",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -80,
+    -68
+   ]
+  }
+ ],
+ "image": "characters/stephani",
+ "scale": 1.25,
+ "sing_duration": 4.0,
+ "healthicon": "stephani",
+ "position": [
+  347,
+  520
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  70,
+  150,
+  215
+ ],
+ "vocals_file": ""
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="corrompidos.png">
+<SubTexture name="arrowLEFT0000" x="0" y="0" width="154" height="154"/>
+<SubTexture name="left press0000" x="157" y="0" width="154" height="154"/>
+<SubTexture name="left confirm0000" x="314" y="0" width="154" height="154"/>
+<SubTexture name="left confirm0001" x="471" y="0" width="154" height="154"/>
+<SubTexture name="left confirm0002" x="628" y="0" width="154" height="154"/>
+<SubTexture name="left confirm0003" x="785" y="0" width="154" height="154"/>
+<SubTexture name="purple0000" x="942" y="0" width="154" height="154"/>
+<SubTexture name="purple0001" x="1099" y="0" width="154" height="154"/>
+<SubTexture name="purple0002" x="1256" y="0" width="154" height="154"/>
+<SubTexture name="purple hold piece0000" x="0" y="629" width="74" height="52"/>
+<SubTexture name="pruple end hold0000" x="78" y="629" width="74" height="66"/>
+<SubTexture name="arrowDOWN0000" x="0" y="157" width="154" height="154"/>
+<SubTexture name="down press0000" x="157" y="157" width="154" height="154"/>
+<SubTexture name="down confirm0000" x="314" y="157" width="154" height="154"/>
+<SubTexture name="down confirm0001" x="471" y="157" width="154" height="154"/>
+<SubTexture name="down confirm0002" x="628" y="157" width="154" height="154"/>
+<SubTexture name="down confirm0003" x="785" y="157" width="154" height="154"/>
+<SubTexture name="blue0000" x="942" y="157" width="154" height="154"/>
+<SubTexture name="blue0001" x="1099" y="157" width="154" height="154"/>
+<SubTexture name="blue0002" x="1256" y="157" width="154" height="154"/>
+<SubTexture name="blue hold piece0000" x="156" y="629" width="74" height="52"/>
+<SubTexture name="blue hold end0000" x="234" y="629" width="74" height="66"/>
+<SubTexture name="arrowUP0000" x="0" y="314" width="154" height="154"/>
+<SubTexture name="up press0000" x="157" y="314" width="154" height="154"/>
+<SubTexture name="up confirm0000" x="314" y="314" width="154" height="154"/>
+<SubTexture name="up confirm0001" x="471" y="314" width="154" height="154"/>
+<SubTexture name="up confirm0002" x="628" y="314" width="154" height="154"/>
+<SubTexture name="up confirm0003" x="785" y="314" width="154" height="154"/>
+<SubTexture name="green0000" x="942" y="314" width="154" height="154"/>
+<SubTexture name="green0001" x="1099" y="314" width="154" height="154"/>
+<SubTexture name="green0002" x="1256" y="314" width="154" height="154"/>
+<SubTexture name="green hold piece0000" x="312" y="629" width="74" height="52"/>
+<SubTexture name="green hold end0000" x="390" y="629" width="74" height="66"/>
+<SubTexture name="arrowRIGHT0000" x="0" y="471" width="154" height="154"/>
+<SubTexture name="right press0000" x="157" y="471" width="154" height="154"/>
+<SubTexture name="right confirm0000" x="314" y="471" width="154" height="154"/>
+<SubTexture name="right confirm0001" x="471" y="471" width="154" height="154"/>
+<SubTexture name="right confirm0002" x="628" y="471" width="154" height="154"/>
+<SubTexture name="right confirm0003" x="785" y="471" width="154" height="154"/>
+<SubTexture name="red0000" x="942" y="471" width="154" height="154"/>
+<SubTexture name="red0001" x="1099" y="471" width="154" height="154"/>
+<SubTexture name="red0002" x="1256" y="471" width="154" height="154"/>
+<SubTexture name="red hold piece0000" x="468" y="629" width="74" height="52"/>
+<SubTexture name="red hold end0000" x="546" y="629" width="74" height="66"/>
+</TextureAtlas>

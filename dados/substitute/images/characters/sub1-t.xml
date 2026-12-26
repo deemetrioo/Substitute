@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sub1-t.png">
+<SubTexture name="transforma0000" x="1722" y="1755" width="455" height="244" frameX="-246" frameY="-308" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0001" x="2179" y="1755" width="452" height="236" frameX="-254" frameY="-316" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0002" x="2633" y="1755" width="447" height="225" frameX="-260" frameY="-328" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0003" x="3525" y="1755" width="443" height="217" frameX="-265" frameY="-338" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0004" x="0" y="2066" width="439" height="216" frameX="-268" frameY="-340" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0005" x="2212" y="2066" width="437" height="211" frameX="-269" frameY="-346" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0006" x="882" y="2066" width="442" height="214" frameX="-271" frameY="-344" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0007" x="2651" y="2066" width="437" height="209" frameX="-271" frameY="-348" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0008" x="1326" y="2066" width="443" height="214" frameX="-271" frameY="-344" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0009" x="441" y="2066" width="439" height="216" frameX="-271" frameY="-342" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0010" x="1771" y="2066" width="439" height="214" frameX="-271" frameY="-344" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0011" x="3082" y="1755" width="441" height="218" frameX="-271" frameY="-340" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0012" x="1230" y="1755" width="490" height="254" frameX="-244" frameY="-298" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0013" x="637" y="1755" width="591" height="280" frameX="-242" frameY="-271" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0014" x="0" y="1755" width="635" height="309" frameX="-242" frameY="-242" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0015" x="3354" y="1384" width="638" height="317" frameX="-247" frameY="-233" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0016" x="2710" y="1384" width="642" height="318" frameX="-245" frameY="-232" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0017" x="2063" y="1384" width="645" height="320" frameX="-243" frameY="-231" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0018" x="1411" y="1384" width="650" height="321" frameX="-243" frameY="-229" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0019" x="745" y="1384" width="664" height="328" frameX="-239" frameY="-222" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0020" x="0" y="1384" width="743" height="369" frameX="-228" frameY="-175" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0021" x="2350" y="961" width="774" height="403" frameX="-224" frameY="-144" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0022" x="0" y="961" width="781" height="421" frameX="-217" frameY="-128" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0023" x="3129" y="494" width="785" height="430" frameX="-213" frameY="-120" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0024" x="2341" y="494" width="786" height="431" frameX="-212" frameY="-120" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0025" x="1553" y="494" width="786" height="432" frameX="-212" frameY="-119" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0026" x="783" y="961" width="789" height="420" frameX="-208" frameY="-131" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0027" x="3126" y="961" width="794" height="394" frameX="-203" frameY="-160" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0028" x="1574" y="961" width="774" height="418" frameX="-190" frameY="-141" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0029" x="765" y="494" width="786" height="449" frameX="-179" frameY="-117" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0030" x="0" y="494" width="763" height="465" frameX="-183" frameY="-102" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0031" x="2975" y="0" width="753" height="479" frameX="-185" frameY="-88" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0032" x="2229" y="0" width="744" height="486" frameX="-186" frameY="-81" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0033" x="1486" y="0" width="741" height="489" frameX="-186" frameY="-77" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0034" x="744" y="0" width="740" height="490" frameX="-187" frameY="-76" frameWidth="998" frameHeight="567"/>
+<SubTexture name="transforma0035" x="0" y="0" width="742" height="492" frameX="-186" frameY="-75" frameWidth="998" frameHeight="567"/>
+</TextureAtlas>

@@ -1,0 +1,112 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 30,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "nervosa",
+   "name": "nervosa",
+   "fps": 12,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "levanta",
+   "name": "levanta",
+   "fps": 15,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -264,
+    -235
+   ]
+  },
+  {
+   "anim": "sai",
+   "name": "sai",
+   "fps": 15,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -248,
+    -99
+   ]
+  }
+ ],
+ "image": "characters/stephani-esc,characters/stephani-esc-2,characters/stephani-esc-t",
+ "scale": 1.7855343783596964,
+ "sing_duration": 4.0,
+ "healthicon": "stephani",
+ "position": [
+  1353,
+  364
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  70,
+  150,
+  215
+ ],
+ "vocals_file": ""
+}

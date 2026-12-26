@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mente_quebra.png">
+<SubTexture name="quebra0000" x="0" y="0" width="800" height="450"/>
+<SubTexture name="quebra0001" x="800" y="0" width="800" height="450"/>
+<SubTexture name="quebra0002" x="1600" y="0" width="800" height="450"/>
+<SubTexture name="quebra0003" x="2400" y="0" width="800" height="450"/>
+<SubTexture name="quebra0004" x="3200" y="0" width="800" height="450"/>
+<SubTexture name="quebra0005" x="0" y="450" width="800" height="450"/>
+<SubTexture name="quebra0006" x="800" y="450" width="800" height="450"/>
+<SubTexture name="quebra0007" x="1600" y="450" width="800" height="450"/>
+<SubTexture name="quebra0008" x="2400" y="450" width="800" height="450"/>
+<SubTexture name="quebra0009" x="3200" y="450" width="800" height="450"/>
+<SubTexture name="quebra0010" x="0" y="900" width="800" height="450"/>
+<SubTexture name="quebra0011" x="800" y="900" width="800" height="450"/>
+<SubTexture name="quebra0012" x="1600" y="900" width="800" height="450"/>
+<SubTexture name="quebra0013" x="2400" y="900" width="800" height="450"/>
+<SubTexture name="quebra0014" x="3200" y="900" width="800" height="450"/>
+<SubTexture name="quebra0015" x="0" y="1350" width="800" height="450"/>
+<SubTexture name="quebra0016" x="800" y="1350" width="800" height="450"/>
+<SubTexture name="quebra0017" x="1600" y="1350" width="800" height="450"/>
+<SubTexture name="quebra0018" x="2400" y="1350" width="800" height="450"/>
+<SubTexture name="quebra0019" x="3200" y="1350" width="800" height="450"/>
+<SubTexture name="quebra0020" x="0" y="1800" width="800" height="450"/>
+<SubTexture name="quebra0021" x="800" y="1800" width="800" height="450"/>
+<SubTexture name="quebra0022" x="1600" y="1800" width="800" height="450"/>
+<SubTexture name="quebra0023" x="2400" y="1800" width="800" height="450"/>
+<SubTexture name="quebra0024" x="3200" y="1800" width="800" height="450"/>
+</TextureAtlas>

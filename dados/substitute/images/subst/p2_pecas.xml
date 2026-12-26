@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="p2_pecas.png">
+<SubTexture name="p01_0000" x="0" y="0" width="386" height="217"/>
+<SubTexture name="p02_0000" x="388" y="0" width="261" height="148"/>
+<SubTexture name="p03_0000" x="651" y="0" width="417" height="366"/>
+<SubTexture name="p04_0000" x="1070" y="0" width="122" height="264"/>
+<SubTexture name="p05_0000" x="1194" y="0" width="107" height="262"/>
+<SubTexture name="p06_0000" x="1303" y="0" width="435" height="407"/>
+<SubTexture name="p07_0000" x="1740" y="0" width="244" height="71"/>
+<SubTexture name="p08_0000" x="0" y="409" width="95" height="41"/>
+<SubTexture name="p09_0000" x="97" y="409" width="454" height="358"/>
+<SubTexture name="p10_0000" x="553" y="409" width="288" height="466"/>
+<SubTexture name="p11_0000" x="843" y="409" width="452" height="335"/>
+<SubTexture name="p12_0000" x="1297" y="409" width="4" height="4"/>
+<SubTexture name="p13_0000" x="1303" y="409" width="403" height="290"/>
+<SubTexture name="p14_0000" x="0" y="877" width="746" height="426"/>
+<SubTexture name="p15_0000" x="748" y="877" width="428" height="435"/>
+<SubTexture name="p16_0000" x="1178" y="877" width="210" height="338"/>
+<SubTexture name="p17_0000" x="1390" y="877" width="243" height="309"/>
+<SubTexture name="p18_0000" x="0" y="1314" width="365" height="510"/>
+<SubTexture name="p19_0000" x="367" y="1314" width="165" height="510"/>
+<SubTexture name="p20_0000" x="534" y="1314" width="365" height="381"/>
+<SubTexture name="p21_0000" x="901" y="1314" width="526" height="323"/>
+<SubTexture name="p22_0000" x="1429" y="1314" width="452" height="360"/>
+<SubTexture name="p23_0000" x="0" y="1826" width="464" height="177"/>
+<SubTexture name="p24_0000" x="466" y="1826" width="816" height="296"/>
+<SubTexture name="p25_0000" x="0" y="2124" width="733" height="244"/>
+<SubTexture name="p26_0000" x="735" y="2124" width="437" height="364"/>
+<SubTexture name="p27_0000" x="1174" y="2124" width="294" height="337"/>
+<SubTexture name="p28_0000" x="1470" y="2124" width="30" height="37"/>
+</TextureAtlas>

@@ -1,0 +1,134 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 16,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "cantaL",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "cantaD",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "cantaU",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "cantaR",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "erra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "erra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "erra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "erra",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  },
+  {
+   "anim": "novo",
+   "name": "novo",
+   "fps": 11,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    72,
+    48
+   ]
+  }
+ ],
+ "image": "characters/p2_ele",
+ "scale": 0.6666666666666666,
+ "sing_duration": 5.0,
+ "healthicon": "estevao",
+ "position": [
+  0,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  90,
+  140,
+  220
+ ],
+ "vocals_file": ""
+}

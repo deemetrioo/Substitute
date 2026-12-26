@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="stephani-esc-2.png">
+<SubTexture name="DOWN0001" x="1744" y="408" width="435" height="397" frameX="-224" frameY="-202" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0002" x="3057" y="408" width="413" height="386" frameX="-235" frameY="-214" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0003" x="2054" y="812" width="405" height="376" frameX="-235" frameY="-223" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0004" x="2461" y="812" width="423" height="372" frameX="-235" frameY="-228" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0005" x="2886" y="812" width="425" height="372" frameX="-232" frameY="-227" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0006" x="1638" y="812" width="414" height="377" frameX="-232" frameY="-223" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0007" x="1229" y="812" width="407" height="381" frameX="-232" frameY="-218" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0008" x="821" y="812" width="406" height="384" frameX="-231" frameY="-216" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0009" x="0" y="812" width="408" height="385" frameX="-232" frameY="-214" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0010" x="3472" y="408" width="410" height="386" frameX="-231" frameY="-213" frameWidth="671" frameHeight="599"/>
+<SubTexture name="DOWN0011" x="410" y="812" width="409" height="385" frameX="-232" frameY="-214" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0003" x="435" y="408" width="426" height="400" frameX="-195" frameY="-199" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0004" x="2181" y="408" width="434" height="396" frameX="-191" frameY="-204" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0005" x="2617" y="408" width="438" height="395" frameX="-190" frameY="-204" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0006" x="1303" y="408" width="439" height="398" frameX="-191" frameY="-202" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0007" x="863" y="408" width="438" height="400" frameX="-193" frameY="-200" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0008" x="3483" y="0" width="435" height="402" frameX="-195" frameY="-197" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0009" x="2612" y="0" width="434" height="403" frameX="-196" frameY="-197" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0010" x="3048" y="0" width="433" height="403" frameX="-197" frameY="-197" frameWidth="671" frameHeight="599"/>
+<SubTexture name="UP0011" x="0" y="408" width="433" height="402" frameX="-196" frameY="-197" frameWidth="671" frameHeight="599"/>
+<SubTexture name="RIGHT0002" x="463" y="0" width="414" height="405" frameX="-197" frameY="-195" frameWidth="671" frameHeight="599"/>
+<SubTexture name="RIGHT0003" x="879" y="0" width="412" height="405" frameX="-193" frameY="-195" frameWidth="671" frameHeight="599"/>
+<SubTexture name="RIGHT0004" x="1293" y="0" width="413" height="405" frameX="-188" frameY="-194" frameWidth="671" frameHeight="599"/>
+<SubTexture name="nervosa0013" x="0" y="0" width="461" height="406" frameX="-205" frameY="-193" frameWidth="671" frameHeight="599"/>
+<SubTexture name="levanta0002" x="1708" y="0" width="451" height="405" frameX="-193" frameY="-195" frameWidth="671" frameHeight="599"/>
+<SubTexture name="levanta0018" x="2161" y="0" width="449" height="404" frameX="-221" frameY="-195" frameWidth="671" frameHeight="599"/>
+</TextureAtlas>

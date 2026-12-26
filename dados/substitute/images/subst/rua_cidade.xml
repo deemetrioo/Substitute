@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<TextureAtlas imagePath="rua_cidade.png">
+<SubTexture name="rua0000" x="0" y="0" width="960" height="540"/>
+<SubTexture name="rua0001" x="960" y="0" width="960" height="540"/>
+<SubTexture name="rua0002" x="1920" y="0" width="960" height="540"/>
+<SubTexture name="rua0003" x="2880" y="0" width="960" height="540"/>
+<SubTexture name="rua0004" x="0" y="540" width="960" height="540"/>
+<SubTexture name="rua0005" x="960" y="540" width="960" height="540"/>
+<SubTexture name="rua0006" x="1920" y="540" width="960" height="540"/>
+<SubTexture name="rua0007" x="2880" y="540" width="960" height="540"/>
+<SubTexture name="rua0008" x="0" y="1080" width="960" height="540"/>
+<SubTexture name="rua0009" x="960" y="1080" width="960" height="540"/>
+<SubTexture name="rua0010" x="1920" y="1080" width="960" height="540"/>
+<SubTexture name="rua0011" x="2880" y="1080" width="960" height="540"/>
+</TextureAtlas>

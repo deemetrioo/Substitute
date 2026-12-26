@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sub3-ombro-2.png">
+<SubTexture name="idle0004" x="703" y="863" width="700" height="427" frameX="-64" frameY="-3" frameWidth="764" frameHeight="430"/>
+<SubTexture name="idle0005" x="1432" y="432" width="698" height="428" frameX="-66" frameY="-2" frameWidth="764" frameHeight="430"/>
+<SubTexture name="idle0014" x="2235" y="1722" width="701" height="420" frameX="-63" frameY="-10" frameWidth="764" frameHeight="430"/>
+<SubTexture name="idle0016" x="0" y="1722" width="701" height="423" frameX="-63" frameY="-7" frameWidth="764" frameHeight="430"/>
+<SubTexture name="idle0017" x="0" y="432" width="702" height="429" frameX="-62" frameY="-1" frameWidth="764" frameHeight="430"/>
+<SubTexture name="LEFT0001" x="657" y="1293" width="715" height="426" frameX="-49" frameY="-4" frameWidth="764" frameHeight="430"/>
+<SubTexture name="LEFT0002" x="2132" y="432" width="704" height="428" frameX="-60" frameY="-2" frameWidth="764" frameHeight="430"/>
+<SubTexture name="LEFT0004" x="704" y="432" width="726" height="429" frameX="-38" frameY="-1" frameWidth="764" frameHeight="430"/>
+<SubTexture name="LEFT0009" x="2838" y="432" width="700" height="428" frameX="-64" frameY="-2" frameWidth="764" frameHeight="430"/>
+<SubTexture name="LEFT0011" x="0" y="863" width="701" height="428" frameX="-63" frameY="-1" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0002" x="1374" y="1293" width="764" height="425" frameX="0" frameY="-4" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0003" x="1469" y="1722" width="764" height="421" frameX="0" frameY="-9" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0004" x="2938" y="1722" width="764" height="419" frameX="0" frameY="-10" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0005" x="703" y="1722" width="764" height="422" frameX="0" frameY="-8" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0006" x="2140" y="1293" width="764" height="425" frameX="0" frameY="-5" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0008" x="1405" y="863" width="764" height="427" frameX="0" frameY="-3" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0009" x="2171" y="863" width="764" height="427" frameX="0" frameY="-3" frameWidth="764" frameHeight="430"/>
+<SubTexture name="DOWN0011" x="2937" y="863" width="764" height="427" frameX="0" frameY="-3" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0001" x="660" y="2147" width="667" height="415" frameX="-97" frameY="-15" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0002" x="2649" y="2147" width="654" height="410" frameX="-110" frameY="-20" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0003" x="2906" y="1293" width="656" height="425" frameX="-108" frameY="-4" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0006" x="0" y="1293" width="655" height="427" frameX="-109" frameY="-3" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0007" x="0" y="2147" width="658" height="419" frameX="-106" frameY="-11" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0008" x="1329" y="2147" width="659" height="413" frameX="-105" frameY="-16" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0009" x="766" y="2568" width="658" height="409" frameX="-106" frameY="-21" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0010" x="1990" y="2147" width="657" height="413" frameX="-107" frameY="-16" frameWidth="764" frameHeight="430"/>
+<SubTexture name="UP0011" x="3305" y="2147" width="658" height="410" frameX="-106" frameY="-20" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0001" x="1426" y="2568" width="764" height="401" frameX="0" frameY="-28" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0002" x="2958" y="2568" width="764" height="392" frameX="0" frameY="-37" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0003" x="2192" y="2568" width="764" height="400" frameX="0" frameY="-30" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0004" x="0" y="2568" width="764" height="410" frameX="0" frameY="-19" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0010" x="0" y="0" width="764" height="430" frameX="0" frameY="0" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0011" x="766" y="0" width="764" height="430" frameX="0" frameY="0" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0012" x="1532" y="0" width="764" height="430" frameX="0" frameY="0" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0013" x="2298" y="0" width="764" height="430" frameX="0" frameY="0" frameWidth="764" frameHeight="430"/>
+<SubTexture name="berra0014" x="3064" y="0" width="764" height="430" frameX="0" frameY="0" frameWidth="764" frameHeight="430"/>
+</TextureAtlas>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="nc_cho_v2.png">
+<SubTexture name="seis_0000" x="3512" y="413" width="425" height="400" frameX="-142" frameY="-331" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0001" x="427" y="821" width="425" height="399" frameX="-150" frameY="-329" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0002" x="1812" y="413" width="422" height="401" frameX="-158" frameY="-325" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0003" x="2198" y="0" width="418" height="406" frameX="-166" frameY="-320" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0009" x="2618" y="0" width="418" height="406" frameX="-166" frameY="-320" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0010" x="2236" y="413" width="422" height="401" frameX="-158" frameY="-325" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0011" x="854" y="821" width="425" height="399" frameX="-150" frameY="-329" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0012" x="0" y="821" width="425" height="400" frameX="-142" frameY="-331" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0013" x="2660" y="413" width="424" height="401" frameX="-136" frameY="-330" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0014" x="3038" y="0" width="425" height="406" frameX="-132" frameY="-325" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0015" x="0" y="0" width="427" height="411" frameX="-128" frameY="-320" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0021" x="429" y="0" width="426" height="411" frameX="-128" frameY="-320" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0022" x="3465" y="0" width="425" height="406" frameX="-132" frameY="-325" frameWidth="720" frameHeight="768"/>
+<SubTexture name="seis_0023" x="3086" y="413" width="424" height="401" frameX="-136" frameY="-330" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0000" x="1732" y="821" width="474" height="396" frameX="-131" frameY="-312" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0001" x="497" y="1223" width="476" height="364" frameX="-112" frameY="-332" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0002" x="975" y="1223" width="492" height="362" frameX="-95" frameY="-348" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0003" x="0" y="1223" width="495" height="366" frameX="-92" frameY="-350" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0004" x="3099" y="821" width="489" height="373" frameX="-98" frameY="-349" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0005" x="1945" y="1223" width="484" height="357" frameX="-107" frameY="-351" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0006" x="2907" y="1223" width="478" height="344" frameX="-116" frameY="-352" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0007" x="2431" y="1223" width="474" height="356" frameX="-122" frameY="-354" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0008" x="1469" y="1223" width="474" height="362" frameX="-122" frameY="-354" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vD_0009" x="3590" y="821" width="475" height="371" frameX="-117" frameY="-351" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vL_0001" x="448" y="413" width="465" height="405" frameX="-99" frameY="-291" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vL_0005" x="0" y="413" width="446" height="406" frameX="-90" frameY="-302" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vL_0006" x="2653" y="821" width="444" height="388" frameX="-93" frameY="-308" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vL_0007" x="1281" y="821" width="449" height="399" frameX="-95" frameY="-311" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vL_0008" x="915" y="413" width="449" height="405" frameX="-95" frameY="-311" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vR_0001" x="857" y="0" width="450" height="411" frameX="-197" frameY="-285" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vR_0005" x="1309" y="0" width="441" height="411" frameX="-211" frameY="-297" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vR_0006" x="2208" y="821" width="443" height="394" frameX="-208" frameY="-302" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vR_0007" x="1366" y="413" width="444" height="404" frameX="-206" frameY="-306" frameWidth="720" frameHeight="768"/>
+<SubTexture name="vR_0008" x="1752" y="0" width="444" height="410" frameX="-206" frameY="-306" frameWidth="720" frameHeight="768"/>
+</TextureAtlas>

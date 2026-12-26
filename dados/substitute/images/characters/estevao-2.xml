@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="estevao-2.png">
+<SubTexture name="missDOWN0002" x="743" y="0" width="397" height="232" frameX="-130" frameY="-293" frameWidth="720" frameHeight="552"/>
+<SubTexture name="missDOWN0003" x="1142" y="0" width="398" height="226" frameX="-120" frameY="-299" frameWidth="720" frameHeight="552"/>
+<SubTexture name="missDOWN0004" x="365" y="0" width="376" height="236" frameX="-123" frameY="-289" frameWidth="720" frameHeight="552"/>
+<SubTexture name="missDOWN0005" x="0" y="0" width="363" height="255" frameX="-132" frameY="-270" frameWidth="720" frameHeight="552"/>
+</TextureAtlas>

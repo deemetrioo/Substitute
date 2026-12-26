@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rp_ela.png">
+<SubTexture name="idle_0000" x="279" y="956" width="273" height="467" frameX="-170" frameY="-52" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0001" x="1364" y="482" width="265" height="469" frameX="-174" frameY="-49" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0002" x="1631" y="482" width="265" height="469" frameX="-174" frameY="-48" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0003" x="1898" y="482" width="269" height="468" frameX="-174" frameY="-48" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0004" x="1086" y="956" width="275" height="465" frameX="-173" frameY="-50" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0005" x="1928" y="956" width="278" height="463" frameX="-173" frameY="-53" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0006" x="0" y="1426" width="281" height="463" frameX="-170" frameY="-54" frameWidth="540" frameHeight="549"/>
+<SubTexture name="idle_0007" x="1645" y="956" width="281" height="464" frameX="-167" frameY="-54" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cL_0000" x="788" y="0" width="264" height="477" frameX="-117" frameY="-34" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cL_0001" x="0" y="0" width="261" height="480" frameX="-93" frameY="-30" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cL_0002" x="263" y="0" width="260" height="478" frameX="-105" frameY="-32" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cL_0003" x="525" y="0" width="261" height="478" frameX="-108" frameY="-32" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cD_0000" x="1054" y="0" width="247" height="473" frameX="-155" frameY="-49" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cD_0001" x="554" y="956" width="249" height="467" frameX="-132" frameY="-57" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cD_0002" x="1114" y="482" width="248" height="470" frameX="-141" frameY="-53" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cD_0003" x="866" y="482" width="246" height="471" frameX="-145" frameY="-52" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cU_0000" x="1697" y="1426" width="316" height="448" frameX="-139" frameY="-57" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cU_0001" x="1541" y="1891" width="309" height="437" frameX="-148" frameY="-64" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cU_0002" x="914" y="1891" width="314" height="442" frameX="-143" frameY="-61" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cU_0003" x="597" y="1891" width="315" height="443" frameX="-142" frameY="-60" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cR_0000" x="1114" y="1426" width="295" height="452" frameX="-193" frameY="-63" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cR_0001" x="1230" y="1891" width="309" height="441" frameX="-190" frameY="-73" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cR_0002" x="291" y="1891" width="304" height="447" frameX="-191" frameY="-68" frameWidth="540" frameHeight="549"/>
+<SubTexture name="cR_0003" x="2015" y="1426" width="302" height="448" frameX="-191" frameY="-67" frameWidth="540" frameHeight="549"/>
+<SubTexture name="erra_0000" x="0" y="956" width="277" height="468" frameX="-161" frameY="-51" frameWidth="540" frameHeight="549"/>
+<SubTexture name="erra_0001" x="1363" y="956" width="280" height="465" frameX="-154" frameY="-55" frameWidth="540" frameHeight="549"/>
+<SubTexture name="erra_0002" x="805" y="956" width="279" height="466" frameX="-156" frameY="-54" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0000" x="1303" y="0" width="290" height="472" frameX="-150" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0001" x="1595" y="0" width="286" height="472" frameX="-154" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0002" x="1883" y="0" width="283" height="472" frameX="-157" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0003" x="0" y="482" width="285" height="472" frameX="-155" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0004" x="287" y="482" width="285" height="472" frameX="-155" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="aperta_0005" x="574" y="482" width="290" height="472" frameX="-150" frameY="-43" frameWidth="540" frameHeight="549"/>
+<SubTexture name="medo_0000" x="283" y="1426" width="281" height="462" frameX="-171" frameY="-56" frameWidth="540" frameHeight="549"/>
+<SubTexture name="medo_0001" x="566" y="1426" width="270" height="457" frameX="-179" frameY="-61" frameWidth="540" frameHeight="549"/>
+<SubTexture name="medo_0002" x="0" y="1891" width="289" height="448" frameX="-177" frameY="-70" frameWidth="540" frameHeight="549"/>
+<SubTexture name="medo_0003" x="838" y="1426" width="274" height="456" frameX="-179" frameY="-62" frameWidth="540" frameHeight="549"/>
+<SubTexture name="medo_0004" x="1411" y="1426" width="284" height="450" frameX="-178" frameY="-68" frameWidth="540" frameHeight="549"/>
+</TextureAtlas>

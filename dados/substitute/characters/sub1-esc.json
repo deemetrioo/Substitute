@@ -1,0 +1,90 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "idle",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "LEFT",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "DOWN",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "UP",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "RIGHT",
+   "fps": 24,
+   "loop": false,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  },
+  {
+   "anim": "olha",
+   "name": "olha",
+   "fps": 14,
+   "loop": true,
+   "indices": [],
+   "offsets": [
+    -468,
+    -272
+   ]
+  }
+ ],
+ "image": "characters/sub1-esc,characters/sub1-esc-2",
+ "scale": 1.98110085113968,
+ "sing_duration": 4.0,
+ "healthicon": "sub",
+ "position": [
+  101,
+  0
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "flip_x": false,
+ "no_antialiasing": false,
+ "healthbar_colors": [
+  200,
+  0,
+  0
+ ],
+ "vocals_file": ""
+}

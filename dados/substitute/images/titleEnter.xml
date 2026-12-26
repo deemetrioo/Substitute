@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="titleEnter.png">
+<SubTexture name="ENTER IDLE0000" x="0" y="0" width="336" height="70"/>
+<SubTexture name="ENTER PRESSED0000" x="339" y="0" width="336" height="70"/>
+<SubTexture name="ENTER PRESSED0001" x="678" y="0" width="336" height="70"/>
+<SubTexture name="ENTER FREEZE0000" x="1017" y="0" width="336" height="70"/>
+</TextureAtlas>

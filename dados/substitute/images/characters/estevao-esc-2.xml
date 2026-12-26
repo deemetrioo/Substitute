@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="estevao-esc-2.png">
+<SubTexture name="LEFT0001" x="0" y="0" width="417" height="449" frameX="-247" frameY="-188" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0001" x="3058" y="0" width="413" height="443" frameX="-235" frameY="-194" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0002" x="1618" y="895" width="413" height="427" frameX="-235" frameY="-210" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0003" x="413" y="1334" width="410" height="411" frameX="-235" frameY="-226" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0004" x="1240" y="1334" width="411" height="404" frameX="-235" frameY="-233" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0005" x="1653" y="1334" width="411" height="404" frameX="-235" frameY="-233" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0006" x="825" y="1334" width="413" height="409" frameX="-235" frameY="-228" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0007" x="0" y="1334" width="411" height="416" frameX="-235" frameY="-221" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0008" x="3272" y="895" width="411" height="420" frameX="-235" frameY="-217" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0009" x="2859" y="895" width="411" height="423" frameX="-235" frameY="-214" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0010" x="2033" y="895" width="411" height="424" frameX="-235" frameY="-213" frameWidth="718" frameHeight="637"/>
+<SubTexture name="DOWN0011" x="2446" y="895" width="411" height="424" frameX="-235" frameY="-213" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0002" x="1281" y="0" width="427" height="447" frameX="-234" frameY="-191" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0003" x="842" y="451" width="448" height="441" frameX="-234" frameY="-196" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0004" x="2160" y="0" width="454" height="445" frameX="-234" frameY="-192" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0005" x="1710" y="0" width="448" height="446" frameX="-234" frameY="-191" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0006" x="2616" y="0" width="440" height="445" frameX="-235" frameY="-192" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0007" x="3473" y="0" width="427" height="443" frameX="-235" frameY="-194" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0008" x="1292" y="451" width="421" height="441" frameX="-235" frameY="-196" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0009" x="0" y="451" width="419" height="442" frameX="-235" frameY="-195" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0010" x="421" y="451" width="419" height="442" frameX="-235" frameY="-195" frameWidth="718" frameHeight="637"/>
+<SubTexture name="UP0011" x="1715" y="451" width="422" height="441" frameX="-235" frameY="-196" frameWidth="718" frameHeight="637"/>
+<SubTexture name="susto0002" x="419" y="0" width="429" height="448" frameX="-229" frameY="-189" frameWidth="718" frameHeight="637"/>
+<SubTexture name="susto0003" x="850" y="0" width="429" height="448" frameX="-229" frameY="-189" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0000" x="2940" y="451" width="397" height="439" frameX="-248" frameY="-199" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0001" x="404" y="895" width="403" height="436" frameX="-249" frameY="-202" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0002" x="1211" y="895" width="405" height="434" frameX="-249" frameY="-203" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0003" x="809" y="895" width="400" height="436" frameX="-249" frameY="-201" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0004" x="0" y="895" width="402" height="437" frameX="-248" frameY="-200" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0005" x="2539" y="451" width="399" height="440" frameX="-248" frameY="-197" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0006" x="2139" y="451" width="398" height="441" frameX="-248" frameY="-196" frameWidth="718" frameHeight="637"/>
+<SubTexture name="segura0007" x="3339" y="451" width="402" height="439" frameX="-248" frameY="-199" frameWidth="718" frameHeight="637"/>
+</TextureAtlas>
