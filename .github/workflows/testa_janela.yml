@@ -12,7 +12,7 @@ jobs:
       matrix:
         include:
           - {n: normal, song: 'Normal Match', dif: 0, espera: 45, fotos: 34}
-          - {n: player2, song: 'Player 2', dif: 1, espera: 30, fotos: 70}
+          - {n: player2, song: 'Player 2', dif: 1, espera: 12, fotos: 90}
     steps:
       - uses: actions/checkout@v4
         with:
