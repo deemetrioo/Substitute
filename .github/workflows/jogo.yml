@@ -20,9 +20,9 @@ jobs:
         include:
           - {nome: Windows, os: windows-2022, alvo: windows}
           - {nome: Linux, os: ubuntu-22.04, alvo: linux}
-          - {nome: Mac, os: macos-14, alvo: mac}
+          - {nome: Mac, os: macos-15, alvo: mac}
           - {nome: Android, os: ubuntu-24.04, alvo: android}
-          - {nome: iOS, os: macos-14, alvo: ios}
+          - {nome: iOS, os: macos-15, alvo: ios}
     defaults:
       run:
         shell: bash
