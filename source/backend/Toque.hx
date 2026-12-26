@@ -70,7 +70,7 @@ class Toque extends Sprite
 			if(p == null || PlayState.SONG == null) return '';
 			var m:String = Paths.formatToSongPath(PlayState.SONG.song);
 			if(m == 'server-lobby') return 'praca';
-			if(p.inCutscene || p.endingSong || !p.startedCountdown) return 'toca';
+			if(p.inCutscene || p.endingSong || !(@:privateAccess p.startedCountdown)) return 'toca';
 			return SEMANA.contains(m) ? 'jogoE' : 'jogo';
 		}
 		if(FlxG.state is TitleState || FlxG.state is FlashingState) return 'toca';
