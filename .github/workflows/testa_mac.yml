@@ -1,0 +1,36 @@
+name: testa_mac
+on:
+  workflow_dispatch:
+    inputs:
+      publica:
+        description: 'troca o arquivo do Mac no release (sim/nao)'
+        default: 'nao'
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: macos-15-intel
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixa e atualiza os dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0 -p '*Mac.zip'; ditto -x -k SUBSTITUTE-Mac.zip . ; rm SUBSTITUTE-Mac.zip
+          D=$(find SUBSTITUTE.app -type d -path '*dados/substitute' | head -1); echo "dados: $D"; rm -rf "$D"; cp -R dados/substitute "$D"
+          codesign --force --deep -s - SUBSTITUTE.app
+          mkdir -p teste telas; cp -R SUBSTITUTE.app teste/; cp .github/zz_auto.lua "teste/$D/scripts/"; codesign --force --deep -s - teste/SUBSTITUTE.app
+      - name: Joga
+        run: bash .github/testa_mac.sh
+      - name: Guarda
+        if: always()
+        run: |
+          cd telas && git init -q -b jan_mac && git add -A && git -c user.name=teste -c user.email=teste@users.noreply.github.com commit -qm telas
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" jan_mac
+      - name: Publica
+        if: inputs.publica == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ditto -c -k --keepParent SUBSTITUTE.app SUBSTITUTE-Mac.zip; gh release upload v1.0.0 SUBSTITUTE-Mac.zip --clobber
