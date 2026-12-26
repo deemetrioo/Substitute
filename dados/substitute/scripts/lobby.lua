@@ -83,11 +83,12 @@ local function tjPoe(an) if luaSpriteExists('tj') then removeLuaSprite('tj',true
 function transicao(cor,meio) saindo=true; tjAc=meio; tjPoe('entra'); playSound('subst_vento',.8); for i=1,4 do runTimer('tj_toc'..i,.26+i*.14) end; runTimer('tj_meio',1.0) end
 local function comeca(m,story) alvoM=m; alvoS=story; playSound('confirmMenu',.9); transicao(story and 'sangue' or 'songs',function() alvoSai=true; runTimer('vai',.10) end) end
 local LG={'English','Português','Español','Français','Deutsch','Italiano','Русский'}
+function salvaLg(v) runHaxeCode('if(FlxG.save.data.modSettings==null) FlxG.save.data.modSettings=new haxe.ds.StringMap(); var m=FlxG.save.data.modSettings.get(md); if(m==null){m=new haxe.ds.StringMap(); FlxG.save.data.modSettings.set(md,m);} m.set("language",v); FlxG.save.flush();',{md=modFolder,v=v}) end
 function monta()
   local q=ID[cur]; limpa(); 
   if q=='ach' then for i,b in ipairs(BAD) do local ok=isAchievementUnlocked(b[1]); local x=322+(i-1)*130; makeLuaSprite('g'..i,'achievements/'..b[1],x,300); scaleObject('g'..i,.76,.76); setObjectCamera('g'..i,'other'); addLuaSprite('g'..i,true); if not ok then setProperty('g'..i..'.color',getColorFromHex('1C1C24')) end; tex('j'..i,ok and b[2] or '???',x-6,424,15,126,'center',ok and 'FFE27A' or '70768A') end
   else item(1,t('opt')[1],290,function() saindo=true; runHaxeCode([[ import options.OptionsState; import backend.MusicBeatState; OptionsState.onPlayState=true; MusicBeatState.switchState(new OptionsState()); ]]) end,34)
-    local lg=getModSetting('language') or 'English'; local kk=false; for _,v in ipairs(LG) do if v==lg then kk=true end end; if not kk then lg='English' end; item(2,t('opt')[2]..':  <  '..lg..'  >',364,function() local k=1; for i,v in ipairs(LG) do if v==lg then k=i end end; runHaxeCode('if(FlxG.save.data.modSettings==null) FlxG.save.data.modSettings=new haxe.ds.StringMap(); var m=FlxG.save.data.modSettings.get(md); if(m==null){m=new haxe.ds.StringMap(); FlxG.save.data.modSettings.set(md,m);} m.set("language",v); FlxG.save.flush();',{md=modFolder,v=LG[k%#LG+1]}); idioma(); playSound('scrollMenu',.6); monta() end,28)
+    local lg=getModSetting('language') or 'English'; local kk=false; for _,v in ipairs(LG) do if v==lg then kk=true end end; if not kk then lg='English' end; item(2,t('opt')[2]..':  <  '..lg..'  >',364,function() local k=1; for i,v in ipairs(LG) do if v==lg then k=i end end; salvaLg(LG[k%#LG+1]); idioma(); playSound('scrollMenu',.6); monta() end,28)
     setTextFont('i2','roblox.ttf'); local lq=getPropertyFromClass('backend.ClientPrefs','data.lowQuality'); item(3,t('opt')[3]..':  '..(lq and t('on') or t('off')),432,function() setPropertyFromClass('backend.ClientPrefs','data.lowQuality',not lq); runHaxeCode('ClientPrefs.saveSettings();'); playSound('scrollMenu',.6); monta() end,28) end
   if si>#linhas then si=1 end; pinta()
 end
@@ -307,7 +308,21 @@ function onStartCountdown() if pula then loadSong('Server Lobby',1); return Func
 -- aviso da IA: uma vez por abertura do jogo, logo depois de apertar pra comecar
 local IA={en={'MADE WITH THE HELP OF AI','This game was built with AI assistance.\nIt is not AI slop: the ideas, the characters\nand every choice were directed by GhostyRafa.',TOQ and 'TAP to continue' or 'Press ENTER'},pt={'FEITO COM AJUDA DE IA','Este jogo foi feito com o auxílio de inteligência artificial.\nNão é AI slop: as ideias, os personagens\ne cada escolha foram dirigidos por GhostyRafa.',TOQ and 'Toque para continuar' or 'Aperte ENTER'},es={'HECHO CON AYUDA DE IA','Este juego se hizo con ayuda de inteligencia artificial.\nNo es AI slop: las ideas, los personajes\ny cada decisión fueron dirigidos por GhostyRafa.',TOQ and 'Toca para continuar' or 'Pulsa ENTER'},fr={'FAIT AVEC L\'AIDE DE L\'IA','Ce jeu a été réalisé avec l\'aide de l\'IA.\nCe n\'est pas de l\'AI slop : idées, personnages\net choix ont été dirigés par GhostyRafa.',TOQ and 'Touche pour continuer' or 'Appuie sur ENTRÉE'},de={'MIT HILFE VON KI GEMACHT','Dieses Spiel entstand mit Hilfe von KI.\nEs ist kein AI slop: Ideen, Figuren und\nalle Entscheidungen stammen von GhostyRafa.',TOQ and 'Zum Fortfahren tippen' or 'ENTER drücken'},it={'FATTO CON L\'AIUTO DELL\'IA','Questo gioco è stato creato con l\'aiuto dell\'IA.\nNon è AI slop: idee, personaggi e ogni\nscelta sono stati diretti da GhostyRafa.',TOQ and 'Tocca per continuare' or 'Premi INVIO'},ru={'СДЕЛАНО С ПОМОЩЬЮ ИИ','Эта игра создана с помощью ИИ.\nЭто не AI slop: идеями, персонажами\nи каждым решением руководил GhostyRafa.',TOQ and 'Коснись, чтобы продолжить' or 'Нажми ENTER'}}
 local iaT=0
+-- escolha da lingua: so na primeira vez que o jogo abre (depois fica nas opcoes)
+local lgOn,lgI,lgT=false,1,0
+local LGT={'CHOOSE YOUR LANGUAGE','ESCOLHA O SEU IDIOMA','ELIGE TU IDIOMA','CHOISIS TA LANGUE','WÄHLE DEINE SPRACHE','SCEGLI LA TUA LINGUA','ВЫБЕРИ ЯЗЫК'}
+local LGD=TOQ and {'A  confirm','A  confirmar','A  confirmar','A  valider','A  bestätigen','A  conferma','A  выбрать'} or {'ARROWS  choose      ENTER  confirm','SETAS  escolher      ENTER  confirmar','FLECHAS  elegir      ENTER  confirmar','FLÈCHES  choisir      ENTRÉE  valider','PFEILE  wählen      ENTER  bestätigen','FRECCE  scegli      INVIO  conferma','СТРЕЛКИ  выбор      ENTER  готово'}
+local function lgPinta() setTextString('lgt',LGT[lgI]); setTextString('lgd',LGD[lgI])
+  for i=1,#LG do setTextColor('lg'..i,i==lgI and 'F5CD30' or '8A8A94'); local k=i==lgI and 1.16 or 1; doTweenX('lgx'..i,'lg'..i..'.scale',k,.12); doTweenY('lgy'..i,'lg'..i..'.scale',k,.12) end end
+local function lgAbre()
+  if getDataFromSave('substitute','lingua')==true then return false end
+  lgOn=true; lgT=0; setPropertyFromClass('flixel.FlxG','mouse.visible',not TOQ); local op=getModSetting('language'); lgI=1; for i,v in ipairs(LG) do if v==op then lgI=i end end
+  if lgI==1 then local c=tostring(runHaxeCode("import openfl.system.Capabilities; return Capabilities.language;")):lower():sub(1,2); for i,v in ipairs({'en','pt','es','fr','de','it','ru'}) do if v==c then lgI=i end end end -- ja vem marcada a lingua do aparelho
+  makeLuaSprite('ia',nil,-10,-10); makeGraphic('ia',1300,740,'0A0A0C'); setObjectCamera('ia','other'); addLuaSprite('ia',true)
+  tex('lgt','',140,74,40,1000,'center','FFFFFF'); for i,v in ipairs(LG) do tex('lg'..i,v,390,132+i*58,32,500,'center') end; tex('lgd','',140,654,20,1000,'center','9A9AA2'); lgPinta(); return true
+end
 local function iaAbre()
+  if lgAbre() then return end
   if runHaxeCode("import backend.Paths; if(Paths.dumpExclusions.contains('viu_ia')) return true; Paths.dumpExclusions.push('viu_ia'); return false;")==true then return end; setPropertyFromClass('flixel.FlxG','mouse.visible',false); iaT=8; local w=IA[L] or IA.en
   makeLuaSprite('ia',nil,-10,-10); makeGraphic('ia',1300,740,'0A0A0C'); setObjectCamera('ia','other'); addLuaSprite('ia',true)
   tex('ia1',w[1],140,210,44,1000,'center','F5CD30'); tex('ia2',w[2],140,310,27,1000,'center'); tex('ia3',w[3],140,500,20,1000,'center','9A9AA2')
@@ -315,6 +330,15 @@ end
 local function iaAnda(e)
   iaT=iaT-e; if iaT>7.2 or not (iaT<=0 or keyJustPressed('accept') or mouseClicked('left')) then return end
   iaT=0; for _,k in ipairs({'ia1','ia2','ia3'}) do doTweenAlpha(k..'z',k,0,.35) end; doTweenAlpha('iaz','ia',0,.6); runTimer('iafim',.65)
+end
+local function lgAnda(e)
+  lgT=lgT+e; local mx,my=getMouseX('other'),getMouseY('other'); local mov=not TOQ and math.abs(mx-mxa)+math.abs(my-mya)>2; mxa,mya=mx,my; local clic=not TOQ and mouseClicked('left'); if lgT<.35 then return end
+  local v,ok=lgI,keyJustPressed('accept'); if keyJustPressed('ui_up') then lgI=(lgI-2)%#LG+1 end; if keyJustPressed('ui_down') then lgI=lgI%#LG+1 end
+  if mov or clic then for i=1,#LG do if mx>390 and mx<890 and my>=124+i*58 and my<182+i*58 then lgI=i; ok=ok or clic end end end
+  if v~=lgI then playSound('scrollMenu',.6); lgPinta() end
+  if ok then lgOn=false; playSound('confirmMenu',.7); salvaLg(LG[lgI]); setDataFromSave('substitute','lingua',true); flushSaveData('substitute'); idioma()
+    for _,k in ipairs({'lgt','lgd'}) do removeLuaText(k,true) end; for i=1,#LG do cancelTween('lgx'..i); cancelTween('lgy'..i); removeLuaText('lg'..i,true) end; removeLuaSprite('ia',true)
+    setTextString('aj',t('sel')); setTextString('t2',(t('full'):gsub('^4/4',fimS2 and '2/4' or '5/4'))); iaAbre(); if iaT<=0 then setPropertyFromClass('flixel.FlxG','mouse.visible',not TOQ) end end
 end
 function onCreatePost()
   if not on then return end
@@ -342,6 +366,7 @@ function onUpdate(e)
   if not on then return end
   tm=tm+e; anda(e); if sem then semAnda(e) elseif ljOn then ljAnda(e) elseif fpOn then fpAnda(e) end
   local rr=robux(); if entrou==1 and rbV~=rr then if rr>rbV and not rbG then rbG=true; tex('rb_g',t('got')..'  +'..(rr-rbV)..'  ROBUX',240,52,30,800,'center','FFD23A'); setTextFont('rb_g',L=='ru' and 'roblox.ttf' or 'bungee.ttf'); setTextBorder('rb_g',3,'000000'); playSound('subst_msg',.8); runTimer('rbf',2.6) end; local d=rr-rbV; rbV=rbV+(d>0 and 1 or -1)*math.min(math.abs(d),math.max(1,math.abs(d)*e*3.2)); carteira(rbV); if rbV==rr then salvaD('rbx_v',rr) end end
+  if lgOn then lgAnda(e); return end
   if iaT>0 then iaAnda(e); return end
   if saindo or entrou==0 then return end
   local mx,my=getMouseX('other'),getMouseY('other'); local mov=math.abs(mx-mxa)+math.abs(my-mya)>2; mxa,mya=mx,my; local clic=mouseClicked('left'); if TOQ then mov=false; clic=false; mxa=640 end

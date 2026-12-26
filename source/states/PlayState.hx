@@ -1624,15 +1624,27 @@ class PlayState extends MusicBeatState
 		}
 	}
 
-	override public function onFocusLost():Void
+	function discordPausado():Void
 	{
-		super.onFocusLost();
 		if (!paused && health > 0 && autoUpdateRPC)
 		{
 			DiscordClient.changePresence(detailsPausedText, SONG.song + " (" + storyDifficultyText + ")", iconP2.getCharacter());
 		}
 	}
 	#end
+
+	// saiu do jogo (trocou de aplicativo, abriu a lista de aplicativos, minimizou): ja deixa no menu de pausa
+	override public function onFocusLost():Void
+	{
+		super.onFocusLost();
+		if (ClientPrefs.data.autoPause && startedCountdown && canPause && !paused && !endingSong && !isDead && subState == null)
+		{
+			var ret:Dynamic = callOnScripts('onPause', null, true);
+			if (ret != LuaUtils.Function_Stop) { openPauseMenu(); return; }
+		}
+		#if DISCORD_ALLOWED discordPausado(); #end
+	}
+
 
 	// Updating Discord Rich Presence.
 	public var autoUpdateRPC:Bool = true; //performance setting for custom RPC things
