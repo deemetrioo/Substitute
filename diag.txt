@@ -1,0 +1,1 @@
+alfa 8 tam 1190 974 topo 1 0 1 255 meio 126 182 136 255 vista SDLView camada _NSOpenGLViewBackingLayer janela SDLWindow fps 0.016666666666667

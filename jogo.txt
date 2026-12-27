@@ -1,0 +1,56 @@
+source/objects/Alphabet.hx:322: Reloaded letters successfully (dados/substitute/images/alphabet.json)!
+source/objects/Alphabet.hx:322: Reloaded letters successfully (dados/substitute/images/alphabet.json)!
+source/states/LoadingState.hx:366: Setting asset folder to shared
+source/backend/Conductor.hx:123: new BPM map BUDDY []
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/lobby.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/lobby.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/substitute.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/zz_mac.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/leveza.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/legenda.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/legenda.lua
+source/states/PlayState.hx:1460: ["SERVER LOBBY" CHART INFO]: Ghost Notes Cleared: 0
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/leveza.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/zz_mac.lua
+source/states/LoadingState.hx:366: Setting asset folder to shared
+source/backend/Conductor.hx:123: new BPM map BUDDY []
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/lobby.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/substitute.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/zz_mac.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/leveza.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/legenda.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/legenda.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/stages/praca.lua
+source/states/PlayState.hx:1460: ["NORMAL MATCH" CHART INFO]: Ghost Notes Cleared: 0
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/data/normal-match/espia.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/substitute.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/leveza.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/data/normal-match/espia.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/zz_mac.lua
+source/states/LoadingState.hx:366: Setting asset folder to shared
+source/backend/Conductor.hx:123: new BPM map BUDDY []
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/lobby.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/substitute.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/zz_mac.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/leveza.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/legenda.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/legenda.lua
+source/states/PlayState.hx:1460: ["PLAYER 2" CHART INFO]: Ghost Notes Cleared: 0
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/data/player-2/estudio.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/data/player-2/janela.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/data/player-2/estudio.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/leveza.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/data/player-2/janela.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/zz_mac.lua
+source/states/LoadingState.hx:366: Setting asset folder to shared
+source/backend/Conductor.hx:123: new BPM map BUDDY []
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/lobby.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/substitute.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/zz_mac.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/leveza.lua
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/scripts/legenda.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/legenda.lua
+source/states/PlayState.hx:1460: ["NAO CHORAS" CHART INFO]: Ghost Notes Cleared: 0
+source/psychlua/FunkinLua.hx:1606: lua file loaded succesfully:dados/substitute/data/nao-choras/nao-choras.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/data/nao-choras/nao-choras.lua
+source/psychlua/HScript.hx:51: initializing haxe interp for: dados/substitute/scripts/leveza.lua
